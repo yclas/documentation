@@ -33,8 +33,8 @@ Plans and prices are on the [Pricing page](https://yclas.com/pricing.html). Pric
 - When you choose a plan, everything you set up during the trial stays exactly as it is.
 - During the trial your site is hidden from search engines, so only people you share it with find it. Once you
   choose a plan, search engines can list it.
-- If the trial ends without a plan, the site is paused. Come back and choose a plan within 30 days and you lose
-  nothing.
+- If the trial ends without a plan, the site is paused and kept for at least 30 days. Choose a plan in that time
+  and you lose nothing.
 - Made a trial site you don't need? You can [delete it yourself](/my-sites/#delete-a-trial-site).
 - Want to skip the trial? On the [Pricing page](https://yclas.com/pricing.html), click **Or pay now and skip the
   trial** under a plan. You name your site, then go straight to the checkout.
