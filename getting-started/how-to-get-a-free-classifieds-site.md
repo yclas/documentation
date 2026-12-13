@@ -114,8 +114,8 @@ If you'd rather keep the site hidden while you work on it, switch on
 The admin panel's sidebar shows how many days of your trial are left, with a **Choose a plan** link. When you're
 ready, pick a plan to keep the site online. Everything you set up during the trial stays as it is.
 
-If the trial ends without a plan, the site is paused. You can come back and choose a plan within 30 days without
-losing anything. See [Plans and billing](/plans-and-billing/).
+If the trial ends without a plan, the site is paused and kept for at least 30 days, so you can come back and choose a
+plan without losing anything. See [Plans and billing](/plans-and-billing/).
 
 ## Creating another site
 
