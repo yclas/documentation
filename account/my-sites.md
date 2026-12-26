@@ -78,7 +78,7 @@ Click **Settings** on a card to open the site's settings page:
 
 | Section | What you can do |
 | --- | --- |
-| **Plan and billing** | See the **Current plan**, when it renews or expires and the **Subscription status**. **Choose a plan** or **Renew now**; after a failed renewal, **Pay now** or **Update card**. Sites with a plan also have **Change plan**: see [Change plan](/plans-and-billing/#change-plan). |
+| **Plan and billing** | See the **Current plan**, when it renews or expires and the **Subscription status**. **Choose a plan** or **Renew now**; after a failed renewal, **Pay now** or **Update card**. Already on a plan? See [Change plan](/plans-and-billing/#change-plan). |
 | **Domain** | See the **Address** and **SSL certificate** status. **Use your own domain** starts connecting one, and this section shows how far it is. **Activate SSL** or **Deactivate SSL**. See [Connect your own domain](/custom-domain/). |
 | **Usage** | How many **Listings** you have against your plan's limit, and the listing views in the last 7 days. |
 | **Mobile apps** | **Get your app**, when apps are available for your site. See [Mobile apps](/mobile-apps/). |
