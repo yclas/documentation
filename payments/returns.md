@@ -6,17 +6,17 @@ section: payments
 order: 610
 permalink: /returns/
 keywords: returns, return, return an item, send back, refund, refunds, return window, return policy, returns policy, RMA, return request, accept return, refuse return, changed my mind, wrong item, damaged, faulty
-updated: 2026-10-20
-plans: Professional and Marketplace plans
+updated: 2026-12-26
+plans: All-in plan (and the older Professional and Marketplace plans), and the free trial
 ---
 
 Buyers shop with more confidence when they know they can send something back. With returns switched on, a buyer can
 ask to return an item they bought through your site, within the number of days you choose. The seller accepts or
 refuses, the buyer sends it back, and the seller refunds them. Every step is a button, and both sides get an email.
 
-Returns are part of the **Professional** and **Marketplace** plans. They work for items paid on your site:
+Returns are included in the All-in plan and in the free trial. They work for items paid on your site:
 [Buy Now](/pay-directly-from-ad/), accepted [offers](/make-an-offer/) and [quotes](/request-a-quote/), and the
-[shopping cart](/shopping-cart/) (Marketplace plan). They work with the **Nova** and **default** themes.
+[shopping cart](/shopping-cart/). They work with the **Nova** and **default** themes.
 {: .note}
 
 ## Switch returns on
@@ -69,10 +69,16 @@ How the refund is made depends on how the buyer paid:
 | The buyer paid | Refund |
 | --- | --- |
 | By card through Stripe | The money goes back to the buyer's card, and what the seller was paid for the sale (and your commission) is taken back. For a cart, only that seller's part is refunded. |
-| Any other way (PayPal, Escrow.com…) | The seller refunds the buyer themselves, the way they paid, then confirms with the same button. The order is marked as refunded. |
+| With [eWallet](/ewallet/) credit, order not yet marked as received | The credit goes back to the buyer's wallet at once. |
+| Any way, on a sale [you collected for the seller](/transactions-and-withdrawals/#when-you-use-it) | The sale comes off the seller's balance. A card payment through Stripe goes back to the buyer's card; for any other payment, you send the money back to the buyer. |
+| Any other way (PayPal, Escrow.com, or eWallet credit the seller has already received) | The seller refunds the buyer themselves, the way they paid, then confirms with the same button. The order is marked as refunded. |
 
 A return always refunds the whole order. If Stripe refuses the refund, the return stays where it was and the seller
 sees why.
+
+While a return is on its way, the order isn't marked as received automatically, so held money waits until the return is
+settled.
+{: .note}
 
 ## What the buyer does after an answer
 
@@ -86,7 +92,7 @@ On the order in **My Payments**, the buyer sees the status (*Return requested*, 
 ## When a return is refused
 
 If the buyer disagrees with a refusal, **Take it to the site team** turns it into a [dispute](/disputes/) on the order.
-Your administrators get an email, and the conversation appears in **Reported conversations**, where you read both
+Your administrators get an email, and the conversation appears in **Trust & safety › Reported conversations**, where you read both
 sides and decide.
 
 ## Good to know

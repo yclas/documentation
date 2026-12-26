@@ -4,8 +4,8 @@ description: Make listings go offline after a number of days, or on a date the s
 section: listings
 order: 60
 permalink: /ad-expiration/
-keywords: expire, expiry, expiration, expiresat, days, renew, reactivate, reactivation, reminder, about to expire, expired email, unavailable, old listings
-updated: 2026-10-16
+keywords: expire, expiry, expiration, expiresat, days, renew, reactivate, reactivation, reminder, about to expire, expired email, unavailable, old listings, still for sale
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -19,9 +19,9 @@ You can expire listings in two ways:
 
 ## Expire listings after a number of days
 
-1. In the admin panel, go to **Listings › Settings**.
-2. In **Posting**, enter the number of days in **Listing Expiration Date**. Enter 0 for listings that never expire.
-3. Decide whether sellers may renew: switch **Allow Listing Reactivation** on or off.
+1. In the admin panel, go to **Listings › Listing settings**.
+2. In **Posting**, enter the number of days in **Listings expire after**. Enter 0 for listings that never expire.
+3. Decide whether sellers may renew: switch **Allow reactivation** on or off.
 4. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
@@ -44,7 +44,7 @@ which.
 
 | Who | How |
 | --- | --- |
-| The seller | The reactivate link in the email, or **Activate the listing** in **My Listings**. Only works when **Allow Listing Reactivation** is on and you don't use a moderation mode. |
+| The seller | The reactivate link in the email, or **Activate the listing** in **My Listings**. Only works when **Allow reactivation** is on. On a site with [moderation](/how-ads-moderation-works/), the listing waits for your approval first. |
 | You | **Activate** in **Listings › All listings**, at any time. |
 
 A renewed listing gets today's date as its new publication date, so it runs for a full period again and appears
@@ -54,6 +54,9 @@ If you sell **bring to top**, sellers can also pay to move a listing that is sti
 [Featured listings and bring to top](/how-to-create-featured-plan/#bring-to-top).
 {: .tip}
 
+To catch listings that sold before they expire, switch on [Ask sellers if their listing is still for
+sale](/how-to-configure-publish-options/#ask-sellers-if-a-listing-is-still-for-sale).
+
 To charge for renewing, switch on [Paid renewal](/make-money/#paid-renewal): the expiry emails then offer to renew
 the listing for a price you set.
 
@@ -62,7 +65,7 @@ the listing for a price you set.
 For events, job vacancies or rentals, the right end date depends on the listing. A custom field named `expiresat`
 lets sellers pick it.
 
-1. Go to **Listings › Custom Fields** and click **New field**.
+1. Go to **Listings › Custom fields** and click **New field**.
 2. Enter `expiresat` as the **Name** (exactly that, it can't be changed later).
 3. Choose **Date** as the **Type**, and a **Label** such as *Show until*.
 4. Switch on **Required** if every listing must have an end date.
@@ -73,7 +76,7 @@ From then on, each listing stops showing on the date the seller picked (it is vi
 set to **Unavailable** the following morning.
 
 <div class="warning" markdown="1">
-As soon as an `expiresat` field exists, it replaces the **Listing Expiration Date** setting completely:
+As soon as an `expiresat` field exists, it replaces the **Listings expire after** setting completely:
 
 - Listings without a date in that field **never expire**, including every listing posted before you created it.
 - Expired listings can't be reactivated by their sellers, because the date has passed. They need to edit the date
@@ -82,7 +85,7 @@ As soon as an `expiresat` field exists, it replaces the **Listing Expiration Dat
 
 ## Before you change the number of days
 
-Changing **Listing Expiration Date** applies to every listing at once, old ones included, not only to new ones.
+Changing **Listings expire after** applies to every listing at once, old ones included, not only to new ones.
 
 - **Shortening it** (or switching it on for the first time) immediately hides every listing older than the new
   limit, and the next morning they are all set to **Unavailable** and every one of their sellers gets an

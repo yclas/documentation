@@ -5,7 +5,7 @@ section: content
 order: 110
 permalink: /notification-system/
 keywords: alerts, listing alerts, subscribe, subscribers, subscription, notify, notification, new listing email, pusher, pop-up, real-time
-updated: 2026-11-21
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -30,7 +30,8 @@ the older Subscribe widget alerts, which your site uses while saved searches are
 
 Visitors subscribe with the **Subscribe** widget. Add it to your site:
 
-1. Go to **Design › Widgets**.
+1. Open the **Widgets** page: **Settings › Widgets** on new sites, **Classic design › Widgets** or **Design ›
+   Widgets** on older ones.
 2. Add the **Subscribe** widget to an area, such as the sidebar, the footer or the post-a-listing page.
 3. Set it up (see the table) and save.
 {: .steps}
@@ -53,12 +54,14 @@ arranging widgets.
 
 ### Which listings trigger an alert
 
-When a listing goes live (straight away, or when you approve it in moderation), everyone with a matching alert gets
-the *ads-subscribers* email with the listing's title and a link to it. A listing matches an alert when:
+The first time a listing goes live (straight away, or when you approve it in moderation), everyone with a matching
+alert gets the *ads-subscribers* email with the listing's title and a link to it. A listing matches an alert when:
 
 - its category is the alert's category, or a subcategory of it, or the alert covers every category;
 - its location is the alert's location, or inside it, or the alert covers every location;
 - its price is inside the alert's price range, or the alert has no upper price, or the listing has no price.
+
+Editing a listing, or approving it again after an edit, doesn't send the alert a second time.
 
 Only members whose account is active and who are **Subscribed to emails** in their profile receive alerts. On a
 [multilingual site](/how-to-activate-multilingual-mode/) with a **language** [user custom field](/users-custom-fields/),
@@ -68,8 +71,8 @@ Change the wording of the alert in [Email templates](/automatic-emails-sent-to-u
 
 ### See your subscribers
 
-Go to **Users** › **Subscribers** in the sidebar (under **Manage**). The page shows how many alerts and different people you
-have, how many alerts were added in the last 30 days, and the most wanted category and location.
+Go to **Users** › **Subscribers** in the sidebar (under **Manage**). The page shows how many alerts and different
+people you have, how many alerts were added in the last 30 days, and the most wanted category and location.
 
 The list shows each alert: the subscriber, the category and location they want (**Any category**, **Anywhere**),
 their price range and the date. You can:

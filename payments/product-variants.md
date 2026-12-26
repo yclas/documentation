@@ -6,16 +6,16 @@ section: payments
 order: 520
 permalink: /product-variants/
 keywords: variants, variant, product options, options, sizes, size, colours, colors, colour, color, flavour, model, sku, option stock, option price, t-shirt sizes, one listing many sizes, variants sold after first sale, stays on sale
-updated: 2026-10-27
-plans: Marketplace plan
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan), and the free trial
 ---
 
 A shop rarely sells just one version of something: a T-shirt comes in four sizes, a print in three formats, honey in
 small and large jars. With product options, a seller lists the item once and adds its options, each with its own
 price and stock. Buyers pick the one they want and add it to their [cart](/shopping-cart/).
 
-Product options are bought through the [shopping cart](/shopping-cart/) paid in one payment, so they need the
-**Marketplace plan**, Stripe Connect and the **Nova** theme. They are off until you switch them on.
+Product options are bought through the [shopping cart](/shopping-cart/) paid in one payment, so they need
+Stripe Connect and the **Nova** theme. They're included in the All-in plan and the free trial, and are off until you switch them on.
 {: .note}
 
 ## Switch product options on
@@ -27,7 +27,7 @@ Product options are bought through the [shopping cart](/shopping-cart/) paid in 
 3. Click **Save**.
 {: .steps}
 
-Switch on [stock control](/stock-control/) too (**Settings › Payments**, **Stock Control**), so each option counts
+Switch on [stock control](/stock-control/) too (**Settings › Payments**, **Stock control**), so each option counts
 its own stock and the listing sells out by itself. Without it, a listing with options stays on sale after every sale
 of an option, so its other options can still be bought, and it never sells out: the seller marks it as sold when
 they are done. An accepted offer or a won auction still ends it.

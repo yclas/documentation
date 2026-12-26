@@ -6,7 +6,7 @@ section: payments
 order: 62
 permalink: /cmi-konnect/
 keywords: cmi, centre monetique interbancaire, centre monétique interbancaire, 3d pay hosting, maroc, morocco, dirham, mad, konnect, tunisia, tunisie, dinar, tnd, e-dinar, edinar, konnect wallet, wallet id, api key, client id, store key, callback url, webhook, test mode, sandbox, 3-d secure, 3d secure, north african payments, maghreb
-updated: 2026-11-03
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -70,12 +70,12 @@ CMI charges **Moroccan dirhams** only. The button appears only when your site's 
 | --- | --- |
 | **Client ID** | Your CMI merchant ID. |
 | **Store Key** | Signs every payment between your site and CMI. Once saved it isn't shown again (*Already set. Leave blank to keep it.*). |
-| **Remove the saved keys (switches CMI off)** | Shown once a Store Key is saved. Tick it and save to delete both the Client ID and the Store Key and stop taking CMI payments. |
+| **Remove the saved key** | Shown once a Store Key is saved. Tick it and save to delete both the Client ID and the Store Key and stop taking CMI payments. |
 | **Test mode** | Uses CMI's test platform (testpayment.cmi.co.ma) with the Client ID and Store Key of your test store, so no real money is charged. Turn it off and paste your live credentials to accept real payments. |
 | **Callback URL** | Read only. Each payment sends it to CMI, which calls it to confirm the order. |
 
 Both the Client ID and the Store Key are needed: until they are filled in, the CMI button doesn't appear. To switch
-CMI off, tick **Remove the saved keys (switches CMI off)** and save.
+CMI off, tick **Remove the saved key** and save.
 
 **How CMI confirms a payment.** CMI first only authorises the card. Then it calls your site's callback URL with the
 result, and your site checks it with your Store Key. Only when the payment is for the right order, amount and currency
@@ -121,13 +121,13 @@ Konnect is offered only in **Tunisian dinars**. The button appears only when you
 | Setting | What it does |
 | --- | --- |
 | **API Key** | Lets your site create payments in your Konnect account and check them. Once saved it isn't shown again (*Already set. Leave blank to keep it.*). |
-| **Remove the saved keys (switches Konnect off)** | Shown once an API Key is saved. Tick it and save to delete both the API Key and the Wallet ID and stop taking Konnect payments. |
+| **Remove the saved key** | Shown once an API Key is saved. Tick it and save to delete both the API Key and the Wallet ID and stop taking Konnect payments. |
 | **Wallet ID** | The wallet that receives the payments. |
 | **Sandbox** | Uses Konnect's sandbox (dashboard.sandbox.konnect.network) with the API key and wallet of a sandbox account, so no real money is charged. Turn it off and paste your live credentials to accept real payments. |
 | **Webhook URL** | Read only. Nothing to paste: each payment sends it to Konnect, which calls it when the payment completes to confirm the order. |
 
 Both the API Key and the Wallet ID are needed: until they are filled in, the Konnect button doesn't appear. To switch
-Konnect off, tick **Remove the saved keys (switches Konnect off)** and save.
+Konnect off, tick **Remove the saved key** and save.
 
 Before an order is marked paid, your site asks Konnect for the payment and checks that it is completed, for the right
 order and amount, and paid into the wallet you saved. Make sure your site can be reached from the internet, so
@@ -160,7 +160,7 @@ If a buyer pays the same order twice, the second payment doesn't apply the order
 
 - **CMI**: the second card payment is never taken. Your site tells CMI not to capture it, so the buyer isn't charged
   twice.
-- **Konnect**: your site emails the address in **Sender email** (**Settings › Email**) with the subject
+- **Konnect**: your site emails the address in **Sender email** (**Email**) with the subject
   *Konnect: an extra payment for order #…*, so you can check it in your dashboard and refund it.
 
 ## Before you go live

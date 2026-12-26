@@ -5,7 +5,7 @@ section: content
 order: 45
 permalink: /forum-moderation-polls/
 keywords: forum, pin topic, sticky topic, pinned, lock topic, close topic, locked, members only forum, private forum, hidden forum, report post, report topic, follow topic, unfollow, stop emails, topic notifications, poll, polls, vote, voting, survey, show of hands, poll widget, announcement poll
-updated: 2026-11-16
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -114,7 +114,7 @@ votes.
 
 - **Under an announcement**: on the announcements page and where the announcement is pinned on the home page. Only
   people who can see the announcement can see the poll.
-- **In a widget**: go to **Design › Widgets**, add the **Poll** widget, choose the **Poll to show**, and optionally a
+- **In a widget**: open the **Widgets** page, add the **Poll** widget, choose the **Poll to show**, and optionally a
   **Title displayed**. See [Widgets](/overview-of-widgets/).
 
 ## Good to know

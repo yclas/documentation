@@ -5,8 +5,8 @@ section: listings
 order: 1122
 permalink: /run-a-vehicle-marketplace/
 keywords: vehicle marketplace, car marketplace, car classifieds, auto classifieds, launch checklist, who sells, private sellers, dealers, dealer accounts, dealer directory, dealers page, prepare dealer pages, claim link, claim my page, recruit dealers, onboard dealers, import from website, dealer website, verified dealer, quiet site, hide counts, empty marketplace, marketplace health, leads, leads inbox, trade-in offer, phone taps, whatsapp taps, call tracking, seller plans, boosts, banners, sponsored slots, fee hint, still for sale
-updated: 2026-11-21
-plans: Available on all plans. Some tools need the Professional or Marketplace plan (see each section).
+updated: 2026-12-26
+plans: Available on all plans
 ---
 
 A vehicle marketplace is a site where dealers and private sellers list cars, motorcycles, boats, RVs, trucks or
@@ -22,10 +22,12 @@ Every tool below is off until you switch it on, unless the guide says otherwise.
 
 ## Start a vehicle site
 
-1. In the sign-up wizard, choose **Vehicles** as the kind of listings.
-2. Answer **Who will sell on your site?**: **Private sellers only**, **Mostly dealers**, or **Both private sellers
-   and dealers**. It's optional; if you skip it, *both* is used.
+1. In the sign-up wizard, choose **Vehicles** under **What will people list?**
+2. Under **What's your site about?**, pick an idea or write your own, such as *Used motorbikes in Lagos*. It decides
+   which [vehicle types](/vehicle-fields/#vehicle-types) your site starts with.
 3. Finish the wizard.
+4. In the admin panel, open the [launch checklist](#the-launch-checklist) and answer **Who sells on your site?**
+   Until you do, *Both private sellers and dealers* is used.
 {: .steps}
 
 A new vehicle site starts with:
@@ -34,11 +36,12 @@ A new vehicle site starts with:
   your site is about, and your country's [field group](/vehicle-fields/#more-vehicle-fields) where there is one);
 - **Quiet site** set to automatic (see [Quiet site](#quiet-site)), the fees note under the price label, the
   **Verified dealer badge**, walkaround videos, listing checks and contact click counts on;
-- up to 20 photos per listing, as your plan allows;
+- up to 20 photos per listing (the All-in plan allows up to 30: raise it in **Listings › Listing settings › Form
+  fields**);
 - test drives off, as a one-click switch on the launch checklist.
 
-With **Private sellers only**, dealer (business) accounts start off. You can change your answer later on the launch
-checklist, but changing it never switches dealer accounts on by itself.
+Dealer (business) accounts start on. If only private people sell on your site, turn off **Dealer accounts and dealer
+pages** on the launch checklist: changing your answer to **Who sells on your site?** doesn't do it for you.
 
 On an existing site, switch the pack on first: see [Switch the pack on](/vehicles-pack/#switch-the-pack-on).
 
@@ -49,9 +52,9 @@ On a site set up for vehicles, the dashboard shows a **Launch checklist** card w
 button for each. You can change your answer to **Who sells on your site?** there too. With private sellers only, the
 dealer tools are left out of the list (they stay in **Settings**).
 
-On any site with the pack on, the checklist is also on the **Solutions** page (under **Grow** in the sidebar), in the **Vehicles** group, and on the
-**Vehicle pack** page. On an existing site, answering **Who sells on your site?** there adds the card to your
-dashboard.
+On any site with the pack on, the checklist is also on the **Solutions** page (under **Grow** in the sidebar), in the
+**Vehicles** group, and on the **Vehicle fields** page. On an existing site, answering **Who sells on your site?**
+there adds the card to your dashboard.
 
 | Tool | What it does | Notes |
 | --- | --- | --- |
@@ -60,9 +63,9 @@ dashboard.
 | **Banners** | Businesses buy a banner on your site by the week, and you approve each one. | |
 | **Dealer accounts and dealer pages** | Dealers get a business account and their own page with their stock. | Dealers only. |
 | **Dealer directory (/dealers)** | A page listing your approved dealers. | Dealers only. Turn on dealer accounts first. |
-| **Stock import and feeds** | Sends your vehicles to Google vehicle ads and Facebook's car catalog; dealers can upload their stock from a file or a feed. | Dealers only. |
+| **Stock import and feeds** | Sends your vehicles to Google vehicle ads and Facebook's vehicle catalog; dealers can upload their stock from a file or a feed. | Dealers only. |
 | **Monthly seller email** | Each seller gets a monthly email with the views, contacts and clicks their listings got. | |
-| **Test drives** | Buyers ask for a test drive and the seller accepts it. | Professional plan and up. |
+| **Viewings and test drives** | Buyers ask to see or try a vehicle at a time that suits them, and the seller accepts it. | Included in the All-in plan. |
 | **Sponsored slots** | A dealer pays to show at the top of a make's page, marked as sponsored. | Dealers only. Needs the make pages. |
 | **Fee hint** | Asks sellers to include dealer or documentation fees in the price. | |
 | **Still-for-sale reminders** | Asks sellers by email whether older listings are still for sale, so sold cars come down. | |
@@ -86,7 +89,7 @@ While a marketplace is small, "3 listings" and "posted 4 months ago" make it loo
 counts (category and location counts, "N listings", the live numbers on the home page, a dealer's "N vehicles in
 stock") and listing dates on your public pages.
 
-Find it in **Listings › Settings › Listing pages**:
+Find it in **Listings › Listing settings › Listing pages**:
 
 - **Off: always show counts and dates**;
 - **Automatic: hide them while the site has fewer than 20 listings** (new vehicle sites start here);
@@ -104,8 +107,8 @@ A **dealer** is a seller with an approved [business account](/business-sellers/)
 
 A dealer who is also [verified](/verified-user/) can show one **Verified dealer** badge on their listings and dealer
 page, instead of separate **Dealer** and **Verified** badges. Switch on **Verified dealer badge** in
-**Listings › Settings › Vehicles**. It's on for new vehicle sites. Nova, the default theme, Atlantic Lite and most
-other built-in themes show it.
+**Listings › Listing settings › Vehicles**. It's on for new vehicle sites. Nova, the default theme, Atlantic Lite and
+most other built-in themes show it.
 
 ### Dealer directory
 
@@ -125,11 +128,12 @@ lists one location.
 Bring a dealer in with their page already full: you make the account, import their stock, then send them a link to
 take it over. Only administrators can do this, and only on a vehicle site with business accounts on.
 
-1. Go to **Users** › **Business** in the menu and click **Prepare dealer pages**.
-2. Under **A new dealer**, enter their **Business name** and, optionally, **Their email**. Tick **Straight to the
-   dealer** only if the dealer agreed to get buyer messages by email.
+1. Go to **Solutions** and open **Dealer pages** in the **Vehicles** group.
+2. Under **A new dealer**, enter their **Business name** and, optionally, **Their email**. Switch on **Send buyers'
+   messages straight to the dealer** only if the dealer agreed to it.
 3. Click **Create and import stock**, and import their stock from a CSV file or set up a **Stock feed**, as a dealer
-   would (see [Dealer stock import](/dealer-stock-import/)).
+   would (see [Dealer stock import](/dealer-stock-import/)). **Check every row first** shows problems before anything is
+   imported.
 4. Back on **Prepare dealer pages**, click **Get claim link**, then **Copy**.
 5. Send the link to the dealer yourself: by email, WhatsApp or in person.
 {: .steps}
@@ -142,7 +146,7 @@ listings are theirs.
   **New claim link** at any time, and the old one stops working. **Revoke link** cancels it.
 - Anyone with the link can take over the account until it is used, so send it only to the dealer.
 - Until the dealer claims it, buyer messages and other emails for the account go to you (**You, until they claim
-  it**), unless you ticked **Straight to the dealer**. Don't use any sign-in or password reset link in those emails:
+  it**), unless **Straight to the dealer** is ticked. Don't use any sign-in or password reset link in those emails:
   a real sign-in makes the page no longer claimable.
 - Google and Apple sign-in never open an unclaimed account; the claim link is the only way in.
 - An unclaimed account gets every seller plan perk (import, feed, dealer page), so your plans don't stop you. Once
@@ -165,8 +169,8 @@ listings of the vehicles on it.
 
 ## Leads
 
-With [Leads](/leads/) on (Professional and Marketplace plans), each seller has a Leads inbox with every buyer who
-got in touch. On a vehicle site two more kinds of lead come in.
+With [Leads](/leads/) on (included in the All-in plan and the free trial), each seller has a Leads inbox with every
+buyer who got in touch. On a vehicle site two more kinds of lead come in.
 
 **Trade-in offers.** On a listing that accepts a trade-in, a buyer can add their own vehicle to the contact form
 ([Offer a trade-in](/vehicles-pack/#offer-a-trade-in)). The lead shows a **Trade-in** badge in the inbox, with the
@@ -174,7 +178,7 @@ details under the message.
 
 **Phone and WhatsApp taps.** Many buyers call instead of writing. To count those:
 
-1. Go to **Marketing** › **Leads** in the menu.
+1. Go to **Marketing › Leads**.
 2. Switch on **Phone and WhatsApp taps as leads**.
 3. Save.
 {: .steps}
@@ -185,9 +189,9 @@ says *A buyer*. A seller's own taps aren't counted, and the click counts on list
 
 ## Marketplace health
 
-**Marketplace health**, on the **Solutions** page in the **Vehicles** group, shows how your sellers, listings and buyers are doing, updated
-about once an hour: sellers with live listings and new sellers, new listings per week, how much depends on your top
-sellers, stale stock, buyer contacts per listing, and what buyers searched for and didn't find. With the vehicles pack,
+**Marketplace health**, on the **Solutions** page in the **Vehicles** group, shows how your sellers, listings and
+buyers are doing, updated about once an hour: sellers with live listings and new sellers, new listings per week, how
+much depends on your top sellers, stale stock, buyer contacts per listing, and what buyers searched for and didn't find. With the vehicles pack,
 it also shows your top makes by stock and the makes buyers asked for that you have none of: the dealers to invite
 first.
 

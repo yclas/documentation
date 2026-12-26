@@ -5,7 +5,7 @@ section: tools
 order: 40
 permalink: /how-to-export-users/
 keywords: export, export users, export members, users, members, csv, download, spreadsheet, excel, backup, mailing list, email list
-updated: 2026-10-20
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -14,9 +14,10 @@ move it to another tool.
 
 ## Download the file
 
-1. In the admin panel, go to **Users**.
-2. Optional: narrow the list with the status tabs, the **Any role** menu or the search box.
-3. Click **Export CSV** at the top of the page.
+1. In the admin panel, go to **Users › Users**.
+2. Optional: narrow the list with the status tabs, the **Any role** menu, the **Any activity** menu (members inactive for
+   3 to 36 months) or the search box.
+3. At the top of the page, click **More**, then **Export CSV**.
 4. Your browser downloads a file called `user_export.csv`. Open it in Excel, Numbers or Google Sheets.
 {: .steps}
 
@@ -32,7 +33,7 @@ email address.
 | `name`, `seoname` | Their display name, and the version used in their profile address. |
 | `email` | Their email address. |
 | `description` | The "about me" text on their profile. |
-| `num_ads` | How many listings they have, in any status. |
+| `num_ads` | How many listings they have. Unfinished drafts aren't counted. |
 | `image` | The address of their profile photo. |
 | `last_login`, `last_modified`, `created` | When they last signed in, last changed their account, and signed up. |
 | `ipaddress` | The internet address they last signed in from. |
@@ -40,7 +41,7 @@ email address.
 | `phone` | Their phone number, if they gave one. |
 | `digest_interval` | How often they get the email digest (`never`, `daily`, `weekly`, `monthly`). |
 
-After these come one column for each [user custom field](/users-custom-fields/) on your site.
+After these come one column for each [user custom field](/users-custom-fields/) on your site. Checkboxes say Yes or No.
 
 The export doesn't include passwords, which are stored scrambled and can't be read by anyone, or members' roles.
 
@@ -49,10 +50,10 @@ The export doesn't include passwords, which are stored scrambled and can't be re
 | You want | Where |
 | --- | --- |
 | Your listings, as a spreadsheet | **Listings › All listings › Export CSV**. Like the users export, it follows the tab and filter you have chosen. |
-| People who subscribed to listing alerts | **Subscribers › Export CSV** |
-| Your orders | **Orders › Export CSV** |
+| People who subscribed to listing alerts | **Users › Subscribers › Export CSV** |
+| Your orders | **Orders › Orders › Export CSV**. It follows the filters you have chosen. |
 | Your coupons | **Settings › Coupons › Export CSV** |
-| Everything at once, with photos | **Tools › Export everything**. See [Back up, export or close your site](/export-site/#export-everything). |
+| Everything at once | **Tools › Export everything**. See [Back up, export or close your site](/export-site/#export-everything). |
 
 ## Keep the file safe
 

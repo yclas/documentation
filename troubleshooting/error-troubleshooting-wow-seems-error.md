@@ -4,8 +4,8 @@ description: What to do when your site shows an "Oops! Something went wrong" pag
 section: troubleshooting
 order: 20
 permalink: /error-troubleshooting-wow-seems-error/
-keywords: error, oops, something went wrong, 500, 404, 503, page not found, internal server error, we are working on our site, site down, site expired, site inactive, blank page
-updated: 2026-10-20
+keywords: error, oops, something went wrong, 500, 404, 503, page not found, internal server error, we are working on our site, site down, site expired, site inactive, blank page, page expired, the page expired please try again
+updated: 2026-12-26
 ---
 
 Now and then a page on your site may show an error instead of what you expected. This guide explains the pages you
@@ -39,15 +39,16 @@ link has a typo. Common causes:
 - A category was renamed or deleted. See [Listings disappeared](/listings-disappeared/).
 - An old link from another website or from search results.
 
-Fix the link if it's on your own site (menu, widgets, pages). For old links elsewhere, there is nothing to fix:
-search engines drop missing pages on their own after a while.
+Fix the link if it's on your own site (menu, widgets, pages). For old links elsewhere, you can send visitors to the
+right page with a redirect, and the 404 log shows which missing addresses people ask for: see
+[Redirects and the 404 log](/redirects/). Search engines drop missing pages on their own after a while.
 
 ## "We are working on our site, please visit later"
 
 This page shows when the site is in maintenance mode or is briefly unavailable, for example for a few seconds while
 we update the software.
 
-1. Check whether **Maintenance Mode** is on under **Settings › General › Access & privacy**. See
+1. Check whether **Maintenance mode** is on under **Settings › General › Access & privacy**. See
    [Maintenance mode](/how-to-activate-maintenance-mode/).
 2. If it isn't and the page lasts more than a few minutes, see [My site is down or slow](/site-down-or-slow/).
 {: .steps}
@@ -58,14 +59,20 @@ Visitors see this page when the site's plan or free trial has ended without paym
 off. Sign in at yclas.com, open [My sites](/my-sites/) and click **Renew** or **Choose a plan**: the site comes back as
 you left it. See [Plans and billing](/plans-and-billing/).
 
+## "The page expired. Please try again."
+
+You see this after sending a form that was open for a long time, or after signing in again in another tab. Nothing was
+saved. Copy what you typed if it's still there, reload the page and send it again. If it happens every time, check that
+your browser accepts cookies for the site.
+
 ## Errors right after you change something
 
 | You just… | Then |
 | --- | --- |
-| Pasted code into **Code in the page head** or **Code in the footer** (in **Design › Custom code**) | Broken code there can break page layouts or scripts. Remove what you added and try again. See [Add code to the head and footer](/html-in-head-element/). |
+| Pasted code into **Code in the page head** or **Code in the footer** (in **Design › Custom code**, or **Settings › Custom code**) | Broken code there can break page layouts or scripts. Remove what you added and try again. See [Add code to the head and footer](/html-in-head-element/). |
 | Added custom CSS | CSS can't cause errors, but it can hide things. Remove it to check. See [Custom CSS](/how-to-use-custom-css/). |
-| Switched themes | Some theme options don't carry over. Review **Design › Theme Options**. |
-| Connected your own domain | It can take a few hours for the domain to point at Yclas everywhere. See [Connect your own domain](/custom-domain/). |
+| Switched themes | Some theme options don't carry over. Review **Design › Theme options**. |
+| Connected your own domain | Your site moves to it once your DNS record is found, and stays at its old address until then. If the new address doesn't open yet, give it a few hours. See [Connect your own domain](/custom-domain/). |
 
 ## Report it to Yclas
 

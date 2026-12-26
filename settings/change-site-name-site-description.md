@@ -8,12 +8,13 @@ redirect_from:
   - /how-to-change-time-zone/
   - /change-date-format/
 keywords: site name, site description, landing page, start page, contact page, time zone, timezone, date format, country, measurement, units, metric, imperial, search, description, multi select, locations alphabetically, api key, ads.txt, robots.txt, regional, listing types, directory, site type, packs, vehicles pack, property pack, jobs pack, sender name, feature is off, page not found
-updated: 2026-10-27
-plans: Available on all plans (mobile apps on Marketplace)
+updated: 2026-12-26
+plans: Available on all plans
 ---
 
 <div class="summary" markdown="1">
-- **Settings › General** holds the settings that shape your marketplace, from site name and moderation to sign-ups, time zone and search.
+- **Settings › General** holds the settings that shape your marketplace, from site name and moderation to sign-ups,
+  time zone and search.
 - Change what you need, then click **Save changes** in the bar at the bottom.
 - A switch marked *Set by Yclas support for your site* is locked: ask Support to change it.
 - Month names in the date format are always English, so use a numeric format on other-language sites.
@@ -37,6 +38,10 @@ with unsaved changes, the panel warns you first.
 A switch that says *Set by Yclas support for your site* is locked. Ask us through **Support** to change it.
 {: .note}
 
+Can't find a setting? Ask the [AI assistant](/ai-settings-assistant/) in plain words, and apply its suggestion with
+one click.
+{: .tip}
+
 ## Your site
 
 | Setting | What it does |
@@ -46,9 +51,14 @@ A switch that says *Set by Yclas support for your site* is locked. Ask us throug
 | **Start page** | The page visitors see when they open your address: the **Home page** (default), **All listings**, or **Users** (the list of members). |
 | **Contact page text** | Shows one of your [pages](/how_to_add_pages/) above the form on your contact page, for example your opening hours or address. Choose **Deactivated** to show the form on its own. |
 
-The name your emails come from is a separate setting, **Sender name** in [Email settings](/general-email-configuration/).
-New sites start with the same name in both. If you rename your marketplace here, change the sender name too.
+The name your emails come from is a separate setting, **Sender name** in [Email
+settings](/general-email-configuration/). New sites start with the same name in both. If you rename your
+marketplace here, change the sender name too.
 {: .tip}
+
+If a design from [AI Studio](/ai-page-builder/) sets your site name or description, the field says *Managed in AI
+Studio*. Change it there, or the next time you publish replaces what you type here.
+{: .note}
 
 Write the site description for people, not for search engines: say what members can buy or sell and where. A
 description stuffed with keywords looks like spam in Google's results.
@@ -71,12 +81,13 @@ Once you choose Directory or Both and save, the section also shows where everyth
 
 ## Listing types
 
-With the Nova theme, **Listing types** gathers the kinds of listing your site offers besides a fixed-price ad:
+**Listing types** gathers the kinds of listing your site offers besides a fixed-price ad:
 
 | Setting | What it does |
 | --- | --- |
 | **Auctions** | Sellers can list an item for bidding. Once on, a link opens the bidding rules. See [Auctions](/auctions/). |
 | **Vehicles pack** | Key specs, similar vehicles, compare, a finance calculator and a vehicle search on listings with a make or model. Once on, a link opens the finance calculator defaults. |
+| **Equipment pack** | The fields and tools for farm, construction and other machinery. |
 | **Property pack** | Floor plans on listings, a mortgage calculator and a property search section. See [Property and jobs packs](/property-and-jobs-packs/). |
 | **Jobs pack** | Apply with a CV on job offers, the applications list, and job search and *Post your CV* sections. Once on, a link opens **Job applications**. See [Property and jobs packs](/property-and-jobs-packs/). |
 
@@ -109,7 +120,14 @@ approval queue, and [Categories](/how-to-add-categories/) shows how to set a pri
 | **Ask for cookie consent** | Visitors choose which cookies they accept; analytics and ad code only load after they accept. Replaces the cookie notice. See [Cookie consent](/cookie-consent/). |
 | **Privacy & data for users** | Members can download their data and delete their account themselves. |
 | **Report this listing** | Visitors report a listing with a reason, and you decide in **Reports**. See [Reported listings](/flag-ad-inappropriate/). |
+| **Questions on listings** | Buyers ask a question on the listing and everyone sees the answer. See [Questions on listings](/listing-questions/). |
+| **Listing performance for sellers** and **Monthly report for sellers** | Sellers see how their listings are doing. See [Listing performance](/listing-performance/). |
+| **Deals** | Sellers add an offer with an end date to a listing. See [Deals](/listing-deals/). |
+| **Compare listings** | Buyers put listings side by side. See [Compare listings](/compare-listings/). |
 | **Terms pop-up** | Visitors must accept the page you choose (usually your terms of use) before they can use the site. See [Terms of use and age alert](/activate-access-terms-alert/). |
+
+In directory mode this section has a few more settings for business listings: see [Run a business
+directory](/directory-mode/).
 
 ## Sign-ups
 
@@ -119,6 +137,8 @@ each one in detail.
 | Setting | What it does |
 | --- | --- |
 | **Verify email addresses** | New members have to confirm their email address after registering. |
+| **Approve new members** | Every new account waits until you approve it. See [Joining and approval](/joining-and-approval/). |
+| **Single sign-on** | Members and your team sign in with your organisation's account. See [Joining and approval](/joining-and-approval/). |
 | **Allowed email domains** | Only addresses on these domains can sign up, for example `yourcompany.com` for a staff marketplace. Separate domains with commas. Leave it empty to allow everyone. |
 | **Blocked email domains** | Addresses on these domains can't sign up. Separate domains with commas. |
 | **Block email subdomains** | Blocks addresses on subdomains, such as `name@mail.example.com`, which spammers often use. |
@@ -135,6 +155,7 @@ To ask new members whether they're private or a business, see **Business sellers
 | **Date format** | How dates are written across your site. See below. |
 | **Price format** and **Decimal places** | How prices are written: currency symbol, its position, separators and decimals. See [Currency and price format](/how-to-currency-format/). |
 | **Distance units** | **Metric** or **Imperial**. Distances, for example "5 km from you" when [auto-locate](/auto-locate-visitors/) is on, use these units. |
+| **Prices in the buyer’s currency**, **Currencies offered** and **Exchange markup (%)** | Shows buyers prices in a currency they choose. See [Currency and price format](/how-to-currency-format/). |
 
 ### Time zone
 
@@ -187,7 +208,8 @@ in English, use a numeric format such as `d/m/Y`.
 
 Read [Multilingual sites](/how-to-activate-multilingual-mode/) before you switch this on: it changes which listings
 each visitor sees. To change the main language of your site or edit its wording, see
-[Language and translations](/how-to-change-language/).
+[Language and translations](/how-to-change-language/). To add a language and translate everything in one go, use
+[Translate my site](/ai-features/#translate-my-site).
 
 ## Sharing
 
@@ -203,12 +225,13 @@ copy link, with a picture of the listing. When it is off, your site shows the ol
 | **Sort locations A to Z** | Lists locations in alphabetical order everywhere, ignoring the order you set on the [Locations](/how-to-add-locations/) page. |
 | **Saved searches** | Buyers save a search and get an email when a new listing matches. See [Saved searches and alerts](/saved-searches/). |
 
-AI search and listings from a photo are switched on the **AI** page, not here. See
-[AI features and allowances](/ai-features/).
+On a multilingual site, **Translate listings automatically** is here too. AI search and listings from a photo are
+switched on in **AI features › Overview**. See [AI features and allowances](/ai-features/).
 
 ## Sign-in and contact
 
-**Email sign-in links** on every theme and, with the Nova theme, **Listing drafts**, the **WhatsApp** and
+**Email sign-in links** on every theme and, with the Nova theme, **Listing drafts**, **Remind sellers about unfinished
+listings** (an email about a draft they left for a day), the **WhatsApp** and
 **Telegram** buttons on listings, and **Phone numbers for signed-in visitors only**. See
 [Sign-up and login settings](/registration-and-login/#sign-in-and-contact-options).
 
@@ -219,22 +242,33 @@ Business accounts for dealers and shops, and the rules that go with them:
 | Setting | See |
 | --- | --- |
 | **Business accounts**, **Approve business accounts**, **Imports can add categories and locations** | [Business sellers](/business-sellers/) |
-| **Ask the account type at sign-up**, **Name of the private type**, **Name of the business type**, **Only business accounts can post** | [Private and business accounts](/account-types/) |
+| **Ask the account type at sign-up**, **Name of the private type**, **Name of the business type**, **Your own account types**, **Only business accounts can post** | [Private and business accounts](/account-types/) |
 
-The section also has **Sales dashboard for every seller** (see [Sales dashboard for sellers](/sales-dashboard/)) and,
-on some plans, **Seller storefronts** (see [Seller storefronts](/storefronts/)).
+The section also has **Sales dashboard for every seller** (see [Sales dashboard for sellers](/sales-dashboard/)),
+**Seller storefronts** and **Store teams** (see [Seller storefronts](/storefronts/)). Vehicle marketplaces also have
+**Dealers can import from their website** and a public **Dealer directory** (see [Business
+sellers](/business-sellers/)).
 
-## Trust & safety, messages and notifications
+## Trust & safety, messages, members and notifications
 
-- **Trust & safety**: verification requests, two-sided reviews and earned badges, plus **Double-blind reviews after
-  a deal** when reviews are on. See [Reviews and ratings](/review-system-works/) and [Verified members](/verified-user/).
-- **Messages** (when messaging is on): **Offers in chat**. See [Make an offer](/make-an-offer/).
-- **Notifications**: **Web push notifications** for new messages, search alerts and members' listings.
+- **Trust & safety**: verification requests, two-sided reviews, earned badges and **Licensed and Insured badges**,
+  plus **Double-blind reviews after a deal** when reviews are on. See [Reviews and ratings](/review-system-works/)
+  and [Verified members](/verified-user/).
+- **Messages** (when messaging is on): **Offers in chat** (see [Make an offer](/make-an-offer/)), how long offers
+  and quotes stay open, **Suggested replies**, and the tools to keep conversations safe: **Your admins can read all
+  conversations** and **Contact details in messages**. See [Messages between
+  members](/how-to-use-messaging-system/#keep-conversations-safe).
+- **Members**: who counts as a member, groups and the document library (see
+  [Members, groups and documents](/members-groups-documents/)), and how members protect themselves, such as blocking and
+  reporting each other or hiding their profile (see [Member safety and privacy](/member-safety-privacy/)).
+- **Notifications**: **Web push notifications** for new messages, search alerts and members' listings, **Email
+  preferences for users** (see [Emails](/automatic-emails-sent-to-users/#let-members-choose-their-emails)) and
+  **RSVP for events** (see [Event replies](/event-rsvp/)).
 
 ## Mobile apps
 
 With the Nova theme, **Mobile apps** has the **iOS and Android apps** switch for your own branded apps, included in
-the Marketplace plan. Once the apps are on and saved, it also has the **Apple Team ID** and **Android signing
+the All-in plan. Once the apps are on and saved, it also has the **Apple Team ID** and **Android signing
 certificate fingerprints** your apps need, and a link to set up push notifications to the app.
 
 ## Advanced
@@ -243,8 +277,8 @@ Only change these if you know what they do.
 
 | Setting | What it does |
 | --- | --- |
-| **API key** | The key apps and scripts use to work with your site through the [REST API](/api-documentation/). Treat it like a password. |
-| **Code in the page head and footer** | Moved to **Design › Custom code**. See [Add code to the head and footer](/html-in-head-element/). |
+| **API key** | The key apps and scripts use to work with your site through the [REST API](/api-documentation/). The mobile apps carry it, so treat it as public. For anything that changes your site, use a key from [API keys](/api-keys/). |
+| **Code in the page head and footer** | Moved to the **Custom code** page. See [Add code to the head and footer](/html-in-head-element/). |
 | **Ads.txt** | The contents of your `ads.txt` file, which ad networks such as Google AdSense ask for. The link under the field opens the live file. See [Banners and ad slots](/how-to-add-banner/). |
 | **Robots.txt** | The contents of your `robots.txt` file, which tells search engines what to crawl. The link under the field opens the live file. See [Search engine visibility](/allowdisallow-bots-crawlers/). |
 

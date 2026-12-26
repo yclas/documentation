@@ -7,7 +7,7 @@ permalink: /auto-post-social-media/
 redirect_from:
   - /facebook-integration-for-classifieds/
 keywords: social posting, auto post, autopost, social media, facebook, facebook page, telegram, telegram channel, telegram bot, botfather, twitter, x, tweet, pinterest, pin, pins, pinterest board, tiktok, tiktok photo, photo carousel, content posting api, tiktok audit, url prefix, verification file, instagram, share, share buttons, share kit, whatsapp, copy link, promote listings, post queue
-updated: 2026-11-02
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -26,8 +26,8 @@ it; a site that already posted to X keeps doing so.
 {: .steps}
 
 The page has one section per channel, each with its own switch, and a **Save** button at the bottom. Keys and
-secrets you have saved are never shown again: their fields stay empty with the hint *saved, leave empty to keep it*.
-Leave them empty to keep the saved value, or paste a new one to replace it.
+secrets you have saved are never shown again: their fields stay empty with the hint *Already set. Leave blank to keep
+it.* Paste a new value to replace it, or tick **Remove the saved key** to delete it.
 
 ## Only featured listings
 
@@ -238,7 +238,7 @@ buttons instead. To switch:
 3. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
-The Share button itself only appears while **Sharing buttons** is on under **Listings › Settings › Listing details**.
+The Share button itself only appears while **Sharing buttons** is on under **Listings › Listing settings › Listing details**.
 If **Share buttons** says *Set by Yclas support for your site*, ask us through **Support** to change it.
 
 ## Other ways to connect with Facebook

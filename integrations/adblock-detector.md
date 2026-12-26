@@ -5,7 +5,7 @@ section: integrations
 order: 110
 permalink: /adblock-detector/
 keywords: adblock, ad blocker, adblocker, ad block detector, banners, adsense, advertising revenue, popup
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -16,10 +16,11 @@ blocks ads and shows them a message asking them to switch the blocker off for yo
 ## Turn it on
 
 1. Go to **Add-ons** and open **AdBlock detector**.
-2. Click **Enable**.
+2. Switch on **Enable AdBlock detector**.
+3. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
-To switch it off, open the same page and click **Disable**.
+To switch it off, open the same page, switch it off and save again.
 
 ## What visitors see
 
@@ -34,7 +35,7 @@ see nothing.
 
 ## Change the message
 
-The title and text are part of your site's texts. To reword them, go to **Settings › Translations**, click
+The title and text are part of your site's texts. To reword them, go to **Settings › Languages**, click
 **Edit texts**, search for `Adblock detected` and `We noticed that you may have`, and type your own wording. See
 [Language and translations](/how-to-change-language/).
 

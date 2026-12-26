@@ -6,7 +6,7 @@ section: payments
 order: 61
 permalink: /safepay-sslcommerz/
 keywords: safepay, getsafepay, sslcommerz, ssl commerz, pakistan, bangladesh, rupee, pkr, taka, bdt, bkash, nagad, rocket, internet banking, mobile banking, card, store id, store password, api key, secret key, webhook, shared secret, endpoint, payment.succeeded, ipn, ipn url, sandbox, high risk, risk level, south asia
-updated: 2026-11-03
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -139,7 +139,7 @@ You can use the same SSLCommerz store on more than one site: each payment carrie
 SSLCommerz marks some payments as high risk. Your site doesn't confirm those by itself:
 
 - The buyer sees *Your payment is being reviewed. The site will confirm your order once it has been checked.*
-- You get an email at your **Sender email** (**Settings › Email**) with the subject
+- You get an email at your **Sender email** (**Email**) with the subject
   *SSLCommerz: a payment for order #… needs checking*.
 - Check the payment in your SSLCommerz panel. If it is genuine, open the order in **Orders** and click
   **Mark as paid** (see [Mark an order as paid](/how-to-manage-orders/#mark-an-order-as-paid)). If it is refused,
@@ -176,7 +176,7 @@ Neither gateway refunds from your admin panel. To give money back:
 See [Refunds and cancellations](/how-to-manage-orders/#refunds-and-cancellations).
 
 If a buyer pays the same order twice (say, with Safepay and then another method), the second payment doesn't apply the
-order again. Your site emails the address in **Sender email** (**Settings › Email**) with the subject
+order again. Your site emails the address in **Sender email** (**Email**) with the subject
 *Safepay: an extra payment for order #…* (or *SSLCommerz: …*), so you can check it in your dashboard and refund it.
 
 ## Before you go live

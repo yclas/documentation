@@ -5,7 +5,8 @@ section: listings
 order: 215
 permalink: /listing-deals/
 keywords: deals, deal, offers, special offer, promotion, discount, discount code, promo code, voucher, coupon on listing, deals page, limited time offer, show code, get this deal, redemptions, voucher, vouchers, qr code, mark as used, redeem voucher, deal report
-updated: 2026-10-27
+updated: 2026-12-26
+plans: Available on all plans
 ---
 
 Deals let a seller put an offer on their listing: *10% off your first visit*, *Free delivery this month*, *Two for one

@@ -6,8 +6,8 @@ order: 70
 permalink: /how-to-migrate-osclass-to-yclas/
 redirect_from:
   - /how-to-migrate-noahs-to-yclas/
-keywords: migrate, migration, move, move my site, switch, switch platform, osclass, flynax, laraclassifier, laraclassifieds, wordpress, directorist, hivepress, classified listing, adforest, open classifieds, noahs, import, importer, database export, sql, sql.gz, phpmyadmin, csv, transfer, undo import, google places, property feed, paste text
-updated: 2026-10-22
+keywords: migrate, migration, move, move my site, switch, switch platform, osclass, flynax, laraclassifier, laraclassifieds, wordpress, directorist, hivepress, classified listing, adforest, classipress, open classifieds, old links, redirect old addresses, keep google ranking, noahs, import, importer, database export, sql, sql.gz, phpmyadmin, csv, transfer, undo import, google places, property feed, paste text, keep old links after moving
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -26,7 +26,7 @@ It is on every plan, and only administrators can use it.
 | **Osclass** | A database export. |
 | **Flynax** | A database export. |
 | **LaraClassifier** | A database export. |
-| **WordPress: Directorist**, **HivePress**, **Classified Listing** or **AdForest** | A database export of the WordPress site. |
+| **WordPress: Directorist**, **HivePress**, **Classified Listing**, **AdForest** or **ClassiPress** | A database export of the WordPress site. |
 
 A **database export** is a `.sql` file (or a compressed `.sql.gz`) with your old site's tables. Most hosts let you
 make one in phpMyAdmin (**Export**, format **SQL**) or from their control panel's backup page. Export the whole
@@ -37,7 +37,7 @@ Anything else, such as Noah's Classifieds, a custom-built site or a big spreadsh
 use the CSV source.
 {: .tip}
 
-The same page has three more ways to add listings:
+The same page has more ways to add listings:
 
 - **Add listings from text**: paste posts from a Facebook group, a WhatsApp chat or an old page, and AI splits them
   into listings. See [Add listings from text](/how-to-import-ads/#no-spreadsheet-add-listings-from-text).
@@ -45,22 +45,21 @@ The same page has three more ways to add listings:
   data, included in your plan. See [Add businesses from open data](/import-businesses-open-data/).
 - **Add businesses from Google**: fill a business directory with real local businesses from a Google Places search.
   See [Import businesses from Google](/import-businesses-from-google/).
-- **Import from a property feed**: an estate agent's Kyero v3 or XML feed, with the property pack on. See
+- **Import from a feed**: listings from someone else's XML or JSON feed. See [Import from a feed](/import-listing-feed/).
+- **Import from a property feed**: an estate agent's Kyero, Rightmove / Zoopla BLM or other XML feed, with the property
+  pack on. See
   [Import from a property feed](/property-pack/#import-from-a-property-feed).
 
 ## Before you start
 
 - **Create your custom fields first** if you want listing details such as mileage or number of bedrooms to come
   across (CSV imports can fill them). See [Custom fields](/how-to-create-custom-fields/).
-- **Check the number of photos per listing**: **Photos per listing** under **Listings › Settings › Form fields**.
+- **Check the number of photos per listing**: **Photos per listing** under **Listings › Listing settings › Form
+  fields**.
   Photos beyond that number are left out.
 - **Check your plan's listing limit.** The import stops when your site reaches the number of listings your plan
   allows. See [Plans and billing](/plans-and-billing/).
 - **Keep the old site online** if you can. Photos are downloaded from it during the import.
-
-If you are signing up now, choose **I already have a site** in the sign-up questions: Yclas skips the starter
-categories and example content and opens **Move your site to Yclas** as soon as your site is ready. See
-[Create your marketplace](/how-to-get-a-free-classifieds-site/).
 
 ## Run the import
 
@@ -110,14 +109,34 @@ What doesn't come across:
 
 - **Passwords.** Yclas never copies passwords from another platform. Imported members get a random password and set
   their own with **Forgot password** on the login page.
-- **Pages, blog posts and settings.** Copy pages into **Pages** and posts into the [Blog](/how-to-create-a-blog/)
-  by hand, and set up your categories' icons and descriptions on your site.
+- **Pages, blog posts and settings.** Make your pages again on your new site and copy posts into the
+  [Blog](/how-to-create-a-blog/) by hand, and set up your categories' icons and descriptions on your site.
 - Custom field values from database exports. To fill custom fields, use a CSV file.
+
+## Old links keep working
+
+Links to your old listings, from Google, other websites or old emails, can take visitors to the same listing on your
+Yclas site. This works once your old domain points to Yclas: see [Connect your own domain](/custom-domain/).
+
+| You import from | Old addresses that keep working |
+| --- | --- |
+| **Osclass** | Listing addresses that end in `_i` and the listing's number. |
+| **WordPress** plugins | Listing addresses that end in the listing's name. Addresses such as `/?p=123` don't. |
+| **Another Yclas or Open Classifieds site** | Its listing addresses, which end in `.html`. |
+| **CSV file** | The ones you put in the **Old address (link on your old site)** column. |
+
+The preview tells you how many listings keep their old address. You don't need to do anything else: the import adds the
+[redirects](/redirects/) and switches **Redirects** on in **Settings › SEO**, unless you had switched it off yourself.
+They show there as **Imported**, and undoing the import removes them.
+
+Addresses from Flynax and LaraClassifier, and listings that come from feeds, aren't covered. Add the most important ones
+yourself in [Redirects](/redirects/#add-a-redirect-yourself).
 
 ## What to know about imported listings
 
-- **Nothing is sent.** Imported sellers and members get no emails, imported listings aren't posted to your
-  [social media](/auto-post-social-media/) channels, and they don't trigger listing alerts.
+- **Nobody is emailed.** Imported sellers and members get no emails, imported listings aren't posted to your
+  [social media](/auto-post-social-media/) channels, and they don't trigger listing alerts. If you use [webhooks](/webhooks/)
+  for listings, they are sent for imported listings too.
 - **They start a full listing period.** A listing that was live on the old site keeps its original date, unless your
   [expiry setting](/ad-expiration/) would already have expired it: then it is dated today, so it doesn't vanish the
   moment it arrives.
@@ -159,7 +178,7 @@ Your uploaded files are kept only while an import is in progress, in a private f
 - **Switch the domain over last.** When everything looks right, [connect your domain](/custom-domain/) to Yclas.
 - **Tell your members.** Send a [newsletter](/how-to-send-the-newsletter/) explaining the move and how to set a new
   password.
-- **Search engines need time.** Old listing addresses change. Submit your new [sitemap](/sitemap-classifieds-website/)
+- **Search engines need time.** Check that [old links keep working](#old-links-keep-working), and submit your new [sitemap](/sitemap-classifieds-website/)
   in Google Search Console to speed things up.
 
 Stuck on a large or unusual site? [Open a support ticket](/use-yclas-support-system/) with the platform you're coming

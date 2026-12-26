@@ -5,7 +5,7 @@ section: payments
 order: 515
 permalink: /marketplace-sales-report/
 keywords: marketplace sales, marketplace report, sales report, gmv, gross sales, gross merchandise value, take rate, commission earned, earnings, top sellers, sellers and buyers, sales between members, export sales, csv, marketplace analytics, how much sellers sold, sales per seller
-updated: 2026-10-22
+updated: 2026-12-26
 ---
 
 When members buy from each other on your site, the money belongs to the sellers, so the **Orders** page and
@@ -44,8 +44,9 @@ Sales count every way a buyer pays a seller on your site: [Buy Now](/pay-directl
 counted. If you sell in several currencies, each currency gets its own set of figures; they are never added
 together.
 
-**You earned** only includes sales paid by card through [Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connect),
-where your commission is taken automatically. Sales paid to the seller another way (PayPal to the seller,
+**You earned** only includes sales you take a commission on: card payments through
+[Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connect), and sales
+[you collect for your sellers](/transactions-and-withdrawals/#when-you-use-it). Sales paid to the seller another way (PayPal to the seller,
 Escrow.com, the eWallet) count as sales but earn you nothing here.
 {: .important}
 

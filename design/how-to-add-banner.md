@@ -5,7 +5,7 @@ section: design
 order: 90
 permalink: /how-to-add-banner/
 keywords: banner, ad, advert, advertising, adsense, ad slot, ads.txt, header banner, footer banner, sidebar banner, monetise, sponsor, image widget, text widget, ad slot widget, between listings, in-feed ad, sell banners, self-serve banners, buy a banner, advertise, advertise with us, advertisers, banner approval
-updated: 2026-11-21
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -17,24 +17,26 @@ places to put a banner, all without editing your theme.
 
 | Slot | Where it shows | Where to set it |
 | --- | --- | --- |
-| Header banner | At the top of every page, under the header. | **Design › Theme Options › General**: **Header banner, allows HTML** |
-| Home page only | On the home page, under the search area. | **Theme Options › Homepage**: **Homepage Only Header, allows HTML** |
-| Between listings | At a random position among the results on category and search pages. | **Theme Options › Listing**: **Listing random position banner, allows HTML** |
-| Footer banner | At the top of the footer, on every page. | **Theme Options › General**: **Footer banner, allows HTML** |
-| Sidebar, footer or post-a-listing page | Wherever you place the widget. | **Design › Widgets**: an **Image** widget or a **Text** widget |
-| Nova ad slots | Top of every page, every few listings in results, and on each listing page. | **Design › Widgets**: the three **Ad slot** areas. See [Ad slots in Nova](#ad-slots-in-nova). |
-| Whole site, automatic | Wherever the ad network decides. | **Design › Custom code**: **Code in the page head** (for example AdSense auto ads) |
+| Header banner | At the top of every page, under the header. | **Header banner**, in Appearance or Theme options |
+| Home page only | On the home page, under the search area. | **Home page HTML**, in Theme options (older sites). On a new site, add a section in [AI Studio](/ai-page-builder/). |
+| Between listings | At a random position among the results on category and search pages. | **Banner between listings**, in Appearance or Theme options |
+| Footer banner | At the top of the footer, on every page. | **Footer banner**, in Appearance or Theme options |
+| Sidebar, footer or post-a-listing page | Wherever you place the widget. | **Widgets**: an **Image** widget or a **Text** widget |
+| Nova ad slots | Top of every page, every few listings in results, and on each listing page. | **Widgets**: the three **Ad slot** areas. See [Ad slots in Nova](#ad-slots-in-nova). |
+| Whole site, automatic | Wherever the ad network decides. | **Custom code**: **Code in the page head** (for example AdSense auto ads) |
 
-The names above are Nova's. Most older themes have the same banner fields in their Theme Options; a few name them
-**HTML code for header banner** and **HTML code for footer banner**.
+**Where these pages are:** on a new site, **Appearance**, **Widgets** and **Custom code** are all under
+**Settings**. On an older site, **Theme options**, **Widgets** and **Custom code** are under **Classic design** or
+**Design** in the sidebar.
+{: .note}
 
 ## Add an image banner
 
 The simplest banner is a picture that links to the advertiser.
 
 1. Put the banner image online and copy its address. An image you've inserted in one of your pages appears under
-   **Media › Image library**, where **Copy URL** gives you the address.
-2. Go to **Design › Widgets** and add an **Image** widget.
+   **Settings › Media**, where **Copy URL** gives you the address.
+2. Open the **Widgets** page and add an **Image** widget.
 3. Choose where it goes (`sidebar` or `footer`), paste the address into **Enter the image URL** and the
    advertiser's address into **URL to redirect when clicked (Optional)**.
 4. Click **Add widget**.
@@ -67,7 +69,7 @@ AdSense code in any of them:
 | **Ad slot: between listings** | `ad_listings` | In the results on category and search pages, once every few listings. |
 | **Ad slot: listing page** | `ad_page` | Next to the details of each listing. |
 
-1. Go to **Design › Widgets**.
+1. Open the **Widgets** page.
 2. In **Add a widget**, find the **Text** widget and click **+ Add**.
 3. In **Where do you want the widget displayed?**, choose the slot by its code name, for example `ad_listings`.
 4. Paste your banner HTML or ad code and click **Add widget**.
@@ -119,15 +121,16 @@ views and clicks each has had.
 ### Approve or reject a banner
 
 When a banner is paid for, you get an email (*A banner is waiting for your approval*), and your dashboard shows
-**Banners to approve** under **Needs your attention**. Both open the **Banners** page, which is also on **Make money**, under **More ways to earn**:
+**Banners to approve** under **Needs your attention**. Both open the **Banners** page, which is also on **Make
+money**, under **More ways to earn**:
 
 - **Approve** starts the banner: it runs from now for the weeks bought, and the advertiser is emailed the end date.
 - **Reject** stops it and refunds the order. Write a **Reason, if you reject it (sent to the buyer)**. A Stripe
   payment is refunded straight away; for other payment methods the order is marked refunded and you send the money
   back yourself.
 
-The **Banners** page also lists the live banners with their views, clicks and end date. **Stop** ends one early, with
-the same refund as a rejection.
+The **Banners** page also lists the live banners with their views, clicks and end date. To end one early, choose
+**Stop and refund**, with the same refund as a rejection, or **Stop**, which refunds nothing and sends no email.
 
 ### Where bought banners show
 
@@ -147,7 +150,7 @@ its address.
 ## Add Google AdSense
 
 1. In AdSense, add your site and create an ad unit, or switch on **Auto ads**.
-2. For **Auto ads**, paste the AdSense code into **Code in the page head** in **Design › Custom code**.
+2. For **Auto ads**, paste the AdSense code into **Code in the page head** on the **Custom code** page.
    See [Add code to the head and footer](/html-in-head-element/).
 3. For a fixed ad unit, paste its code into one of the banner fields above, or into a **Text** widget.
 4. Add your ads.txt line (see below).

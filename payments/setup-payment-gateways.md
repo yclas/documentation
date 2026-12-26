@@ -6,7 +6,7 @@ section: payments
 order: 10
 permalink: /setup-payment-gateways/
 keywords: payments, payment gateway, payment settings, stripe, paypal, checkout, currency, test mode, sandbox, monetise, monetize, charge, earn money, payment methods, paid ads
-updated: 2026-11-03
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -33,7 +33,8 @@ There are two kinds of payment, and they use different payment methods.
 
 Members pay for these with any payment method you connect: card through Stripe, PayPal, one of the
 [other gateways](/other-payment-gateways/), or a [bank transfer or cash](/offline-payments/) that you confirm by hand.
-Regional options include [Paystack and M-Pesa](/paystack-mpesa/), [Omise and CCAvenue](/omise-ccavenue/),
+Regional options include [Flutterwave](/other-payment-gateways/#flutterwave) for many African countries,
+[Paystack and M-Pesa](/paystack-mpesa/), [Omise and CCAvenue](/omise-ccavenue/),
 [eWay and Braintree](/eway-braintree/), [crypto with CoinGate](/coingate/), [Xendit and VNPAY](/xendit-vnpay/) for Southeast Asia, [iyzico](/iyzico/) for Turkey,
 [Tap and Paymob](/tap-paymob/) for the Middle East and Egypt, [Safepay and SSLCommerz](/safepay-sslcommerz/) for
 Pakistan and Bangladesh, [Peach Payments and Chapa](/peach-chapa/) for southern and east Africa, and
@@ -46,14 +47,14 @@ the seller. Only three methods can do that, because the money has to reach each 
 - [PayPal](/paypal/#let-sellers-get-paid-through-paypal), paid straight to the seller's PayPal account.
 - [Escrow.com](/escrow-pay/), which holds the money until the buyer has received the item.
 
-On the Marketplace plan, a [shopping cart](/shopping-cart/) lets buyers pay several sellers in one card payment
-through Stripe Connect. What you keep from each sale is set in
+A [shopping cart](/shopping-cart/), included in the All-in plan and in the free trial, lets buyers pay several sellers
+in one card payment through Stripe Connect. What you keep from each sale is set in
 [Commission and service fees](/commission-and-service-fees/).
 
 ## Set up payments
 
 1. Go to **Add-ons** and connect at least one payment provider. Most sites use [Stripe](/stripe/),
-   [PayPal](/paypal/) or both.
+   [PayPal](/paypal/) or both. With Stripe you can open an account or connect yours in one click, without copying keys.
 2. Go to **Settings › Payments** and choose your **Currency**. It must be a currency your payment provider
    accepts.
 3. On the same page, switch on what you want to sell: **Sell featured listings**, **Bring to top** or
@@ -69,9 +70,9 @@ Prefer a guided set-up? **Make money** in the admin sidebar does all of this on 
 suggested prices, Stripe or PayPal, and the currency. See [Make money](/make-money/).
 {: .tip}
 
-Payment providers that have closed down or whose service no longer works with Yclas (Paymill, Paysbuy, SecurePay,
-Zenith GlobalPay and the old BitPay connection) are no longer listed in **Add-ons**. A site that already had one
-set up still sees it.
+Payment providers that have closed down or whose service no longer works with Yclas (Paymill, Paysbuy, SecurePay
+and Zenith GlobalPAY), and PagueloFacil, are no longer listed in **Add-ons**. A site that already had one set up still
+sees it.
 
 ## Settings › Payments at a glance
 
@@ -85,7 +86,7 @@ set up still sees it.
 | **Bring to top** and **Price** | Lets members pay to bump a listing back to the top. |
 | **VAT country**, **VAT number**, **VAT rate outside the EU** | Adds VAT to what members pay you. See [VAT and taxes](/eu-vat/). |
 
-The **Orders** button at the top of the page opens [Orders](/how-to-manage-orders/), where every payment is listed.
+The **View orders** button at the top of the page opens [Orders](/how-to-manage-orders/), where every payment is listed.
 
 ## What members see at checkout
 
@@ -111,7 +112,8 @@ for cash payments and for testing. Members never see it.
 
 Every payment integration has a test mode, so you can try the whole flow without real money:
 
-- **Stripe**: enter your test keys (they start with `pk_test_` and `sk_test_`) and pay with Stripe's test card
+- **Stripe**: enter your own test keys under **Advanced: use your own API keys** (they start with
+  `pk_test_` and `sk_test_`) and pay with Stripe's test card
   `4242 4242 4242 4242`, any future date and any CVC. Swap in your live keys when you are done.
 - **PayPal**: tick **Sandbox** and use a PayPal sandbox account.
 - **Other gateways**: most have a **Sandbox** box on their integration page.

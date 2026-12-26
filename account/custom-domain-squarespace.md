@@ -1,11 +1,11 @@
 ---
 title: Connect a Squarespace domain
-description: Point a Squarespace domain, including one moved over from Google Domains, to your Yclas site with one ALIAS record.
+description: Point a Squarespace domain, including one moved over from Google Domains, to your Yclas site with one CNAME record for www.
 section: account
 order: 24
 permalink: /custom-domain-squarespace/
-keywords: squarespace, square space, squarspace, squarespace domains, google domains, google domain, squarespace dns, alias record, squarespace defaults, point domain, connect domain squarespace, custom records
-updated: 2026-10-28
+keywords: squarespace, square space, squarspace, squarespace domains, google domains, google domain, squarespace dns, alias record, squarespace defaults, point domain, connect domain squarespace, custom records, domain forwarding, www, cname record
+updated: 2026-12-26
 ---
 
 This guide shows you where to add the one record Yclas needs when your domain is at Squarespace Domains. That
@@ -13,23 +13,32 @@ includes domains that were bought from Google Domains, which moved to Squarespac
 
 ## Before you start
 
-- Read [Connect your own domain](/custom-domain/) once, so you know the three steps.
+- Read [Connect your own domain](/custom-domain/) once, so you know the steps.
 - You manage the domain in Squarespace's domains dashboard. You don't need a Squarespace website.
 
-Yclas asks for a CNAME record on your domain itself (`@`), but Squarespace doesn't allow a CNAME there. It offers an
-**ALIAS** record instead, which points your domain to the same target. Use the ALIAS record below.
+Add a **CNAME** record for `www`, not an ALIAS record for `@`: an ALIAS can't be verified, so your site would never move.
+{: .important}
+
+Already connected your domain with a record on `@`? It keeps working: leave it as it is. See
+[Sites connected before](/custom-domain/#sites-connected-before).
 {: .note}
+
+## Start in Yclas
+
+Open **Settings › Domain & SSL** in your site's admin panel, type your domain and click **Connect my domain**. The page
+then shows the record to add, with copy buttons. Your site stays online at its current address the whole time. The
+full details are in [Connect your own domain](/custom-domain/#step-1-enter-your-domain).
 
 ## Add the record at Squarespace
 
 1. Sign in to Squarespace, open your domains dashboard and click your domain.
 2. Click **DNS** in the side panel. Squarespace may ask for your password again before you change anything.
-3. Delete any **A** or **AAAA** record whose host is `@`. If you see a **Squarespace Defaults** group, it holds these
-   records and pointed the domain at a Squarespace site: delete it with the bin icon and confirm. Leave your email
+3. If you see a **Squarespace Defaults** group, it points the domain and `www` at a Squarespace site: delete it with the
+   bin icon and confirm. Delete any other **A**, **AAAA** or **CNAME** record whose host is `www`. Leave your email
    records (**MX**, and **TXT** for SPF or DKIM) alone.
 4. Under **Custom records**, click **Add record** and fill in:
-   - **Type**: `ALIAS`
-   - **Host**: `@`
+   - **Type**: `CNAME`
+   - **Host**: `www`
    - **Data**: `transfer.yclas.com`
    - **TTL**: leave the default
 5. Click **Save**.
@@ -39,35 +48,31 @@ Deleting **Squarespace Defaults** disconnects the domain from any Squarespace we
 want if your marketplace is replacing that site.
 {: .warning}
 
-## Connect it in Yclas
+## Make the address without www work too
 
-Open **Domain & SSL** in your site's admin panel, type your domain without `www` and click **Connect my domain**. The
-full details are in [Step 3: Connect it in Yclas](/custom-domain/#step-3-connect-it-in-yclas).
+1. In your domains dashboard, open the domain, click **Website** and scroll to **Domain Forwarding Rules**.
+2. Click **Add rule** and enter `@` as the subdomain and `www.yourdomain.com` as the address to forward to.
+3. Under **Advanced settings**, choose **Permanent Redirect (301)** and leave **SSL** on. Save.
+{: .steps}
 
-## How long it takes
+## After you add the record
 
-It often works within an hour, but Squarespace says DNS changes can take 24 to 48 hours. Once we see the record, a
-free certificate is issued and your site switches to https on its own. See
-[SSL (https) turns on by itself](/custom-domain/#ssl-https-turns-on-by-itself).
-
-To send `www.yourdomain.com` to your site, delete the `www` record and set up a forward from `www` to
-`https://yourdomain.com` with Squarespace's domain forwarding. Squarespace's forwarding doesn't always work for
-`www` while the domain itself points elsewhere: if it doesn't, [open a ticket](/use-yclas-support-system/) and we'll
-help.
-{: .note}
+It often works within an hour, but Squarespace says DNS changes can take 24 to 48 hours. Once we see the record, a free certificate is issued and your site moves to
+`https://www.yourdomain.com` by itself. We email you when it's done. **Check again** on the **Domain & SSL** page looks
+straight away. See [Step 3: Wait while we check](/custom-domain/#step-3-wait-while-we-check).
 
 ## Troubleshooting
 
 | Problem | What to check |
 | --- | --- |
-| Squarespace refuses a CNAME with host `@` | That's expected. Use an **ALIAS** record as above. |
-| Squarespace won't save the ALIAS record | An A, AAAA or CNAME record for `@` is still there, often inside **Squarespace Defaults**. Delete it and try again. If it still refuses, open a ticket. |
-| The SSL page keeps saying **Waiting for your DNS record** | Check the ALIAS record's host is `@` and its data is exactly `transfer.yclas.com`. Allow up to 48 hours. |
+| Squarespace won't save the CNAME record | Another record or forwarding rule for `www` is still there, often inside **Squarespace Defaults**. Delete it and try again. |
+| Squarespace won't save the forwarding rule | An A, AAAA or ALIAS record for `@` is still there. Delete it. |
+| The **Domain & SSL** page says **Not found yet** | Check the record's host is `www` and its data is exactly `transfer.yclas.com`. Allow up to 48 hours. |
 | Email stopped working | An email record was deleted with the defaults. Add your provider's **MX** records back under **Custom records**. |
 
 ## Related guides
 
-- [Connect your own domain](/custom-domain/) — the full setup, SSL and troubleshooting.
+- [Connect your own domain](/custom-domain/) — the full setup, what each message means and troubleshooting.
 - [Connect a Cloudflare domain](/custom-domain-cloudflare/) — if your domain's DNS is on Cloudflare.
 - [Email addresses on your domain](/host-email-with-your-domain/) — keep your email working.
 - [Get help from Yclas support](/use-yclas-support-system/) — open a ticket if you're stuck.

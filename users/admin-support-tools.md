@@ -4,8 +4,8 @@ description: See what needs your attention, log in as a member to see what they 
 section: users
 order: 15
 permalink: /admin-support-tools/
-keywords: log in as user, login as user, impersonate, impersonation, see what a member sees, act as user, reported conversations, dispute, disputes, decide dispute, report conversation, audit log, who changed this setting, who deleted, activity log, needs your attention, to do, waiting, staging, staging copy, test site, copy of my site, try changes, report email, conversation reported email, reason for report, already reported, accounts to approve
-updated: 2026-11-21
+keywords: read all conversations, read private messages, contact details in messages, phone number filter, hide phone numbers, off-platform, log in as user, login as user, impersonate, impersonation, see what a member sees, act as user, reported conversations, dispute, disputes, decide dispute, report conversation, audit log, who changed this setting, who deleted, activity log, needs your attention, to do, waiting, staging, staging copy, test site, copy of my site, try changes, report email, conversation reported email, reason for report, already reported, accounts to approve
+updated: 2026-12-26
 ---
 
 When a member writes "it doesn't work for me", the quickest way to help is often to see the site through their eyes.
@@ -14,7 +14,8 @@ accountable:
 
 - **Needs your attention**: what is waiting for your team, on the dashboard.
 - **Log in as this user**: see the site exactly as one member sees it.
-- **Reported conversations**: read a conversation only when one of the people in it asks you to.
+- **Reported conversations**: read a conversation when one of the people in it asks you to, or any conversation if you
+  [switch that on](#read-all-conversations).
 - **Audit log**: who used these tools, and who changed settings, roles, users, listings, orders, reviews, disputes,
   banners and deposit claims.
 - **Staging copy**: a private copy of your site to try themes and settings on.
@@ -31,16 +32,21 @@ something is waiting for your team. Each line has a count and takes you to the p
 | --- | --- |
 | **Listings to review** | Listings waiting for [moderation](/how-ads-moderation-works/), or held by AI moderation. |
 | **New listing reports** | Reports about listings nobody has looked at yet. |
+| **Reported members to check** | [Reports about members](/member-safety-privacy/#reporting-members) and forum posts. |
+| **Listings to check: duplicates, reused photos, low prices** | Listings that automatic checks marked. |
 | **Reported conversations and disputes** | Conversations and [disputes](/disputes/) still open (see below). |
+| **New members to approve** | Accounts waiting for [your approval](/joining-and-approval/#approve-new-members). |
 | **Business accounts to approve** | [Business accounts](/account-types/) waiting for your approval, and accounts of [your own types](/account-types/#accounts-to-approve) that need it. |
+| **Sellers to verify** | [Verification requests](/review-system-works/#verification-requests) with a document to check. |
 | **Listing claims to check** | Claims on listings, on a [business directory](/directory-mode/). |
 | **Reviews to check** | Reviews held by [fake-review protection](/review-extras/#fake-review-protection). |
 | **Banners to approve** | Banners members [bought](/how-to-add-banner/#sell-banners-to-advertisers), waiting for approval. |
 | **Seller plan renewals that failed** | Plan renewals that failed in the last two weeks. |
 | **Security deposit claims to decide** | Claims on a booking's [security deposit](/paid-bookings/#security-deposits). |
+| **Seller withdrawals to pay** | Sellers who asked for the money in their balance. |
 
-Only lines with something waiting are shown, and the card disappears when nothing is. Moderators see the listings
-to review and the listing reports, if their role lets them open those pages. The counts are refreshed every two
+Only lines with something waiting are shown, and the card disappears when nothing is. Moderators only see lines for
+pages their role lets them open, such as the listings to review and the listing reports. The counts are refreshed every two
 minutes.
 
 ## Log in as a member
@@ -67,7 +73,8 @@ You can't log in as another administrator, a moderator, or a member who is marke
 
 ## Reported conversations
 
-Messages between members are private. A conversation only reaches you when someone in it asks:
+Messages between members are private. Unless you change the settings below, a conversation only reaches you when
+someone in it asks:
 
 - **Report**: any member can report a conversation from its menu (the **⋯** button in Nova), for example for
   harassment or a scam attempt.
@@ -85,10 +92,10 @@ reason, a link to that conversation and how many reported conversations are wait
 To protect your inbox, at most 10 of these emails go out in an hour; the rest still wait in the list. A problem with
 an order reported through the buyer's dispute form sends the [dispute emails](/disputes/) instead.
 
-Reported and disputed conversations appear under **Reported conversations** in the admin panel menu, with the type,
-who reported it, their reason and when; a dispute about an order also shows the order number. Click **Open** to read the whole
+Reported and disputed conversations appear under **Trust & safety › Reported conversations**, with the type,
+who reported it, their reason and when; a dispute about an order also shows the order number. Click **View** to read the whole
 conversation, from both sides. When you have dealt with it, click **Resolve**: the conversation becomes private again
-and you can no longer open it.
+and you can no longer open it. To remove a file someone sent, click **Delete file** under it: both members lose it.
 
 For a dispute about an order, the conversation page also shows the order and what the buyer says, with buttons to
 **Refund the buyer**, **Pay the seller** or **Close without a payment change**. Both sides are emailed your decision.
@@ -97,12 +104,43 @@ See [Disputes about an order](/disputes/#decide-a-dispute).
 Each time you open a conversation it is recorded in the audit log. The **Report** and **Open a dispute** options are
 in the Nova and Default themes; other themes with their own message pages may not show them yet.
 
+### Read all conversations
+
+Some marketplaces need to see every conversation, for example to stop scams or deals made off the site. It is off until
+you switch it on:
+
+1. Go to **Settings › General**.
+2. In **Messages**, switch on **Your admins can read all conversations**.
+3. Click **Save changes**.
+{: .steps}
+
+The sidebar item is then called **Trust & safety › Conversations**, with two tabs: **Reported** and **All
+conversations**. Search the second one by member name or email, listing title or thread number, and click **View**.
+
+Only administrators can do this, not moderators. Each conversation you open is recorded in the audit log, and members
+see a note on their messages: *The site's team can read conversations on this site.*
+
+### Contact details in messages
+
+You can stop members sending each other phone numbers, email addresses or links to take a deal off your site. In
+**Settings › General › Messages**, choose what happens in **Contact details in messages**:
+
+| Choice | What happens |
+| --- | --- |
+| **Off** | Nothing. This is the default. |
+| **Flag for review** | The message is delivered, and the conversation appears in **Reported conversations** as **Contact details detected**. |
+| **Hide the details** | They are replaced with *[contact details hidden]*. |
+| **Block the message** | The message isn't sent, and the sender is told why. |
+
+Under **Look for**, tick what counts: **Phone numbers**, **Email addresses** and **Links to other websites**. Your
+team's messages and links to your own site are never filtered.
+
 ## Audit log
 
 **Audit log**, under **Settings** in the admin panel menu, lists every time an administrator on your site:
 
 - logged in as a member, and returned to their own account;
-- opened a reported conversation, resolved a report, or decided a dispute about an order;
+- opened a conversation, deleted a file from one, resolved a report, or decided a dispute about an order;
 - made a change through the [MCP server](/mcp-server/) (an AI assistant), with the API key's name;
 - made a staging copy of the site.
 
@@ -120,8 +158,14 @@ It also records what administrators and moderators change in the admin panel:
 It also records, each with a readable label: **Deleted a review**, **Published a held review**, **Kept a review
 hidden**, **Put a consumer alert on a listing**, **Removed a consumer alert**, **Resolved a dispute**, **Sent a
 listing back with a reason**, **Approved a paid banner**, **Rejected a paid banner**, **Decided a security deposit
-claim** and **Added members to the weekly digest**. Changes a [store team](/storefronts/#store-teams) member makes
+claim** and **Added members to the weekly digest**. The same goes for approving, rejecting, inviting and anonymising
+members, adding money to a wallet, paying or rejecting withdrawals, and changes made by Yclas support or an AI
+assistant. Changes a [store team](/storefronts/#store-teams) member makes
 for a store show as **Store team member made a change**.
+
+Sign-ins of your team (administrators, moderators and other roles with admin access) are listed too: **Signed in**,
+**Failed sign-in**, **Sign-in refused: too many tries** and **Signed out**, and when one of them switched
+[two-step login](/2-step-authentication/) on or off.
 
 Each row shows when, which administrator, which member, and the IP address used. Nobody can edit or delete these rows
 from the admin panel. If a support tool can't record its entry, it refuses to run, so nothing goes unrecorded.

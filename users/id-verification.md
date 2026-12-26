@@ -6,7 +6,7 @@ section: users
 order: 42
 permalink: /id-verification/
 keywords: id verification, identity verification, id check, kyc, stripe identity, onfido, onfido studio, selfie, liveness, passport, driving licence, driver's license, identity card, verified seller, id verified, badge, webhook, workflow, automatic verification, decide automatically, verify my id
-updated: 2026-11-02
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -136,8 +136,8 @@ A check left unfinished for more than a day has expired: the seller is asked to 
 
 ## Your verification requests
 
-Requests checked online appear with the others: go to **Add-ons › Trust & safety** and click **Verification
-requests**.
+Requests checked online appear with the others: go to **Trust & safety › Verification requests** in the sidebar (it
+shows while one is waiting), or to **Add-ons › Trust & safety** and click **Verification requests**.
 
 - While a check isn't finished, the request says *Checked online by Stripe Identity: the seller has not finished, or
   the result is not in yet.* and only **Reject** is shown. **Approve** appears once the result is in.

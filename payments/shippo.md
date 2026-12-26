@@ -6,8 +6,8 @@ section: payments
 order: 535
 permalink: /shippo/
 keywords: shippo, live shipping rates, real-time shipping, carrier rates, calculated shipping, shipping calculator, ups, usps, fedex, dhl, royal mail, canada post, postage rates, parcel weight, package size, ship from, shipping origin, ship to, shipping address
-updated: 2026-10-22
-plans: Marketplace plan
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan), and the free trial
 ---
 
 A flat shipping price is either too high for a buyer next door or too low for one abroad. With Shippo, buyers give
@@ -18,7 +18,7 @@ Sellers stop guessing their shipping costs.
 account to ask for rates. It only asks for rates: no labels are bought, and sellers send their parcels as usual.
 
 Live shipping rates work in the [shopping cart](/shopping-cart/), with one-payment checkout through Stripe
-Connect, so they're part of the **Marketplace** plan with the **Nova** theme. They're off until you switch them on.
+Connect, and with the **Nova** theme. They're included in the All-in plan and the free trial, and they're off until you switch them on.
 {: .note}
 
 ## Switch live rates on

@@ -6,7 +6,7 @@ section: integrations
 order: 10
 permalink: /addons/
 keywords: addons, add-ons, plugins, extensions, features, enable, integrations, catalogue, catalog, blog, forum, faq, reviews, subscriptions, memberships, ewallet, bookings, social login, messaging, web push, add to home screen, adblock, auto locate, black list, trust and safety, automation, where is integrations, where are addons
-updated: 2026-10-22
+updated: 2026-12-26
 ---
 
 The **Add-ons** page is where you switch on everything optional on your marketplace. It has two kinds of cards:
@@ -36,20 +36,22 @@ The header tells you how many add-ons are on, and has a link to your site's **AP
 
 | Tab | What's in it |
 | --- | --- |
-| **Payments** | Payment gateways, plus Subscriptions, eWallet and Bookings. |
+| **Payments** | Payment gateways, accounting and sales tax services, plus Subscriptions, eWallet and Bookings. |
+| **Shipping** | EasyPost, ShipEngine and AfterShip, for live rates, labels and tracking. |
 | **Email** | Services that send your site's emails, and Mailchimp. |
-| **Automation** | Webhooks, API keys, the MCP server for AI assistants, and Zapier, Make, Google Sheets, Slack and HubSpot. Webhooks and the services that use them come with the Professional and Marketplace plans; API keys and the MCP server with the Marketplace plan. |
+| **Automation** | Webhooks, API keys, the MCP server for AI assistants, Your own front end, Calendar & video, and Zapier, Make, Pabbly Connect, Google Sheets, Slack and HubSpot. |
 | **Social** | Social posting, Facebook comments, Disqus and Smartarget. |
-| **Analytics** | Google Analytics, Algolia search, Logbee and the AdBlock detector. |
-| **Maps** | Google Maps and Auto locate. |
-| **Security** | Captchas, spam filters, two-step login, Social login, Black list and Trust & safety. |
-| **Vehicles**, **Media**, **Notifications** | Vehicle data, file and video uploads, and notifications. |
+| **Analytics** | Google Analytics, Plausible, Google Search Console, Google AdSense, Algolia search, Logbee and the AdBlock detector. |
+| **Maps** | Google Maps, Mapbox, Address autocomplete and Auto locate. |
+| **Security** | Captchas, spam filters, two-step login, ID verification, Social login, Black list and Trust & safety. |
+| **Vehicles**, **Media**, **Notifications** | Vehicle data and checks, file and video uploads, and notifications. |
 | **Content** | Blog, Forums, FAQ and Reviews. |
-| **Other** | Messaging, Add to home screen, and a few services such as OpenStreetMap and Sign in with Apple. |
+| **Other** | Messaging, Add to home screen, listing feeds, and a few services such as OpenStreetMap, Twilio and Sign in with Apple. |
+| **Enterprise** | Business tools such as Salesforce and Klaviyo. Only there on sites with Enterprise. |
 
 Administrators see every card. Members of other [roles](/roles-work-classified-ads-script/) only see the cards for
-the pages their role lets them open. Webhooks, API keys, the MCP server and the ready-made webhook add-ons (Zapier,
-Make, Google Sheets, Mailchimp, Slack, HubSpot) are for administrators only.
+the pages their role lets them open. Some are for administrators only, whatever the role: the automation tools, the blog,
+the eWallet, web push, shipping, sales tax, analytics, Stripe, Escrow and Mangopay.
 
 ## Switch a built-in feature on or off
 
@@ -58,12 +60,13 @@ Make, Google Sheets, Mailchimp, Slack, HubSpot) are for administrators only.
 3. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
-Some cards carry a **PRO** label from the days when they were paid extras; it doesn't tell you which plan a feature
-needs. A few features come with the Professional or Marketplace plan, such as memberships, bookings, webhooks, API keys
-and the MCP server: see [Compare plans](/compare-plans/#features-for-bigger-marketplaces).
+A card with an **All-in plan** or **Not on your plan** label is a feature your plan doesn't include right now. Everything
+is included in the **All-in** plan. During the free trial, a few developer tools, such as webhooks, API keys and the MCP
+server, stay locked until your plan is active. See [Compare plans](/compare-plans/).
 
 When you switch on a feature that has content to manage, a new item appears in the admin panel menu: **Blog**,
-**FAQ**, **Forum**, **Reviews**, **Subscriptions** or **Transaction**. Switching a feature off hides it from your
+**FAQ** or **Forum** under **Content**, **Reviews** under **Trust & safety**, **Subscriptions** or **Transactions** under
+**Orders**. Switching a feature off hides it from your
 site and the menu but keeps its content, so nothing is lost if you turn it back on.
 
 ## Built-in features
@@ -81,9 +84,9 @@ site and the menu but keeps its content, so nothing is lost if you turn it back 
 
 | Add-on | What it does | Guide |
 | --- | --- | --- |
-| **Subscriptions** | Charge members a recurring fee for a plan that lets them post. Professional and Marketplace plans. | [Membership plans](/membership-plans/) |
+| **Subscriptions** | Charge members a recurring fee for a plan that lets them post. | [Membership plans](/membership-plans/) |
 | **eWallet** | Members keep a balance on your site to pay and get paid. | [eWallet](/ewallet/) |
-| **Bookings** | Rentals and appointments: buyers book days, nights, hours or time slots on a calendar, and sellers accept or bookings are instant. Professional and Marketplace plans; paid bookings on the Marketplace plan. | [Bookings](/bookings/) |
+| **Bookings** | Rentals and appointments: buyers book days, nights, hours or time slots on a calendar, and sellers accept or bookings are instant. | [Bookings](/bookings/) |
 
 ### Security and trust
 

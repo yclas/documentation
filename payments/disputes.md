@@ -6,23 +6,23 @@ section: payments
 order: 600
 permalink: /disputes/
 keywords: dispute, disputes, open a dispute, report a problem, problem with an order, item not received, not as described, damaged, refund the buyer, pay the seller, buyer protection, held payment, chargeback, bank dispute, resolve dispute, customer opened a chargeback
-updated: 2026-11-21
-plans: Professional and Marketplace plans
+updated: 2026-12-26
+plans: All-in plan (and the older Professional and Marketplace plans), and the free trial
 ---
 
 Most sales go smoothly. When one doesn't, the buyer needs somewhere to turn, and you need the facts to decide
 fairly. With disputes, a buyer who paid through your site can report a problem with their order. You read their
 conversation with the seller and decide: refund the buyer, pay the seller, or close it.
 
-Disputes are part of the **Professional** and **Marketplace** plans, for every sale paid on your site:
+Disputes are included in the All-in plan and in the free trial, for every sale paid on your site:
 [Buy Now](/pay-directly-from-ad/), accepted [offers](/make-an-offer/) and [quotes](/request-a-quote/), and the
-[shopping cart](/shopping-cart/) (Marketplace plan). There's nothing to switch on. They work with the **Nova** and
+[shopping cart](/shopping-cart/). There's nothing to switch on. They work with the **Nova** and
 **default** themes.
 {: .note}
 
 ## Hold the money until delivery
 
-A dispute is most useful when the seller hasn't been paid yet. On the Marketplace plan, switch on **Pay sellers after
+A dispute is most useful when the seller hasn't been paid yet. Switch on **Pay sellers after
 delivery** on the **Commission on sales** page (the [Stripe escrow](/stripe/#hold-the-money-until-the-buyer-has-the-item-stripe-escrow)
 setting): the money then waits until the buyer confirms they received the item, and while a dispute is open it stays
 on hold, even if the order would otherwise be marked as received automatically.
@@ -49,7 +49,8 @@ What happens next:
 
 - the buyer's message is posted in their conversation with the seller, so the seller can answer there;
 - the seller and your site's administrators get an email, with a button that opens the disputes;
-- the conversation appears in **Reported conversations** in your admin panel.
+- the conversation appears in **Reported conversations** in your admin panel (called **Conversations** if you've allowed
+  administrators to [read all conversations](/admin-support-tools/#read-all-conversations)).
 
 If the buyer sorts it out with the seller and clicks **Mark as received** after all, their dispute closes in the
 seller's favour, and the seller is paid.
@@ -57,7 +58,7 @@ seller's favour, and the seller is paid.
 ## Decide a dispute
 
 1. Click **Trust & safety** › **Reported conversations** in the sidebar. Disputes about an order show *Dispute* with the order number.
-2. Click **Open**. You see the order (amount, buyer, seller, whether it was shipped or received), what the buyer
+2. Click **View**. You see the order (amount, buyer, seller, whether it was shipped or received), what the buyer
    says, and the whole conversation between them.
 3. Write your decision in the box. It is emailed to the buyer and the seller.
 4. Click one of the buttons and confirm.
@@ -65,16 +66,23 @@ seller's favour, and the seller is paid.
 
 | Button | What happens |
 | --- | --- |
-| **Refund the buyer** | The order is cancelled, what the seller was due is taken back, and the buyer is refunded to their card. |
+| **Refund the buyer** | The buyer is refunded to their card, and what the seller was due (and your commission) is taken back. It works whether or not the item has been shipped. |
 | **Pay the seller** | The order is marked as received and the seller is paid. |
 | **Close without a payment change** | No money moves: they sorted it out, or you settled it elsewhere. |
 
-**Refund the buyer** and **Pay the seller** only show for a card payment through Stripe that is still on hold
-(payments held until delivery, not yet received or cancelled). For anything else, the page tells you why, and you
-settle it in that payment account (Stripe, PayPal, Escrow.com…) and then close the dispute.
+**Refund the buyer** and **Pay the seller** only show for an order that isn't received or cancelled, when it was:
 
-If Stripe refuses a refund, nothing is said to the buyer or seller and the dispute opens again, so you can check the
-order in [Orders](/how-to-manage-orders/) and try again.
+- a card payment through Stripe that is still on hold (payments held until delivery); or
+- a sale [you collected for the seller](/transactions-and-withdrawals/#when-you-use-it). If the buyer didn't pay by card
+  through Stripe, the refund is taken off the seller's balance and you send the money back to the buyer yourself.
+
+For an accepted offer or a won auction paid to the seller through Stripe Connect, you can pay the seller here, but you refund
+the buyer in your Stripe Dashboard and then close the dispute. For anything else, the page tells you why, and you settle it in
+that payment account (Stripe, PayPal, Escrow.com…) and then close the dispute.
+
+If Stripe refuses a refund, nothing changes: the buyer isn't refunded, nobody is emailed and the dispute stays open. If
+Stripe doesn't answer in time, the page asks you to refund the buyer again within a day. The buyer is never refunded
+twice.
 {: .important}
 
 **Resolve** in the list of reported conversations also closes a dispute without a payment change, and tells both

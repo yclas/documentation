@@ -5,7 +5,7 @@ section: tools
 order: 60
 permalink: /how-to-set-crons/
 keywords: cron, crontab, scheduled jobs, scheduled tasks, automatic, expiry emails, digest, sitemap, run now, social posting queue, web push, site import cleanup
-updated: 2026-10-20
+updated: 2026-12-26
 ---
 
 Some of what your marketplace does isn't triggered by a visitor clicking something, but by the clock: telling a
@@ -42,10 +42,22 @@ In the admin panel, go to **Tools** and scroll to **Scheduled jobs**. For each j
 | Social posting queue | Sends waiting [social media posts](/auto-post-social-media/), retries the ones that failed, and makes the pictures for Nova's share buttons. | Every 10 minutes |
 | Web push | Sends [web push notifications](/push-notifications/) to members' browsers and phones. | Every minute |
 | Site import cleanup | Deletes the working files of old [imports](/how-to-migrate-osclass-to-yclas/) and expired exports. | Daily |
+| Dispatch Saved Search Digest, Saved Search Alerts | Email members new listings that match their [saved searches](/saved-searches/). | Daily / every five minutes |
+| Business feeds sync | Continues [business sellers'](/business-sellers/) bulk imports and stock feeds. | Every five minutes |
+| Trust badges | Works out which sellers earned a [badge](/review-system-works/#earned-badges). | Daily |
+| Close ended auctions | Ends [auctions](/auctions/) whose time has passed. | Every minute |
+| Send webhooks | Sends your [webhooks](/webhooks/) and retries the ones that failed. | Every minute |
+| Paid bookings | Moves [paid bookings](/paid-bookings/) along: unanswered requests, ended bookings, payouts and reminders. | Every 10 minutes |
+| Listing translations | Translates new listings, if automatic translation is on. | Every five minutes |
+| Purge job applications | Deletes stored CVs after 30 days, and the application records after 12 months. | Daily |
+| Purge listing drafts | Deletes unfinished listings nobody has changed for 30 days. | Daily |
+
+Your table may be shorter or longer: some features, such as [WhatsApp notifications](/whatsapp-notifications/) or
+abandoned cart reminders, add their own job when you start using them.
 
 Jobs for features you don't use simply have nothing to do when they run. Some jobs, such as **Social posting queue**,
-**Web push** and **Site import cleanup**, stay **Off** until you start using their feature, and switch themselves on
-(and sometimes off again) as needed. Jobs for features that aren't available on your site stay **Off**.
+**Web push**, **Send webhooks** and **Site import cleanup**, stay **Off** until you start using their feature, and switch
+themselves on (and sometimes off again) as needed. Jobs for features that aren't available on your site stay **Off**.
 
 ### Reading the schedule
 

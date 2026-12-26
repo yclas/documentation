@@ -6,7 +6,7 @@ section: users
 order: 630
 permalink: /sales-dashboard/
 keywords: sales dashboard, seller dashboard, seller stats, statistics, sales report, revenue, payouts, commission, views, profile views, contacts, top listings, export orders, csv, analytics for sellers, business directory
-updated: 2026-10-22
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -44,8 +44,10 @@ quantity, amount, currency, whether it was paid or refunded, and how it was paid
 
 Sales count everything paid through your site for the seller's listings: [Buy Now](/pay-directly-from-ad/), accepted
 [offers](/make-an-offer/) and [quotes](/request-a-quote/), [auctions](/auctions/) and the [shopping cart](/shopping-cart/). Commission and
-payouts come from sales paid by card with [Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connect); with
-other payment methods they stay at zero.
+payouts come from sales paid with [Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connect), from cart
+orders, and from sales where your site collects the money and owes it to the seller (see
+[Transactions and withdrawals](/transactions-and-withdrawals/)). When a buyer pays the seller directly, they stay at
+zero.
 
 ## Good to know
 
@@ -60,7 +62,7 @@ other payment methods they stay at zero.
 ## Related guides
 
 - [Business sellers](/business-sellers/) — the business dashboard, bulk import and stock feeds.
-- [Seller storefronts](/storefronts/) — give sellers a store page on the Marketplace plan.
+- [Seller storefronts](/storefronts/) — give sellers a store page of their own.
 - [Stripe and Stripe Connect](/stripe/) — card payments and your commission.
 - [Checkout, payments and invoices for members](/member-payments/) — My Sales and My Payments.
 - [Marketplace sales report](/marketplace-sales-report/) — all sales between members, for you.

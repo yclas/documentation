@@ -6,8 +6,8 @@ section: payments
 order: 537
 permalink: /shipping-labels/
 keywords: easypost, shipengine, aftership, shipping label, shipping labels, buy label, print label, postage, carrier rates, live rates, real-time shipping, ups, usps, fedex, dhl, tracking, tracking number, track parcel, parcel tracking, delivery status, out for delivery, delivered, delivery email, webhook, webhook secret, api key, test key, sandbox, sellers buy labels, label allowance, parcel size, ship order, add tracking
-updated: 2026-11-02
-plans: Marketplace plan
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan), and the free trial
 ---
 
 <div class="summary" markdown="1">
@@ -25,7 +25,7 @@ Two add-ons in **Add-ons › Shipping** take care of shipping for marketplaces t
 - **AfterShip** follows every tracking number. Buyers see the delivery status on their order and get an email when
   the parcel is out for delivery and when it is delivered.
 
-You can use either one, or both. They are part of the **Marketplace** plan, like
+You can use either one, or both. They are included in the All-in plan and the free trial, like
 [live shipping rates with Shippo](/shippo/), and only admins can open their pages. Each one uses your own account
 with the service, which bills you for it: check their current prices with them.
 

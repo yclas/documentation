@@ -6,8 +6,8 @@ section: payments
 order: 525
 permalink: /sale-prices/
 keywords: sale price, sale, on sale, discount, discounted price, strikethrough price, crossed out price, was price, promotion, limited time offer, scheduled sale, quantity discount, bulk discount, volume discount, tiered pricing, price tiers, wholesale, minimum order, minimum quantity, maximum quantity, per order limit, bundle, bundles, buy together, set, kit, product bundle, my bundles
-updated: 2026-10-22
-plans: Professional and Marketplace plans
+updated: 2026-12-26
+plans: All-in plan (and the older Professional and Marketplace plans), and the free trial
 ---
 
 Shops sell more with a few simple promotions: a summer sale, 10% off when you buy ten, a desk and chair together for
@@ -20,9 +20,8 @@ less. Three switches let your sellers run them on their own listings:
 | **Bundles** | Several of their listings together for less. | The [shopping cart](/shopping-cart/) |
 
 All three are off until you switch them on, on the **Commission on sales** page (in **Make money**, click **Manage**
-on the **Take a commission on sales** card). Sale prices are part of the **Professional** and **Marketplace** plans.
-Quantity pricing and bundles work through the shopping cart, which is part of the **Marketplace** plan, with the
-**Nova** theme and one-payment checkout through Stripe Connect.
+on the **Take a commission on sales** card). They're included in the All-in plan and in the free trial.
+Quantity pricing and bundles work through the shopping cart, with the **Nova** theme and one-payment checkout through Stripe Connect.
 {: .note}
 
 If a switch says *Set by Yclas support for your site*, ask us through **Support** to change it.
@@ -36,11 +35,8 @@ If a switch says *Set by Yclas support for your site*, ask us through **Support*
 3. Click **Save**.
 {: .steps}
 
-Sale prices also work during the free trial, and sites on an older plan that's no longer sold keep them. After the
-trial, on the Starter plan, the
-**Sale prices** switch is greyed out with *Included in the Professional plan and up* and a **See plans** link. Sales
-aren't offered, shown or charged, and listings sell at their regular price. Sales sellers already set are kept, and
-apply again after an upgrade.
+On an older plan without sale prices, the switch is greyed out and listings sell at their regular price. Sales sellers
+already set are kept, and apply again if your plan includes them later.
 
 ### How a seller puts a listing on sale
 

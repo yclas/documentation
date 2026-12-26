@@ -6,7 +6,7 @@ section: payments
 order: 57
 permalink: /peach-chapa/
 keywords: peach, peach payments, peachpayments, chapa, south africa, kenya, mauritius, ethiopia, rand, zar, kes, shilling, mur, rupee, birr, etb, usd, eft, m-pesa, mpesa, telebirr, cbe birr, entity id, client id, client secret, merchant id, allowlisted domains, secret key, chaseck, webhook, webhook secret, sandbox, test key, hosted checkout, african payments
-updated: 2026-11-03
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -73,7 +73,7 @@ or M-PESA. Then they come back to your site.
 | **Entity ID** | From **Checkout › API keys** in your Peach dashboard. |
 | **Merchant ID** | From the same page. |
 | **Client ID** | From the same page. Your site uses it with the Client Secret to sign in to Peach's API. |
-| **Client Secret** | From the same page. Once saved it isn't shown again (*Saved: leave empty to keep it*). |
+| **Client Secret** | From the same page. Once saved it isn't shown again (*Already set. Leave blank to keep it.*). |
 | **Remove the saved keys (switches Peach Payments off)** | Shown once a Client Secret is saved. Tick it and save to delete all four keys and the webhook secret and stop taking Peach payments. |
 | **Sandbox** | Uses Peach's sandbox (testsecure.peachpayments.com) with the keys from your sandbox dashboard, so no real money is charged. Turn it off to accept real payments. |
 | **Webhook URL** | Read only. Sent to Peach with every checkout, so you don't need to add it in the dashboard. |
@@ -127,7 +127,7 @@ with telebirr, CBE Birr, M-Pesa, bank or card, whichever your Chapa account offe
 
 | Setting | What it does |
 | --- | --- |
-| **Secret Key** | The key that lets your site create payments in your Chapa account and check them. Once saved it isn't shown again (*Already set. Leave blank to keep it.*). Tick **Remove the saved keys (switches Chapa off)** to switch Chapa off. |
+| **Secret Key** | The key that lets your site create payments in your Chapa account and check them. Once saved it isn't shown again (*Already set. Leave blank to keep it.*). Tick **Remove the saved key** and save to delete it, with the webhook secret, and stop taking Chapa payments. |
 | **Webhook secret** | Optional. The secret hash you choose in your Chapa dashboard: webhooks not signed with it are refused. |
 | **Webhook URL** | Read only. Each payment already tells Chapa to call it. You can also add it in your Chapa dashboard (**Settings › Webhooks**). |
 
@@ -167,7 +167,7 @@ Neither gateway refunds from your admin panel. To give money back:
 See [Refunds and cancellations](/how-to-manage-orders/#refunds-and-cancellations).
 
 If a buyer pays the same order twice, the second payment doesn't apply the order again. Your site emails the address
-in **Sender email** (**Settings › Email**) with the subject *Peach: an extra payment for order #…* (or *Chapa: …*),
+in **Sender email** (**Email**) with the subject *Peach: an extra payment for order #…* (or *Chapa: …*),
 so you can check it in your dashboard and refund it.
 
 ## Before you go live

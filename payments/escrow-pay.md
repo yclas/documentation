@@ -5,7 +5,7 @@ section: payments
 order: 140
 permalink: /escrow-pay/
 keywords: escrow, escrow.com, escrow pay, safe payment, secure payment, buyer protection, hold payment, inspection period, vehicles, machinery, high value, api key
-updated: 2026-10-20
+updated: 2026-12-26
 ---
 
 With [Escrow.com](https://www.escrow.com), the buyer's money is held by a licensed escrow company until the buyer
@@ -13,7 +13,7 @@ has received the item and accepted it. Only then is the seller paid. It removes 
 deals between strangers, which makes it popular on marketplaces for vehicles, machinery, boats and domain names.
 
 Yclas connects each sale on your marketplace to an Escrow.com transaction. Buyers and sellers each use their own
-Escrow.com account. Escrow payments are part of the **Marketplace** plan.
+Escrow.com account. Escrow payments are included in the All-in plan.
 
 If you want card payments with a hold on the money but without sending everyone to Escrow.com, look at the
 [Stripe escrow flow](/stripe/#hold-the-money-until-the-buyer-has-the-item-stripe-escrow) instead.
@@ -23,7 +23,9 @@ If you want card payments with a hold on the money but without sending everyone 
 
 - **Every member needs an Escrow.com account.** While Escrow is on, members are sent to their profile to connect
   Escrow.com before they can post a listing, and buyers need it to confirm delivery.
-- **Payments are in US dollars.** Escrow transactions are always created in USD, whatever your site's currency.
+- **Five currencies only.** Escrow.com payments work for listings priced in US dollars, euros, British pounds,
+  Australian dollars or Canadian dollars. The buyer pays in the listing's currency; in any other currency, the
+  payment is refused with *Escrow.com does not take payments in …*.
 - **The seller pays the Escrow.com fee.** It is taken from the seller's side of each transaction.
 - **Buyers must register** on your site to pay with Escrow.
 
@@ -34,7 +36,7 @@ If you want card payments with a hold on the money but without sending everyone 
 3. To try it out first, tick **Sandbox**: transactions then go to Escrow.com's test environment, and members must
    connect test accounts from escrow-sandbox.com.
 4. Click **Save**.
-5. Make sure the **Price** field is on in **Listings › Settings › Form fields**.
+5. Make sure the **Price** field is on in **Listings › Listing settings › Form fields**.
 {: .steps}
 
 Listings with a price now show a **Buy Now** button, and checkout offers **Pay with Escrow**.
@@ -58,8 +60,8 @@ Yclas checks the details with Escrow.com and shows **Escrow connected.**
    again.
 4. The seller ships the item and clicks **Mark as shipped** in **My Sales**.
 5. When it arrives, the buyer clicks **Mark as received** in **My Payments**.
-6. The buyer has an inspection period of three days to check the item and accept it on Escrow.com. Escrow.com then
-   pays the seller.
+6. The buyer has an inspection period of three days to check the item. If it's fine, they click **Mark as accepted** in
+   **My Payments**, or accept it on Escrow.com. Escrow.com then pays the seller.
 {: .steps}
 
 On the Nova theme, **My Sales** appears in the account menu only when PayPal's **Buy Now button** or Stripe Connect

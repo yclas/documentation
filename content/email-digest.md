@@ -5,7 +5,7 @@ section: content
 order: 80
 permalink: /email-digest/
 keywords: digest, email digest, weekly email, daily email, monthly email, new listings email, round-up, retention, re-engagement, existing members, coming up, events, community
-updated: 2026-10-22
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -49,8 +49,8 @@ way to bring a quiet community back to life.
 {: .steps}
 
 Only members who agreed to receive emails, whose account is active and who signed in during the last 12 months are
-added, on **Weekly**. Members who already chose a frequency keep it. Each of them can change or stop the digest from
-their profile or with the email's unsubscribe link.
+added, on **Weekly**. Members who already chose a frequency keep it, and members who stopped the digest themselves
+aren't added. Each of them can change or stop the digest from their profile or with the email's unsubscribe link.
 
 <div class="note" markdown="1">
 This needs your own [email service](/general-email-configuration/), like newsletters do:
@@ -89,8 +89,8 @@ the listings whose event falls between today and shortly after the next digest, 
 If there are no new listings in the period and no events coming up, nothing is sent. A week with no new listings
 but events coming up still sends a digest, so members of a community or events site hear about what's on.
 
-On a [multilingual site](/how-to-activate-multilingual-mode/) with a **language** [user custom field](/users-custom-fields/),
-each member gets the digest in their own language.
+On a [multilingual site](/how-to-activate-multilingual-mode/) with a **language** [user custom
+field](/users-custom-fields/), each member gets the digest in their own language.
 
 ## Change the wording
 
@@ -103,8 +103,8 @@ To word one frequency differently, add a template with the key *digest-daily*, *
 
 ## Tips
 
-- **All new listings** suits most marketplaces. **Featured listings only** turns the digest into extra exposure you can sell with
-  [featured listings](/how-to-create-featured-plan/).
+- **All new listings** suits most marketplaces. **Featured listings only** turns the digest into extra exposure you
+  can sell with [featured listings](/how-to-create-featured-plan/).
 - Ten to twenty listings is a good length: enough to be useful, short enough to read on a phone.
 - The digest goes out through your [email service](/general-email-configuration/). With many members, use your own
   service rather than the built-in one so it isn't held back.

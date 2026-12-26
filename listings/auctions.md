@@ -4,15 +4,16 @@ description: Let sellers put an item up for bidding instead of a fixed price, wi
 section: listings
 order: 210
 permalink: /auctions/
-keywords: auction, auctions, run an auction, run auctions, hold an auction, bid, bidding, bids, highest bidder, reserve price, buy now, buy it now, starting price, proxy bidding, maximum bid, anti-sniping, outbid, countdown, relist, auction cancelled, cancelled auction, bidders emailed
-updated: 2026-10-27
+keywords: auction, auctions, run an auction, run auctions, hold an auction, bid, bidding, bids, highest bidder, reserve price, buy now, buy it now, starting price, proxy bidding, maximum bid, anti-sniping, outbid, countdown, relist, auction cancelled, cancelled auction, bidders emailed, ending soon, auction reminder, remind bidders, last chance, when buy it now ends, rate the seller, auction review
+updated: 2026-12-26
+plans: Available on all plans
 ---
 
 Auctions let a seller list an item for bidding instead of at a fixed price. Members bid until the end time, and the
 highest bidder wins. They suit collectables, vehicles, machinery, livestock and anything where the right price is
 hard to guess.
 
-Auctions are part of the **Professional** and **Marketplace** plans and work with the **Nova** theme.
+Auctions work with the **Nova** theme, the default for new marketplaces.
 {: .note}
 
 ## Switch auctions on
@@ -40,6 +41,18 @@ Once auctions are on, a link under the switch (*Who may bid, bidding increments 
 
 Click **Save** when you're done.
 
+### Before the end
+
+The same page decides what happens as an auction gets close to its end:
+
+| Setting | What it does |
+| --- | --- |
+| **Buy it now ends** | When bidders can no longer buy at the buy-now price: **When the bidding reaches the Buy it now price** (the default), **After the first bid**, **When the reserve price is met**, or 12, 24, 48 or 72 hours before the end. |
+| **Remind bidders** | Sends one email 1, 3, 12, 24 or 48 hours before the end to everyone who has bid and to members who saved the listing as a [favourite](/add-chosen-ads-favourites/). **No reminder** is the default. |
+
+If **Buy it now** ends a number of hours before the auction does, the same people also get one *last chance to buy it now*
+email, a day before it ends. There is no separate switch for it.
+
 ## How sellers create an auction
 
 On the post form, the seller ticks **List this as an auction instead of a fixed price** and fills in:
@@ -66,7 +79,8 @@ as needed to stay in the lead, up to their maximum. Others see the price, not th
 maximum, the earlier bid wins. Anyone can open **See bid history**.
 
 When someone bids higher, the previous leader gets an email (*auction-outbid*) so they can bid again. If the auction
-has a buy-now price, bidders also see **Buy it now for …** until the bidding passes it.
+has a buy-now price, bidders also see **Buy it now for …** until it ends under the rule you chose in
+[Before the end](#before-the-end).
 
 ## When the auction ends
 
@@ -79,6 +93,11 @@ has a buy-now price, bidders also see **Buy it now for …** until the bidding p
 Members can't buy an auction listing at its listed price with **Buy Now**: the auction decides the price. For winners
 to pay online, set up payments for sales as for [Buy Now](/pay-directly-from-ad/). Paid orders appear in
 [Orders](/how-to-manage-orders/) like any other sale.
+
+### Reviews after an auction
+
+If [reviews](/review-system-works/) are on, the winner and the seller can review each other once the sale has gone
+through: straight away when the winner pays on your site, otherwise 21 days after the auction ended.
 
 ### Relisting an item that didn't sell
 
@@ -101,7 +120,8 @@ If an auction ends with no bids, below the reserve, or the winner doesn't pay wi
 - If you switch auctions off, auctions that have already started still run to the end, so their bidders aren't let
   down. No new ones can be created.
 - Reword the auction emails in [Email templates](/automatic-emails-sent-to-users/): *auction-outbid*, *auction-won*,
-  *auction-won-seller*, *auction-reserve-not-met*, *auction-ended-seller* and *auction-cancelled*.
+  *auction-won-seller*, *auction-reserve-not-met*, *auction-ended-seller* and *auction-cancelled*. The reminder emails
+  have a built-in text; for your own wording, add templates named *auction-ending* and *auction-buy-now-ending*.
 
 ## Related guides
 

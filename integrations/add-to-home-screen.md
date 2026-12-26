@@ -5,7 +5,7 @@ section: integrations
 order: 100
 permalink: /add-to-home-screen/
 keywords: add to home screen, install, install banner, app, progressive web app, pwa, mobile app, icon, android, iphone, manifest, offline, web push
-updated: 2026-10-20
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -17,14 +17,16 @@ nothing and needs no app store.
 
 The installed app uses your site's touch icon, so upload one first:
 
-1. Go to **Design › Theme Options**.
-2. Upload an image in the field labelled *Upload your apple-touch-icon*.
+1. Go to **Design › Theme options** (**Design › Classic design › Theme options** on some Nova sites).
+2. Upload an image under **Home screen icon**.
 3. Click **Save changes** in the bar at the bottom of the page.
 {: .steps}
 
-Use a square PNG of at least **512 × 512 pixels**, with your logo centred and some space around it. The panel
-suggests 57 × 57 pixels, but that is only enough for old iPhones: Android uses your icon at up to 512 pixels and a
-small image looks blurry. See [Logo and favicon](/add-logo-classifieds-website/).
+On newer sites there is no **Theme options** page: open [AI Studio](/ai-page-builder/), go to **Name and logo**, upload
+the icon there and publish.
+
+Use a square PNG of at least **512 × 512 pixels**, with your logo centred and some space around it. Android
+uses your icon at up to 512 pixels, and a small image looks blurry. See [Logo and favicon](/add-logo-classifieds-website/).
 {: .tip}
 
 If you try to enable the add-on without an icon, the panel says *Please, first upload your apple-touch-icon icon on
@@ -68,7 +70,7 @@ installing your site is also what lets members get web push notifications.
 | --- | --- |
 | App name | **Site Name** in **Settings › General**. Long names are shortened under the icon. |
 | Description | **Site Description** in **Settings › General**. |
-| Icon | The apple-touch-icon in **Design › Theme Options**. |
+| Icon | The home screen icon you uploaded, in **Design › Theme options** or in AI Studio under **Name and logo**. |
 
 To change them, change those settings: the installed app picks up the new ones over time, or when it is reinstalled.
 

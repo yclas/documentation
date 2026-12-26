@@ -6,8 +6,8 @@ section: listings
 order: 810
 permalink: /calendar-sync/
 keywords: calendar sync, google calendar, outlook, outlook calendar, microsoft 365, office 365, two-way sync, 2-way sync, busy times, double booking, availability, google meet, meet link, microsoft teams, teams link, zoom, zoom link, video call, video meeting, online meeting, join link, oauth, client id, client secret, redirect uri, google cloud console, entra, azure, app registration, zoom app marketplace, connect calendar, connect again, appointments, sessions, lessons, consultations
-updated: 2026-11-02
-plans: Professional and Marketplace plans (with bookings)
+updated: 2026-12-26
+plans: All-in plan (and the older Professional and Marketplace plans), and the free trial
 ---
 
 <div class="summary" markdown="1">
@@ -29,8 +29,7 @@ Google Calendar or Outlook once, and from then on:
   Microsoft Teams or Zoom link, sent to the buyer and the seller when the booking is accepted.
 
 It works with bookings, [test drives](/vehicles-pack/#book-a-test-drive) and
-[viewings](/property-pack/#book-a-viewing-and-open-houses), which come with the **Professional** and **Marketplace**
-plans. It's off until you switch it on, and uses apps you create with Google, Microsoft and Zoom yourself; those
+[viewings](/property-pack/#book-a-viewing-and-open-houses), which are included in the **All-in** plan. It's off until you switch it on, and uses apps you create with Google, Microsoft and Zoom yourself; those
 providers don't charge for this.
 
 Bookings already have a one-way **Calendar link** (see [Bookings](/bookings/#how-sellers-make-a-listing-bookable)):
@@ -54,7 +53,7 @@ the providers you want to offer.
 
 Each provider shows a label: **Your app** once your own keys are saved, **Available** when an app is already set up
 for your site, and **Not available** when sellers can't connect it yet. Secrets are never shown again: leave the
-field empty to keep the saved one, or tick **Remove the saved secret**.
+field empty to keep the saved one, or tick **Remove the saved key**.
 
 If the page says *Bookings are off on this site*, switch on [bookings](/bookings/#switch-bookings-on), test drives or
 viewings first.

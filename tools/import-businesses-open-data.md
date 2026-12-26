@@ -5,7 +5,7 @@ section: tools
 order: 24
 permalink: /import-businesses-open-data/
 keywords: open data, overture maps, import businesses, seed directory, fill directory, empty directory, add businesses, local businesses, bulk add businesses, free business data, business records, claim listing, no api key
-updated: 2026-10-28
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -23,15 +23,16 @@ import then fills in the business fields so that businesses can claim their list
 
 ## How many businesses you can add
 
-Each plan includes a number of business records a month. Every business a search brings back counts as one record,
+Your plan includes a number of business records a month. Every business a search brings back counts as one record,
 and the count starts again on the 1st of each month.
 
 | Plan | Business records a month |
 | --- | --- |
 | Free trial | 200 |
-| Starter | 1,000 |
-| Professional | 5,000 |
-| Marketplace | 20,000 |
+| **All-in**, in the first 3 months | 1,000 |
+| **All-in**, after that | 5,000 |
+
+Sites on an [older plan](/compare-plans/) keep the number that came with it.
 
 Need more for a launch? [Contact support](/use-yclas-support-system/) and we can add extra records to your site.
 
@@ -80,7 +81,7 @@ their listing and add their own.
 
 The listings belong to an administrator, so they count as unclaimed: each business sees **Claim this business** on its
 listing. A business with an email address at its website's domain confirms with a code and gets the listing straight
-away; other claims wait for you in **Listings › Claims**. Contact the businesses you imported to tell them they are
+away; other claims wait for you in **Trust & safety › Claims**. Contact the businesses you imported to tell them they are
 listed and invite them to claim it: [Recruit sellers](/recruit-sellers/) keeps that list for you. See
 [Claims](/directory-mode/#claims-let-businesses-take-over-their-listing).
 
@@ -92,7 +93,7 @@ To take an import back, use **Undo** as for any import: see [Undo an import](/ho
 | --- | --- |
 | *We couldn't find "…" on the map. Try a city name.* | Type the name of a town or city, with its state or country if it's ambiguous. |
 | *Say what kind of business, in English* | **What** needs a word in English, such as *plumbers* or *restaurants*. |
-| *This month's business records for your plan are used up.* | Wait for the 1st of the month, move to a bigger plan, or ask support for extra records. |
+| *This month's business records for your plan are used up.* | Wait for the 1st of the month, or ask support for extra records. |
 | *It is taking too long. Please try again later.* | Very large areas take longest: try a smaller **Within (km)** or a lower **Up to**. |
 
 ## Open data or Google?

@@ -7,8 +7,8 @@ permalink: /how-to-use-messaging-system/
 redirect_from:
   - /chat-seller/
   - /add-chat-room-classifieds-website/
-keywords: messages, messaging, inbox, chat, contact seller, contact button, message button, send message, no contact between users, can't contact seller, members can't message, conversation, reply, spam, archive, custom order, offer, whatsapp, skype, telegram, attachments, attach file, attach photo, send photo, send pdf, file in message, sort inbox, unread first, needs your action, to do, read receipts, seen, read receipt, message read, report conversation, profile contact form, contact form spam
-updated: 2026-10-27
+keywords: read all conversations, monitor messages, hide phone numbers, block contact details, contact details filter, messages, messaging, inbox, chat, contact seller, contact button, message button, send message, no contact between users, can't contact seller, members can't message, conversation, reply, spam, archive, custom order, offer, whatsapp, skype, telegram, attachments, attach file, attach photo, send photo, send pdf, file in message, sort inbox, unread first, needs your action, to do, read receipts, seen, read receipt, message read, report conversation, profile contact form, contact form spam
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -49,11 +49,11 @@ Buyers can also offer their own price inside a conversation: see [Make an offer]
 
 | | Email contact form | Messaging |
 | --- | --- | --- |
-| Who can contact a seller | Anyone, unless you switch on **Require Login to Contact** in **Listings › Settings** | Signed-in members only. Visitors who click **Send Message** are asked to sign in first. |
+| Who can contact a seller | Anyone, unless you switch on **Require login to contact** in **Listings › Listing settings** | Signed-in members only. Visitors who click **Send Message** are asked to sign in first. |
 | Where replies happen | In each member's own mailbox | In **Messages**, inside each member's account |
 | Email addresses | The seller sees the buyer's email address | Stay private on both sides |
-| Attachments | Buyers can attach a file if **Upload file** is on in **Listings › Settings** | Up to 5 photos or PDFs per reply in the conversation, if **Attachments** is on (the **Upload file** option is hidden) |
-| Price offers | No | Buyers can add a price to their message if **Price on Contact Form** is on in **Listings › Settings** |
+| Attachments | Buyers can attach a file if **File attachments** is on in **Listings › Listing settings** | Up to 5 photos or PDFs per reply in the conversation, if **Attachments** is on (the **File attachments** option is hidden) |
+| Price offers | No | Buyers can add a price to their message if **Price offers** is on in **Listings › Listing settings** |
 | Contact from a member's profile | Sent by email | Starts a direct conversation |
 
 ## Members can't contact a seller
@@ -62,9 +62,9 @@ If buyers say there's no way to reach a seller, or sellers never hear from buyer
 
 | What you notice | Check |
 | --- | --- |
-| No **Send Message** button on any listing | Switch on **Contact Form** in **Listings › Settings › Listing details** and click **Save changes**. See [Listing page and form fields](/how-to-manage-advertisement-fields/). |
+| No **Send Message** button on any listing | Switch on **Contact form** in **Listings › Listing settings › Listing details** and click **Save changes**. See [Listing page and form fields](/how-to-manage-advertisement-fields/). |
 | No button on one listing | The button only shows on published listings. A listing that is waiting for approval, unpaid or expired has none. |
-| Visitors click the button and are asked to sign in | That's expected with messaging on, or with **Require Login to Contact** switched on. Visitors need an account to send a message. |
+| Visitors click the button and are asked to sign in | That's expected with messaging on, or with **Require login to contact** switched on. Visitors need an account to send a message. |
 | Buyers send messages, sellers never get them | With the email form, the message goes to the seller's email address: see [Emails aren't arriving](/troubleshooting-email-errors/). With messaging, it's in the seller's **Messages** inbox, with a notification email. |
 | You'd rather members talk by phone or WhatsApp | Switch on the **Phone** field, or the WhatsApp, Skype and Telegram buttons (below). |
 
@@ -154,20 +154,56 @@ a payment. You need payments set up first: see [Take payments on your marketplac
 [Let members sell with Buy Now](/pay-directly-from-ad/). Custom orders work in the Nova and default themes and some
 older themes; Mercury and other themes based on Atlantic don't offer **Create custom order**.
 
+## Keep conversations safe
+
+Two switches in **Settings › General › Messages** help you keep scams and deals outside your site out of the inbox. Both
+are off until you switch them on.
+
+**Contact details in messages** decides what happens when a member writes a phone number, an email address or a link:
+
+| Option | What happens |
+| --- | --- |
+| **Off** | Nothing. Messages are sent as written. |
+| **Flag for review** | The message is sent, and the conversation appears in **Reported conversations** for you to check. |
+| **Hide the details** | The message is sent with *[contact details hidden]* in their place. |
+| **Block the message** | The message isn't sent, and the member sees why. |
+
+Under **Look for**, choose what counts: **Phone numbers**, **Email addresses** and **Links to other websites**.
+Links to your own site, and messages from your team, are never filtered.
+
+**Your admins can read all conversations** adds an **All conversations** tab under **Trust & safety ›
+Conversations**, where administrators can search conversations by member, email, listing or number. Members see a
+note in their inbox that you can read messages, and each time a conversation is opened it's recorded in the **Audit
+log**. Moderators don't get this tab. Mention it in your privacy policy.
+{: .important}
+
+Conversations that members [report](/admin-support-tools/#reported-conversations) are always there for you to read,
+whatever you choose here. [Admin support tools](/admin-support-tools/#read-all-conversations) explains both switches in
+more detail.
+
+## After a sale
+
+When a buyer pays for an item, the sale opens (or continues) their conversation about it with an automatic message,
+so the two can agree on delivery or pick-up. **Open the conversation** is on the buyer's *Purchase complete* page,
+in **My payments** and in the seller's **Sales**.
+
 ## Spam protection
 
 Messages to sellers go through the same checks as your other forms: [captcha](/set-recaptcha-website/), Akismet
 and, when it is on, the [blacklist](/activate-blacklist-works/), which stops members marked as spammers from sending
 anything. The contact form on a member's profile always shows a captcha to visitors who aren't signed in, even if
-you switched **Captcha** off, because bots use it to send spam to sellers. On top of that, one visitor can contact at most 20 listings every ten minutes, and sending the same
-message about the same listing twice within ten minutes only delivers it once.
+you switched **Captcha** off, because bots use it to send spam to sellers. On top of that, one visitor can contact
+at most 20 listings every ten minutes, and sending the same message about the same listing twice within ten minutes
+only delivers it once.
+
+Once you mark a member as spam, the messages they sent are hidden from the people they wrote to.
 
 ## WhatsApp, Skype and Telegram buttons
 
 You can also show buttons that open a chat with the seller in WhatsApp, Skype or Telegram. They work with or without
 messaging. Each is a [user custom field](/users-custom-fields/) with a reserved name:
 
-1. Go to **Settings › User Custom Fields** and click **New field**.
+1. Go to **Settings › User fields** and click **New field**.
 2. Enter the **Name** `whatsapp`, `skype` or `telegram` (exactly that, in lower case) and a label members will
    understand, such as *WhatsApp number*.
 3. Switch on **Show on sign-up** if new members should fill it in when they register, and save.
@@ -188,5 +224,6 @@ For public discussion rather than private messages, use the [forum](/add-forums-
 - [Make an offer](/make-an-offer/) — buyers offer their own price in the conversation.
 - [Fight spam](/how-to-avoid-spam-in-my-site/) — every tool against spam.
 - [Admin support tools](/admin-support-tools/#reported-conversations) — handle conversations members report.
-- [Questions and answers on listings](/listing-questions/) — public questions on the listing page, answered once for every buyer.
+- [Questions and answers on listings](/listing-questions/) — public questions on the listing page, answered once
+  for every buyer.
 {: .cards}

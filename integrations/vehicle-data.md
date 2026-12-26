@@ -6,7 +6,7 @@ section: integrations
 order: 80
 permalink: /vehicle-data/
 keywords: cars, vehicles, motors, car dealer, car marketplace, vehicle catalogue, built-in catalogue, carquery, auto-data, autodata, make, model, year, generation, brand, vin, vin decoder, decode vin, finance calculator, car finance, vehicles pack, dropdown, custom fields, carquery not working
-updated: 2026-10-22
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -34,16 +34,16 @@ catalogue, which turns CarQuery off for you.
 
 ### Use the built-in catalogue
 
-The quickest way is from Custom Fields, which adds a complete set of vehicle fields and switches the vehicles pack on:
+The quickest way is from Custom fields, which adds a complete set of vehicle fields and switches the vehicles pack on:
 
-1. Go to **Listings › Custom Fields**.
+1. Go to **Listings › Custom fields**.
 2. Under **Vehicles**, click **Add vehicle catalogue** and confirm. This adds **Body type**, **Fuel**, **Transmission**,
    **Mileage**, **Engine**, **Colour**, **Doors**, **Condition**, **First registration year**,
    **Trade-in accepted** and **VIN**, skipping any you already have (a VIN field of your own, such as *Chassis
    number*, counts). It also switches the vehicles pack on.
 3. You land on the **Vehicle catalogue** page. Under **Built-in free catalogue**, click **Use this**. This adds the
    **Make**, **Model** and **Year** fields.
-4. The new fields apply to every category. Open each one in **Listings › Custom Fields** and limit it to your vehicle
+4. The new fields apply to every category. Open each one in **Listings › Custom fields** and limit it to your vehicle
    categories.
 {: .steps}
 
@@ -54,10 +54,14 @@ None of these fields is required, so members can always post. The make and year 
 load the catalogue's scripts.
 
 If your site was created as a vehicle marketplace, the catalogue may already be chosen without its fields. Custom
-Fields then says *Your site uses the built-in vehicle catalogue: add the vehicle fields to get make, model and year on
+fields then says *Your site uses the built-in vehicle catalogue: add the vehicle fields to get make, model and year on
 your posting form.* Click **Add vehicle catalogue**, or **Create the make, model and year fields** on the Vehicle
 catalogue page.
 {: .tip}
+
+The same page has two more sections for sites that sell more than cars: **Vehicle types** (motorcycles, boats,
+trucks and others) and **More vehicle fields**. See [Vehicle types](/vehicle-fields/#vehicle-types) and
+[More vehicle fields](/vehicle-fields/#more-vehicle-fields).
 
 ### Use Auto-Data
 
@@ -68,7 +72,7 @@ catalogue page.
 
 Yclas checks the token with Auto-Data and creates three required, searchable dropdown fields: **Brand**, **Model** and
 **Generation**. They apply to every category and are required, so straight away open each one in
-**Listings › Custom Fields** and choose only your vehicle categories, or members posting a sofa would have to pick a
+**Listings › Custom fields** and choose only your vehicle categories, or members posting a sofa would have to pick a
 car brand.
 
 If the panel says **Invalid token** although you copied the token correctly, [contact support](/use-yclas-support-system/).
@@ -86,9 +90,9 @@ The pack reads your vehicle fields by their names, so it also works with make an
 
 ### Finance calculator and vehicle search
 
-If your plan includes the [AI page builder](/ai-page-builder/), the pack adds two sections for your Nova pages: a
+The pack adds two sections for the Nova pages you design in [AI Studio](/ai-page-builder/): a
 **Vehicle search** (make, model, year, price, mileage and trade-in) and a **Finance calculator** that estimates a
-monthly payment. Set the calculator's starting interest rate and loan term in **Listings › Settings**, under
+monthly payment. Set the calculator's starting interest rate and loan term in **Listings › Listing settings**, under
 **Vehicles** (**Default interest rate (%/year)** and **Default term (months)**). Visitors can change both.
 
 ## What members see

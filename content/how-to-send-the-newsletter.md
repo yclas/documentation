@@ -5,8 +5,8 @@ description: Send one email to all your members or a group of them, or set up em
 section: content
 order: 70
 permalink: /how-to-send-the-newsletter/
-keywords: newsletter, mailing, email members, email users, announcement, bulk email, mass email, subscribers, unsubscribe, marketing email, send email to all users, automated emails, email series, drip campaign, welcome series, welcome email, onboarding emails, nudge, come back email, win back, re-engagement, open rate, click rate, email tracking
-updated: 2026-10-27
+keywords: newsletter, newsletter test, preview newsletter, mailing, email members, email users, announcement, bulk email, mass email, subscribers, unsubscribe, marketing email, send email to all users, automated emails, email series, drip campaign, welcome series, welcome email, onboarding emails, nudge, come back email, win back, re-engagement, open rate, click rate, email tracking
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -23,15 +23,21 @@ Newsletters go out through your own email service, not through Yclas's built-in 
 at once from a shared service would hurt delivery for everyone, and your own service lets you track and protect
 your sender reputation.
 
-Go to **Email**. If the **Newsletters** card says **Needs your own email service**, choose SMTP, Mailgun or
-Elastic Email under **Email Service** first. See [Email settings](/general-email-configuration/),
-[SMTP](/smtp-configuration/), [Mailgun](/mailgun/) and [Elastic Email](/configure-elasticemail-yclas/).
+Go to **Email**. If the **Newsletters** card says **Needs your own email service**, choose SMTP or Elastic Email
+under **Email service** first. See [Email settings](/general-email-configuration/), [SMTP](/smtp-configuration/) and
+[Elastic Email](/configure-elasticemail-yclas/).
+
+If you send through Mailgun, the card says **Not available with Mailgun yet**. Connect Mailgun through
+[SMTP](/smtp-configuration/) instead to send newsletters.
+{: .note}
 
 ## Who receives newsletters
 
 Only members who agreed to receive emails get newsletters. Each member controls this with **Subscribed to emails**
 in their profile, and every email has an **Unsubscribe** link in its footer that switches it off. Members are
-subscribed when they create an account.
+subscribed when they create an account. With
+[email preferences](/automatic-emails-sent-to-users/#let-members-choose-their-emails) on, members who switched off
+**Announcements and newsletters** are left out too.
 
 The **Newsletters** card shows how many subscribed members you have, and how many of them have featured listings,
 have no published listings, or haven't signed in for three months. Check these numbers before you write, so you know
@@ -39,11 +45,12 @@ how big each group is.
 
 ## Send a newsletter
 
-1. Go to **Email** and, in the **Newsletters** card, click **Write a newsletter**.
-2. Under **To**, tick one or more groups (see the table below).
-3. Fill in **From** (the name members see as the sender) and **From Email** (where replies go).
+1. Go to **Marketing › Newsletter**, or to **Email** and click **Write a newsletter** in the **Newsletters** card.
+2. Under **To**, tick one or more groups (see the table below). Each shows how many members it has.
+3. Fill in **From** (the name members see as the sender) and **From email** (where replies go).
 4. Write the **Subject** and the **Message**.
-5. Click **Send**.
+5. Click **Send me a test** and read the email in your own inbox.
+6. Click **Send** and confirm.
 {: .steps}
 
 You'll see **Email sent** when the newsletter has gone out, or an error if your email service refused it.
@@ -54,24 +61,25 @@ If **Write a newsletter** takes you back to the **Email** page instead of openin
 
 | Group under **To** | Who it includes |
 | --- | --- |
-| **All active users.** | Every active member who is subscribed to emails. |
-| **Users with featured ads.** | Members with a published listing that is, or has been, featured. |
-| **Users with featured ads expired.** | Members with a published listing whose featured period has ended: a good group for a "feature it again" offer. |
-| **Users without published ads.** | Active members who have never had a listing on your site: a good group for a "post your first listing" nudge. |
-| **Users not logged last 3 months** | Members who haven't signed in for three months: a good group for a "here's what's new" email. |
-| **Users marked a spam** | Members you marked as spammers. You'll rarely need this one. |
+| **All active members** | Every active member who is subscribed to emails. |
+| **Members with featured listings** | Members with a published listing that is, or has been, featured. |
+| **Members whose featured listings expired** | Members with a published listing whose featured period has ended: a good group for a "feature it again" offer. |
+| **Members without published listings** | Active members who have never had a listing on your site: a good group for a "post your first listing" nudge. |
+| **Members who haven't signed in for 3 months** | Members who haven't signed in for three months: a good group for a "here's what's new" email. |
+| **Members marked as spam** | Members you marked as spammers. You'll rarely need this one. |
 
-Groups overlap: a member with a featured listing is also in **All active users.** Tick only the groups you need,
-because a member who belongs to several ticked groups can receive the newsletter more than once.
-{: .warning}
+Groups overlap, and that's fine: a member who belongs to several ticked groups gets the newsletter once.
+{: .note}
+
+If you use [member tags](/member-timeline/#send-a-newsletter-to-one-tag), **Members tagged** sends the newsletter
+to one tag.
 
 ## Write a newsletter people read
 
 - **One message per email.** Say what's new and what you'd like members to do, with one link.
 - **A clear subject.** "New: free featured listings this weekend" beats "Newsletter #12".
 - **Short and personal.** Write as the owner of the marketplace, not as a company.
-- **Check it before you send.** There is no preview or undo, so write the text in your own email program first,
-  send it to yourself and read it on your phone.
+- **Check it before you send.** There is no undo, so use **Send me a test** and read it on your phone first.
 - **Not too often.** Once or twice a month is plenty for most marketplaces. Send more and members unsubscribe or
   mark you as spam, which hurts all your emails.
 

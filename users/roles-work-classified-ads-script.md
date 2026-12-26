@@ -5,7 +5,7 @@ section: users
 order: 20
 permalink: /roles-work-classified-ads-script/
 keywords: roles, permissions, admin, administrator, moderator, translator, staff, team, access, privileges, delegate
-updated: 2026-10-20
+updated: 2026-12-26
 ---
 
 Every account on your marketplace has a role. The role decides which parts of the admin panel that person can open.
@@ -17,12 +17,14 @@ the keys to your payments, settings and members.
 | Role | Who it's for | What it can do |
 | --- | --- | --- |
 | **user** | Every member who signs up | Their own account only: profile, listings, messages, favourites, orders and wallet. No admin panel. |
-| **translator** | Someone who translates your site | Everything a user can do, plus **Settings › Translations**. |
-| **moderator** | Someone who looks after listings and content | Everything a user can do, plus **Listings** (All listings and Moderation), **Categories**, **Locations**, **Blog**, **Design › Menu** and **Settings › Translations**. |
+| **translator** | Someone who translates your site | Everything a user can do, plus **Settings › Languages**. |
+| **moderator** | Someone who looks after listings and content | Everything a user can do, plus **All listings**, **Categories**, **Locations**, **Moderation**, **Reports**, **Blog** and **Settings › Languages**. |
 | **admin** | You and anyone you fully trust | Everything. |
 
-New members always get the **user** role. Only an administrator can change it. Moderator and editor roles for your
-team are part of the **Professional** and **Marketplace** plans.
+New members always get the **user** role. Only an administrator can change it.
+
+Listings that administrators and moderators post themselves go live straight away: they skip moderation, email
+confirmation and any posting fee.
 
 Moderators and translators can see the admin panel sidebar, but a link outside their permissions tells them
 they don't have access. Members with the **user** role who open the admin panel are sent to their own account pages.
@@ -32,7 +34,7 @@ they don't have access. Members with the **user** role who open the admin panel 
 
 1. Go to **Users** and find the person (they need an account first; ask them to sign up or click **Add user**).
 2. Click **Edit**.
-3. Choose the new **Role** and click **Submit**.
+3. Choose the new **Role** and click **Save**.
 {: .steps}
 
 The new permissions apply the next time the person signs in. If they're already signed in, ask them to sign out and
@@ -48,10 +50,10 @@ if that happens.
 
 When none of the built-in roles fits, for example a "support" person who may only see orders, create your own.
 
-1. Go to **Users** and click **Roles**.
-2. Click **New**, enter a **Name** and a **Description**, and click **Submit**.
+1. Go to **Users**, open the **More** menu and click **Roles**.
+2. Click **New**, enter a **Name** and a **Description**, and click **Save**.
 3. In the list of roles, click **Edit** next to your new role.
-4. Tick the areas this role may use (see below) and click **Update**.
+4. Tick what this role may open (see below) and click **Save changes**.
 5. Give the role to the right people as described above.
 {: .steps}
 
@@ -60,32 +62,36 @@ role can't be changed: it always has full access.
 
 ### How the permission list works
 
-The edit page shows one box per part of the admin panel, named after its internal name. Each box has:
+The page shows one box per section of the admin panel, such as **Listings**, **Categories**, **Users**, **Orders** or
+**Blog**. Each box has:
 
-- a **name.\*** checkbox, which grants everything in that part (for example **ad.\*** grants all listing management),
-- one checkbox per action, for finer control (for example only **index** to look but not edit).
+- **Everything in this section**, which grants the whole section;
+- one tick per action, such as **View**, **Create**, **Edit** or **Delete**, for finer control: for example only
+  **View** to look but not change anything.
 
-In most cases tick the **.\*** box. Some of the names you'll use most:
+In most cases tick **Everything in this section**. Hover over a name to see its internal name.
 
-| Permission | Part of the admin panel |
-| --- | --- |
-| **ad.\*** | All listings and Moderation |
-| **category.\***, **location.\***, **fields.\*** | Categories, Locations, Custom Fields |
-| **user.\*** | Users |
-| **order.\*** | Orders |
-| **pages.\***, **blog.\***, **faqs.\*** | Pages, Blog, FAQ |
-| **menu.\***, **widget.\***, **theme.\*** | Design › Menu, Widgets, Themes and Custom CSS |
-| **translations.\*** | Settings › Translations |
-| **stats.\*** | Analytics |
-| **profile.\***, **myads.\***, **mylistings.\***, **messages.\*** | The member's own account pages. Keep these ticked on every role. |
+The **Settings**, **Integrations** and **Add-ons** boxes also have **Pages in this section**: open it to grant single
+pages, such as **Listing settings** or **Black list**.
 
-Settings pages, add-ons and integrations appear under their own short names (for example **general**, **payment**,
-**blacklist**, **recaptcha**). Think twice before granting them: they control how your whole site works.
+Keep the member's own account pages ticked on every role: **Profile**, **My listings** and **Messages**.
+
+A few boxes, such as **Users**, **Roles**, **Access**, **Settings** and **Integrations**, say *Admin-level right*:
+whoever has them can change your whole site or other people's access. Give them only to people you trust fully.
 {: .warning}
 
 Custom roles can't be deleted once created. If you no longer need one, move its members to another role and untick
 all its permissions except the member account pages.
 {: .note}
+
+## When your team edits a listing
+
+Where an administrator or moderator clicks **Edit** decides which form they get:
+
+- **on your site** (a listing page, a card or a profile), the site's own edit form opens, and saving takes them back to
+  the page they came from;
+- **in the admin panel** (**All listings** or **Moderation**), the panel's editor opens, and saving takes them back to
+  that list with its filters.
 
 ## Good practice
 

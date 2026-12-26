@@ -5,24 +5,24 @@ section: payments
 order: 90
 permalink: /membership-plans/
 keywords: membership, memberships, membership plan, create membership plans, members only, members-only posting, paywall, pay wall, paid membership, subscription, subscriptions, plan, plans, packages, pricing page, recurring, renew, renewal, expire, expiry, dealer plan, agent plan, monthly, yearly, free plan, marketplace fee, cancel subscription, plan credits, included featured, saved card, automatic renewal, declined card, failed renewal, retry payment, renewal reminder, change card, my plan, listing level, listing levels, bronze silver gold, gold member, plan badge, photos per listing, more photos, deals per listing, listing statistics, members-only content, members only page, members only field, premium content, paid claim
-updated: 2026-11-21
+updated: 2026-12-26
 ---
 
 <div class="summary" markdown="1">
 - Membership plans put posting behind a paywall: members buy a plan with a number of listings for a number of days.
-- Create plans and switch on **Enable subscriptions** in **Add-ons › Subscriptions** (Professional and Marketplace plans).
-- Switch on **Block expired members** to enforce plans, or members who had one can keep posting.
+- Create plans and switch on **Enable subscriptions** in **Add-ons › Subscriptions**. It's included in the All-in plan.
+- A member whose plan has ended can't post until they renew. **Block expired members** also hides their listings.
 - Plans paid by card through Stripe renew automatically; others email the member a link to pay.
 </div>
 
 Membership plans put posting behind a paywall. Members choose a plan on your pricing page, for example
-*Starter: 5 listings for 30 days*, pay for it, and can then post up to that many listings until the plan ends.
+*Basic: 5 listings for 30 days*, pay for it, and can then post up to that many listings until the plan ends.
 Only members with a plan can post. It is how most car, property and equipment marketplaces charge their dealers and
-agents. Memberships are part of the **Professional** and **Marketplace** plans.
+agents. Memberships are included in the All-in plan.
 
 Memberships charge for **posting**. Browsing stays open to everyone, apart from the pages and listing details you
-mark [members only](#members-only-content). To keep whole listings for signed-in members, use **Require Login to View
-Listing** (see [Listing page and form fields](/how-to-manage-advertisement-fields/)) or make the whole site
+mark [members only](#members-only-content). To keep whole listings for signed-in members, use **Require login to view
+listings** (see [Listing page and form fields](/how-to-manage-advertisement-fields/)) or make the whole site
 [private](/private-site/); neither is paid. To earn from advertisers rather than sellers, see
 [Banners and ad slots](/how-to-add-banner/).
 
@@ -32,8 +32,8 @@ Use membership plans when your sellers post regularly. For occasional sellers, a
 ## Switch on memberships
 
 1. Go to **Add-ons** in the sidebar and open **Subscriptions**.
-2. Under **Plans**, click **+ New plan**, fill in the plan (see below) and click **Submit**. Create every plan you
-   want to offer.
+2. Under **Plans**, click **New plan**, fill in the plan (see below) and click **Save**. Create every plan you want to
+   offer.
 3. Back on the Subscriptions page, switch on **Enable subscriptions** and choose your options (see
    [When a plan runs out](#subscription-expire) and [Renewals](#renewals) below).
 4. Click **Save changes** in the bar at the bottom.
@@ -59,12 +59,12 @@ and starts without a checkout.
 | Field | What it does |
 | --- | --- |
 | **Name** | The plan name members see, such as *Dealer* or *Pro*. |
-| **Seoname** | The plan's short name for web addresses, in lower case without spaces, such as `dealer`. Must be unique. |
+| **Name in the URL** | The plan's short name for web addresses, in lower case without spaces, such as `dealer`. Must be unique. |
 | **Description** | What the plan includes, shown on the pricing page. |
 | **Price** | What members pay for each period, in your **Currency**. 0 makes the plan free. |
-| **Days** | How long the plan lasts, for example 30 or 365. |
-| **Amount Ads** | How many listings a member can post during the plan. `-1` means unlimited. |
-| **Marketplace Fee** | With [Stripe Connect](/stripe/#different-commissions-per-membership-plan), the commission (%) taken on this plan's members' sales instead of your standard one. A rate you set for one seller on the **Commission on sales** page comes before the plan's fee. See [Commission and service fees](/commission-and-service-fees/#which-rate-applies). |
+| **Days it lasts** | How long the plan lasts, for example 30 or 365. At least 1. |
+| **Listings allowed** | How many listings a member can post during the plan. `-1` means unlimited. |
+| **Marketplace fee** | With [Stripe Connect](/stripe/#different-commissions-per-membership-plan), the commission (%) taken on this plan's members' sales instead of your standard one, even at 0. A fixed fee per sale is still added. A rate you set for one seller on the **Commission on sales** page comes before the plan's fee. See [Commission and service fees](/commission-and-service-fees/#which-rate-applies). |
 | **Status** | Active plans appear on the pricing page. Deactivate a plan to stop selling it. |
 
 Plans are listed on the Subscriptions add-on page, where you can edit or delete them. The pricing page shows active
@@ -99,11 +99,12 @@ the plan gets your site's usual setting.
 
 | Field | What it does |
 | --- | --- |
-| **Photos per listing** | How many photos sellers on this plan can add to each listing, in every posting form. 0 uses **Number of Images** in **Listings › Settings** (see [Image settings](/how-to-configure-image-settings/)). It can't go above the photos your Yclas plan allows. |
+| **Photos per listing** | How many photos sellers on this plan can add to each listing, in every posting form. 0 uses **Photos per listing** in **Listings › Listing settings** (see [Image settings](/how-to-configure-image-settings/)). It can't go above the photos your Yclas plan allows. |
 | **Deals per listing** | How many [deals](/listing-deals/) each of their listings can have running at once. 0 uses the usual 3. |
 | **Badge on listings** | A short label, up to 40 characters, such as *Gold member*, shown with a star on the seller's business listings (in the business details box of a [directory listing](/directory-mode/)). Empty for none. |
 | **Listing statistics** | The [Performance page](/listing-performance/#keep-it-for-paying-members) of each listing: views, contact clicks and searches. Once any plan includes it, only sellers on those plans see the numbers; the others see which plans include it and a **See plans** button. |
 | **Members-only content** | Lets this plan's members read what you mark [members only](#members-only-content). |
+| **Stock import (CSV)** and **Scheduled stock feed** | Shown when you have [business accounts](/account-types/): business sellers bring in their stock from a file or a feed. Once a plan includes one, only sellers on such plans can use it. |
 
 Levels only apply while memberships are on, and only plans that are active count. A seller gets the level of the
 plan they're on now: when it ends, their listings go back to the site's usual settings. Administrators and moderators
@@ -118,7 +119,7 @@ their listing, so the level is part of taking it over.
 Some of what you publish can be kept for paying members: a price guide page, a trade price on a
 listing, a detailed spec. Two switches appear once memberships are on:
 
-- **Custom fields.** Open a field in **Listings › Custom Fields** and switch on **Members only**. Visitors without a
+- **Custom fields.** Open a field in **Listings › Custom fields** and switch on **Members only**. Visitors without a
   plan see a *Members only* link to your pricing page instead of the value. The listing's seller and your team always
   see it. The value is also left out of what search engines and the AI features read.
 - **Pages.** In the page editor, under **Publish**, switch on **Members only** (see [Pages](/how_to_add_pages/)).
@@ -137,11 +138,12 @@ when you switch them back on.
 1. The member opens your pricing page, or is sent there when they try to post.
 2. They click the plan they want. They must be signed in.
 3. They pay at checkout. [Coupons](/how-to-use-coupon-system/) work here too.
-4. The plan starts at once. Their profile shows *You are subscribed to the plan … until … with … ads left*.
+4. The plan starts at once. The pricing page then shows *You are subscribed to the plan … until … with … ads left*.
 {: .steps}
 
 Each listing they post uses one of the plan's listings. Listings they already had published count too: if a member
-with 3 published listings buys a 5-listing plan, they have 2 left.
+with 3 published listings buys a 5-listing plan, they have 2 left. Putting a listing that was already live back online
+doesn't use another one, as long as fewer listings are live than the plan allows.
 
 ### Changing plans
 
@@ -153,19 +155,18 @@ remaining days of the old plan aren't carried over). Yclas stops a member from:
 
 ## When a plan runs out {#subscription-expire}
 
-**Block expired members** decides what happens when a member's plan runs out, and whether plan limits are enforced.
-These settings are on the Subscriptions add-on page.
+A member whose plan has ended, or who has used all its listings, can't post a new one: they're sent to the pricing page.
+**Block expired members** decides what else happens when a plan ends. These settings are on the Subscriptions add-on page.
 
 | Setting | What it does |
 | --- | --- |
-| **Block expired members** | When a plan ends and isn't renewed, the member's listings are hidden (status *Unavailable*) until they buy a plan again. Members who have used all their listings, or whose plan has ended, are sent to the pricing page when they try to post. Their listings come back automatically when they renew. |
-| **Do not limit access** | Appears once **Block expired members** is on and saved. Members with an expired plan can still browse, contact sellers and use their account; they are only asked to renew when they post or edit a listing. |
+| **Block expired members** | When a plan ends and isn't renewed, the member's listings are hidden (status *Unavailable*) until they buy a plan again, and they're sent to the pricing page from most of your site (not from their account, the checkout or your contact page). Their listings come back automatically when they renew. Off: their listings stay up, but they can't post new ones until they renew. |
+| **Do not limit access** | Appears once **Block expired members** is on and saved. Their listings are still hidden, but members with an expired plan can still browse, contact sellers and use their account; they are only asked to renew when they post or edit a listing. |
 | **Extra listing when sold** | When a member marks a listing as sold, they get that listing back on their plan (never more than the plan's total). |
 | **Retry failed renewals** | Off by default. Tries a declined card again before the plan expires, and reminds members before each automatic renewal. See [Retry declined cards](#retry-declined-cards). |
 
-Switch on **Block expired members** if you want plans to be enforced. Without it, a member who has had a plan once
-can keep posting after the plan has ended or after using all its listings; only members who never had a plan are
-sent to the pricing page.
+Without **Block expired members**, a member can let a plan end and keep the listings they already posted online for free.
+Switch it on if listings should only stay up while the member pays.
 {: .important}
 
 If you switch on **Block expired members** before creating any plan, Yclas reminds you to create one first.
@@ -180,7 +181,7 @@ When a plan ends, Yclas renews it automatically if it can:
   card is charged without the member having to do anything. Plans paid with Stripe's older card pop-up (Legacy
   Checkout) renew the same way.
 - **Every other plan** creates a new order, and the member gets the *plan-expired* email with a link to pay. Until
-  they pay, the plan counts as expired (and, with **Subscription Expire**, their listings are hidden).
+  they pay, the plan counts as expired (and, with **Block expired members**, their listings are hidden).
 
 If the bank asks the member to confirm the renewal, or the card is declined, the member gets the *plan-expired* email
 with the link to pay instead, unless you retry declined cards (see below).
@@ -192,7 +193,8 @@ members then renew by paying from the email.
 Members on automatic card renewal can stop it with **Cancel Subscription** on their profile (or, with **Retry failed
 renewals** on, from their **My plan** page). Their plan then runs to its end date and isn't charged again.
 
-If you deactivate a plan, members on it aren't renewed when their period ends.
+If you deactivate a plan, members on it aren't renewed when their period ends. Members who can no longer sign in (inactive,
+marked as spam or deleted) aren't charged either: their plan ends.
 
 ### Retry declined cards
 

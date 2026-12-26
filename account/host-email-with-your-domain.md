@@ -5,7 +5,7 @@ section: account
 order: 30
 permalink: /host-email-with-your-domain/
 keywords: email, mailbox, email address, custom email, domain email, business email, professional email, zoho, zoho mail, google workspace, g suite, gsuite, google apps, gmail, gmail with my domain, microsoft 365, outlook, mx, mx records, dns
-updated: 2026-10-16
+updated: 2026-12-26
 ---
 
 Once your marketplace runs on your own domain, you'll probably want an email address to match, such as
@@ -54,8 +54,8 @@ your Yclas site; the setup is the same as above, with Google's values:
    TXT record it gives you in your DNS settings, then click **Start authentication**.
 {: .steps}
 
-Google's setup wizard shows the exact records for your account; follow it if they differ from these. Leave your
-site's `@` record alone.
+Google's setup wizard shows the exact records for your account; follow it if they differ from these. Leave the
+record that points to your site alone.
 
 To send your marketplace's own emails through your Workspace mailbox, choose **SMTP** under **Email › Sending
 service** and use `smtp.gmail.com` with an app password. See [Send email through SMTP](/smtp-configuration/).
@@ -63,8 +63,8 @@ service** and use `smtp.gmail.com` with an app password. See [Send email through
 
 ## Keep your website and email records apart
 
-- **Don't touch the website record.** Leave the `@` CNAME record that points your domain to Yclas (and any `www`
-  record) as it is. Email uses separate MX and TXT records.
+- **Don't touch the website record.** Leave the `www` CNAME record that points your domain to Yclas as it is (on some
+  sites it's on `@`). Email uses separate MX and TXT records.
 - **Your MX records stay at your DNS provider.** Connecting your domain to Yclas doesn't move or replace them.
 - **Using Cloudflare?** On sites connected through your own Cloudflare account, MX records are always **DNS only**,
   which is correct, and mail subdomains such as `mail` or `autodiscover` must be **DNS only** (grey cloud), not

@@ -5,7 +5,7 @@ section: listings
 order: 170
 permalink: /review-system-works/
 keywords: reviews, ratings, rate, stars, feedback, seller rating, buyer rating, rate buyer, two-sided reviews, two-way reviews, double-blind reviews, blind reviews, hidden reviews, revenge reviews, review reminder, review after purchase, trust, badges, top rated, fast responder, verification, ID verified, verified business, verified purchase, paid transactions, add-on, hide reviews until both sides review, delete review, remove review, store rating
-updated: 2026-10-27
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -20,12 +20,12 @@ Reviews are an add-on:
 1. In the admin panel, click **Add-ons** in the sidebar.
 2. Click **Reviews**.
 3. Switch on **Enable reviews**.
-4. If only buyers who paid through your site should be able to review, also switch on **Only buyers can review**
+4. If only people who bought or booked through your site should be able to review, also switch on **Only buyers can review**
    (see below).
 5. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
-Once reviews are on, a **Reviews** item appears in the sidebar, and **Rating** becomes one of the sort orders you can
+Once reviews are on, **Trust & safety › Reviews** appears in the sidebar, and **Rating** becomes one of the sort orders you can
 choose in [Publishing options](/how-to-configure-publish-options/).
 
 ## How members leave a review
@@ -43,7 +43,9 @@ The rules:
 | Not your own | Sellers can't review their own listings (*You can not review yourself.*). |
 | One per listing | A member can review each listing once (*You already added a review*). |
 | Length | The text must be between 5 and 1,000 characters. |
-| Buyers only (optional) | With **Only buyers can review** on, only members who bought the listing through your site can review it (*You can only add a review if you bought this product*). |
+| Buyers only (optional) | With **Only buyers can review** on, only members who bought or booked the listing through your site can review it (*You can only add a review if you bought this product*). |
+
+Listings that have sold or expired can still be reviewed: their reviews page stays open.
 
 The review is published straight away, and the seller gets the *ad-review* email with the rating and the text.
 
@@ -56,9 +58,15 @@ The review is published straight away, and the seller gets the *ad-review* email
 
 ## Reviews only from buyers
 
-**Only buyers can review** makes reviews much harder to fake: a review needs a paid order for that listing. That
-only works if members can actually buy through your site, with the **Buy Now** button. Set that up first:
-[Let members sell with Buy Now](/pay-directly-from-ad/). Without it, nobody will be able to leave a review.
+**Only buyers can review** makes reviews much harder to fake: a review needs a deal made on your site for that
+listing. These count:
+
+- a paid order: **Buy Now**, an accepted [offer](/make-an-offer/) or a custom order;
+- a [booking](/bookings/) that is over. Test drives and property viewings don't count, because nothing was bought;
+- a won [auction](/auctions/): straight away if the winner paid on your site, otherwise 21 days after it ended.
+
+It only works if members can buy, book or bid through your site, so set that up first, for example with
+[Buy Now](/pay-directly-from-ad/). Without it, nobody will be able to leave a review.
 
 The one exception is a customer the seller invited with [review invitations](/review-extras/#review-invitations):
 they can review the listing without having bought it on your site.
@@ -78,12 +86,13 @@ Newer sites have it on. To check, or to switch it on:
 
 Sellers rate buyers from **Trust & verification** in their account menu (in Nova; in the default theme, from the
 *Manage your seller details and verification* link on their own profile). Under **Rate your buyers** they see the
-buyers they can rate: members who paid for one of their listings, or who wrote to them about one and got an answer,
-in the last 6 months (with [double-blind reviews](#double-blind-reviews-after-a-deal) on, only completed deals count). They pick one to five stars, write 5 to 1,000 characters and click **Rate buyer**. Each buyer
-can be rated once by each seller.
+buyers they can rate from the last 6 months: members who paid for one of their listings, who wrote to them about one
+and got an answer, or who won one of their [auctions](/auctions/) at least 21 days ago, paid on your site or not (with
+[double-blind reviews](#double-blind-reviews-after-a-deal) on, only completed deals count). They pick one to five
+stars, write 5 to 1,000 characters and click **Rate buyer**. Each buyer can be rated once by each seller.
 
 A member's profile then shows their rating **As seller** and **As buyer** separately. Ratings as a buyer don't change
-anyone's seller average. In **Reviews** in the sidebar, these reviews are labelled *Seller rated a buyer (no
+anyone's seller average. In **Trust & safety › Reviews**, these reviews are labelled *Seller rated a buyer (no
 listing)*.
 
 ## Double-blind reviews after a deal
@@ -104,13 +113,13 @@ The switch only shows while reviews are on. With it on:
 
 | Rule | Detail |
 | --- | --- |
-| Only after a completed deal | A buyer can review a listing only after a completed order for it (marked as received, or paid at least 14 days ago) or a completed [booking](/bookings/). Others see *You can review this listing once your order or booking is completed.* With [two-sided reviews](#sellers-rate-their-buyers-two-sided-reviews), sellers can only rate those buyers too, not people they only chatted with. |
+| Only after a completed deal | A buyer can review a listing only after a completed order for it (marked as received, or paid at least 14 days ago), a completed [booking](/bookings/), or an [auction](/auctions/) won at least 21 days ago. Others see *You can review this listing once your order or booking is completed.* With [two-sided reviews](#sellers-rate-their-buyers-two-sided-reviews), sellers can only rate those buyers too, not people they only chatted with. |
 | Hidden until both have reviewed | A new review waits. When the other side reviews as well, both are published together. The reviewer is told *It will be published when the seller has reviewed you too, or in 14 days.* |
 | Published after 14 days anyway | If the other side never reviews, the review goes live 14 days after it was written. |
 | One reminder | 3 days after a deal is completed, each side that hasn't reviewed yet gets one reminder email (for deals completed in the last 30 days). |
 
 When a held review is published, the ratings are recalculated and the seller gets the usual *ad-review* email. Until
-then, held reviews are listed as inactive in **Reviews**.
+then, held reviews are listed as **Hidden** in **Trust & safety › Reviews**.
 
 With the switch off, reviews work as described above: published straight away.
 
@@ -160,14 +169,17 @@ The trust details (badges, buyer ratings, business details) show in the **Nova**
 
 ## Moderate reviews
 
-Click **Reviews** in the sidebar to see every review, with its rating, listing, author, date and status. You can
-filter by member, rating and status. Click a review to edit it; set its status to inactive to hide an unfair or
-abusive review. Hidden reviews no longer appear in the list of reviews. The star averages of the listing and the
-seller are recalculated the next time someone reviews that listing.
+Go to **Trust & safety › Reviews** to see every review, with its rating, listing, author, date and status (**Published**
+or **Hidden**). You can filter by member, rating and status. Click a review to edit it; change its **Status** to hide
+an unfair or abusive review. Hidden reviews no longer appear on your site, and the star averages of the listing and
+the seller are recalculated straight away.
 
 To remove a review for good, click the red delete button next to it in the list and confirm with **Yes, delete**.
 The listing's and the seller's star averages are recalculated straight away, the review's reply, photos and criteria
 ratings go with it, and the deletion is recorded in the audit log. Deleting can't be undone: hide a review instead if you might want it back.
+
+Ratings also follow your listings: when a listing or a member's account is deleted, the averages its reviews counted
+in are recalculated.
 
 Hiding a review doesn't email anyone. If you remove a review because it broke your rules, it's good practice to tell
 the author why.
@@ -187,5 +199,5 @@ See [Review replies, invitations, awards and fake-review protection](/review-ext
 - [Verified members](/verified-user/) — another way to show who can be trusted.
 - [Business sellers](/business-sellers/) — business accounts and the trader details buyers see.
 - [Disputes about an order](/disputes/) — when a deal goes wrong.
-- [Addons](/addons/) — the other add-ons you can switch on.
+- [Add-ons](/addons/) — the other add-ons you can switch on.
 {: .cards}

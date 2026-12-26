@@ -8,8 +8,8 @@ redirect_from:
   - /how-to-change-texts/
   - /live-translations/
   - /content-localization/
-keywords: listing form titles, form labels, rename form fields, language, change language, site language, locale, translate, translate my site, translation, translations, traduction, traducción, traducir, tradução, übersetzung, texts, wording, words, rename, change text, rename button, live translator, ad, listing, en_US, en_UK, spanish, french, menu language, csv, spreadsheet, excel, google sheets, download translations, upload translations, restore original, undo translation, missing text, can't find text, safety notice, stay safe
-updated: 2026-10-22
+keywords: azerbaijani, swedish, arabic, listing form titles, form labels, rename form fields, language, change language, site language, locale, translate, translate my site, translation, translations, traduction, traducción, traducir, tradução, übersetzung, texts, wording, words, rename, change text, rename button, live translator, ad, listing, en_US, en_UK, spanish, french, menu language, csv, spreadsheet, excel, google sheets, download translations, upload translations, restore original, undo translation, missing text, can't find text, safety notice, stay safe
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -22,13 +22,13 @@ This guide covers the main language and editing texts. To offer your site in sev
 
 ## Change your site's language
 
-1. In the admin panel, go to **Settings › Translations**. The page is called **Languages**.
+1. In the admin panel, go to **Settings › Languages**. The page is called **Languages**.
 2. The card at the top shows your current **Site language**. Below it, under **All languages**, find the language
    you want. Type in **Search languages** to filter the list.
 3. Click **Use** next to it and confirm.
 {: .steps}
 
-{% include figure.html src="panel/translations.webp" alt="The Languages page under Settings › Translations, showing the site language and the list of languages" %}
+{% include figure.html src="panel/translations.webp" alt="The Languages page under Settings › Languages, showing the site language and the list of languages" %}
 
 Menus, buttons and system messages switch to the new language straight away.
 
@@ -54,10 +54,13 @@ see, because each listing belongs to one language. The panel warns you before yo
 
 ## Change the texts on your site
 
+Texts on pages you designed in [AI Studio](/ai-page-builder/) are edited there. This editor is for the texts of the
+software itself.
+
 Every text the software shows, from the "Post an ad" button to the "Your listing has been published" message, can
 be replaced with your own wording, in any language.
 
-1. Go to **Settings › Translations**.
+1. Go to **Settings › Languages**.
 2. Click **Edit texts** on the **Site language** card, or **Edit** next to another language.
 3. Find the text. Type part of it in the **Search** box on the left and click **Search**.
 4. Each row shows the current text on the left (with the English original under it, marked **EN:**) and a box on
@@ -75,13 +78,12 @@ A few things to know about the editor:
 
 - **Save** saves the texts on the page you are looking at. The list is split into pages of 20, so save before you
   move to the next page or your changes are lost.
-- The search needs at least three characters and is case-sensitive: "Post" and "post" find different texts.
+- The search needs at least three characters. Capitals don't matter, and it also finds your own wording.
 - A text often appears in several places (a button, a page title, an email subject). Search for it and change every
   version you want.
 - To undo a change to one text, empty its box and click **Save**: the original text comes back.
 - The editor lists every text of the admin panel and the standard themes, close to 10,000 of them, including the
-  newer Nova texts such as the *Stay safe.* notice on listing pages. If you couldn't find a text before October
-  2026, search again: it's there now.
+  newer Nova texts such as the *Stay safe.* notice on listing pages.
 </div>
 
 ### Start again: Restore original
@@ -99,7 +101,7 @@ below) to keep a copy.
 To translate or reword lots of texts at once, work in Excel, Google Sheets or Numbers instead of page by page. The
 **Translate in a spreadsheet** box at the top of the edit page has both buttons.
 
-1. Go to **Settings › Translations** and open the language with **Edit texts** or **Edit**.
+1. Go to **Settings › Languages** and open the language with **Edit texts** or **Edit**.
 2. Click **Download CSV**. The file lists every text: the English original in the first column and the text your site
    shows now in the second.
 3. Open the file and change the second column. Leave the first column exactly as it is: it's how each row is matched
@@ -153,7 +155,7 @@ The live translator lets you change wording while you look at your site, without
 
 The live translator changes the text in the language you are viewing, for that exact text everywhere it appears. It
 works on the page where you enabled it: after you go to another page, enable it again. Not every text on every
-theme can be edited this way; anything you can't reach is in **Settings › Translations**.
+theme can be edited this way; anything you can't reach is in **Settings › Languages**.
 
 Give someone the **translator** role to let them translate your texts and pages without access to your settings,
 users or listings.
@@ -169,6 +171,7 @@ French. You need these codes for [multilingual sites](/how-to-activate-multiling
 Translations come from the Yclas community and some are more complete than others. Texts that haven't been translated
 yet show in English: search for them in **Edit texts** and fill them in yourself. Arabic is translated almost in full,
 for your visitors and in the admin panel; for an Arabic site, also turn on [right-to-left](/activate-right-left/).
+Swedish is translated in full, and Azerbaijani is available too.
 
 If your language isn't in the list, [contact support](/use-yclas-support-system/).
 

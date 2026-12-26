@@ -4,8 +4,8 @@ description: Chat with the Yclas team or open a support ticket from your Yclas a
 section: account
 order: 40
 permalink: /use-yclas-support-system/
-keywords: support, help, ticket, expired site, site offline, ticket for expired site, chat, live chat, chat with us, yclas support, contact, question, problem, bug, error, reply, response time, assistance, customer service, attachment, attach file, screenshot, pdf, upload file
-updated: 2026-11-21
+keywords: support, help, ticket, expired site, site offline, ticket for expired site, chat, live chat, chat with us, yclas support, contact, question, problem, bug, error, reply, response time, assistance, customer service, sign in to support, support asks for password, attachment, attach file, screenshot, pdf, upload file
+updated: 2026-12-26
 ---
 
 Our team answers questions and fixes problems for every hosted Yclas site. You can reach us two ways, on every plan:
@@ -25,6 +25,7 @@ The chat bubble is in the bottom corner of every page of your Yclas account (**M
 **Support**, **Edit profile**), of your site's admin panel and of yclas.com. Click it, type your question and click
 **Send**.
 
+- A message can be up to 4,000 characters long.
 - To add screenshots or documents, click **Add a file**. You can send up to 5 files at a time: JPG, PNG, GIF or WebP
   images, or PDFs, of up to 8 MB each. If several large files are too big to send together, send fewer at a time.
 - The chat belongs to your Yclas account, not to the browser: you can start it on your computer and carry on from your
@@ -43,8 +44,8 @@ you in the chat, and the chat's page on your **Support** page says *We continued
 
 ## Open a ticket
 
-1. Go to your support page, either from **Help** › **Support** in your site's admin panel sidebar, or at yclas.com by signing
-   in and clicking **Support** in the top menu.
+1. Go to your support page, either from **Help › Support** in your site's admin panel sidebar, or at yclas.com by
+   signing in and clicking **Support** in the top menu.
 2. Click **New ticket**.
 3. Under **What is your question about?**, type a few words, for example *change my logo*, and click **Continue**.
 4. Choose the **Site** the ticket is about (if you have more than one), check the **Subject** and write your
@@ -58,6 +59,15 @@ We email you that the ticket was received, and again whenever we reply.
 You can also open a ticket for a particular site from **My sites**: open the **More** menu (···) next to the site
 and choose **Get support**.
 
+### Signing in from your admin panel
+
+When the site's owner clicks **Support** in the admin panel, yclas.com opens with you already signed in, so you don't
+need your yclas.com password. This sign-in is only for support tickets about that site. Your chats, **My sites** and
+your billing pages ask you to sign in with your yclas.com password first.
+
+The owner is the administrator account the site was created with. Other administrators and moderators who click
+**Support** see the yclas.com sign-in page instead.
+
 ## What to include
 
 The fastest answers come from tickets that let us see the problem straight away:
@@ -67,7 +77,7 @@ The fastest answers come from tickets that let us see the problem straight away:
 - **A screenshot**, especially of any error message.
 - For a problem with one listing, member or order, which one (a link or its title).
 
-Your message needs at least a few sentences (50 characters or more).
+Your message needs at least a few sentences: from 50 to 5,000 characters.
 
 ### Attach screenshots and files
 
@@ -131,7 +141,8 @@ Support doesn't cover:
 - Setting up or supporting other companies' services, such as your domain registrar, email provider or payment
   provider (we'll tell you which settings Yclas needs).
 
-Some plans include priority support from our developers. See the [Pricing page](https://yclas.com/pricing.html).
+The All-in plan includes priority email support from our developers. See the
+[Pricing page](https://yclas.com/pricing.html).
 
 ## Related guides
 

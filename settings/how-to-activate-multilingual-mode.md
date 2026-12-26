@@ -7,13 +7,13 @@ permalink: /how-to-activate-multilingual-mode/
 redirect_from:
   - /multilingual-classifieds/
 keywords: multilingual, languages, several languages, multiple languages, language switcher, translate categories, translate locations, locale, international, listings disappeared, hidden listings, hreflang, google languages, seo
-updated: 2026-10-20
+updated: 2026-12-26
 ---
 
 A multilingual site lets each visitor choose the language they browse in. Menus and buttons switch language, and
 so do your category names, custom fields and pages once you have translated them. Each listing belongs to the
 language it was posted in, and visitors see the listings of the language they are browsing. Multilingual sites are
-part of the **Professional** and **Marketplace** plans.
+included in the All-in plan.
 
 Use it when your members genuinely speak different languages and post in them, for example a marketplace for a
 bilingual region. If you only want your site in one language other than English, you don't need multilingual mode:
@@ -21,28 +21,37 @@ just [change the site language](/how-to-change-language/).
 
 ## Before you start
 
-Multilingual mode splits your listings by language. Someone browsing in Spanish sees only Spanish listings, and
+Multilingual mode normally splits your listings by language. Someone browsing in Spanish sees only Spanish listings, and
 someone browsing in English sees only English ones. Members who post in one language aren't seen by visitors browsing
 in another.
 
 That is what you want for two separate language communities, and not what you want if everyone should see every
 listing. Think about which one your marketplace is before you switch it on.
 
-## Turn on multilingual mode
+If everyone should see everything, use **Translate my site** (below), which can show every listing in every language.
+{: .tip}
 
-1. Check your main language in **Settings › Translations** (the **Site language** card). Visitors who haven't
+## The quick way: let AI do it
+
+**AI features › Overview › Translate my site** switches the languages on and translates your pages, menus, footer,
+categories, locations, emails and field labels in one go. It also asks whether to show every listing in every
+language. See [Translate my site](/ai-features/#translate-my-site). The rest of this guide is for doing it by hand.
+
+## Turn on multilingual mode by hand
+
+1. Check your main language in **Settings › Languages** (the **Site language** card). Visitors who haven't
    chosen a language see this one.
 2. Go to **Settings › General**, section **Languages**.
 3. Switch on **Multilingual**.
 4. In **Languages**, type the codes of the languages to offer, separated by commas, **including your main language**.
-   For example `en_UK,es_ES,ca_ES`. You'll find the codes in **Settings › Translations**, next to each language name.
+   For example `en_UK,es_ES,ca_ES`. You'll find the codes in **Settings › Languages**, next to each language name.
 5. Click **Save changes**.
 {: .steps}
 
 When you save, every existing listing that doesn't have a language yet is given your main language, so nothing
 vanishes when you switch on.
 
-Use the codes exactly as they appear in **Settings › Translations**, with the underscore and capitals (`es_ES`, not
+Use the codes exactly as they appear in **Settings › Languages**, with the underscore and capitals (`es_ES`, not
 `es-es`), separated by commas. A code Yclas doesn't recognise is ignored.
 {: .note}
 
@@ -74,11 +83,14 @@ title and a meta description for each language. Fill them in and click **Save**.
 what search engines show for that category or location in each language; leave them empty and Yclas builds them from
 the name and description.
 
-**Custom fields.** Open a field in **Listings › Custom Fields**. The **Translations** card has the label, the
+**Custom fields.** Open a field in **Listings › Custom fields**. The **Translations** card has the label, the
 tooltip and, for select and radio fields, the list of values for each of your other languages. Keep the values in the
 same order as the original list.
 
-**Pages, email templates, blog posts and FAQs.** These pages have a language selector at the top. Switch to a
+**Pages you designed in [AI Studio](/ai-page-builder/)**, with your header and footer: edit their texts per
+language in the Studio, or let it translate them.
+
+**Other pages, email templates, blog posts and FAQs.** These pages have a language selector at the top. Switch to a
 language and create each item in it. For pages and email templates, an empty language offers to copy everything from
 UK English so you only have to translate. See [Pages](/how_to_add_pages/) and
 [Email templates](/automatic-emails-sent-to-users/).
@@ -86,13 +98,12 @@ UK English so you only have to translate. See [Pages](/how_to_add_pages/) and
 **Buttons, menus and messages.** These come translated. To change the wording in a language, see
 [Language and translations](/how-to-change-language/).
 
-**Your own menu links.** Links you add in **Design › Menu** show in every language, with the title you typed. Use
+**Your own menu links.** Links you add on the **Menu** page show in every language, with the title you typed. Use
 titles that work in all your languages; see [Menu and footer links](/modify-top-menu/).
 
-**Listings.** On the Professional and Marketplace plans, AI can translate listing titles and descriptions into your
-other languages: switch on **Translate listings automatically** in **Settings › Translations** or on the
-[AI page](/ai-features/).
-
+**Listings.** With the All-in plan, AI can translate listing titles and descriptions into your
+other languages: switch on **Translate listings automatically** in **Settings › Languages** or on the
+[AI page](/ai-features/). For listings you already have, click **Translate existing listings** on the Languages page.
 
 ## Search engines and your languages
 
@@ -113,7 +124,7 @@ there.
 
 If this has happened:
 
-- Switch back in **Settings › Translations**, or
+- Switch back in **Settings › Languages**, or
 - Make sure both languages are in the **Languages** list, so visitors can switch to the old one from the footer, or
 - Change the language of the affected listings by editing them.
 </div>
@@ -123,9 +134,9 @@ visitors can no longer switch to them.
 
 ## Turn multilingual mode off
 
-Switch off **Multilingual** in **Settings › General** and click **Save changes**. Every listing shows again for everyone,
-whatever its language, and the language menu disappears from the footer. Listings keep their language, so you can
-switch multilingual mode back on later.
+Switch off **Multilingual** in **Settings › General** and click **Save changes**. Every listing shows again for
+everyone, whatever its language, and the language menu disappears from the footer. Listings keep their language, so
+you can switch multilingual mode back on later.
 
 ## Troubleshooting
 

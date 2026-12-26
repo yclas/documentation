@@ -4,8 +4,8 @@ description: Send old addresses to the right page instead of "page not found", a
 section: growth
 order: 45
 permalink: /redirects/
-keywords: redirect, redirects, 301, 302, permanent redirect, temporary redirect, 404, page not found, broken link, broken links, old url, old address, renamed category, changed url, seoname, 404 log, not found log
-updated: 2026-10-16
+keywords: empty 404 log, clear 404 log, redirect, redirects, 301, 302, permanent redirect, temporary redirect, 404, page not found, broken link, broken links, old url, old address, renamed category, changed url, seoname, 404 log, not found log
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -32,7 +32,7 @@ With **Redirects** switched off, the redirects you have are kept but not used. S
 
 While **Redirects** is on, Yclas adds a permanent redirect every time the address of one of these changes:
 
-- a category or a location (its **Seoname**);
+- a category or a location (its **SEO name**);
 - a blog post;
 - a page.
 
@@ -54,8 +54,8 @@ website to Yclas, or when you want a short address for a campaign.
 3. Click **Add redirect**.
 {: .steps}
 
-The list shows every redirect with its **Type**, its **Source** (**Automatic** or **Manual**) and how many **Hits** it has
-had. Click **Delete** to remove one.
+The list shows every redirect with its **Type**, its **Source** (**Automatic**, **Manual** or **Imported**) and how
+many **Hits** it has had. Click **Delete** to remove one.
 
 Good to know:
 
@@ -70,9 +70,10 @@ Good to know:
 With **404 log** on, Yclas keeps a list of the addresses on your site that answered "page not found". Open it from
 **Settings › SEO**, **Open the 404 log**.
 
-Each row shows the **Path**, how many **Hits** it had, the **Referrer** (the page that linked to it, when known) and when
-it was **Last seen**, most requested first. Click **Make a redirect** to send that address somewhere useful, or
-**Delete** to clear a row you don't care about.
+Each row shows the **Path**, how many **Hits** it had, the **Referrer** (the page that linked to it, when known)
+and when it was **Last seen**, most requested first. Click **Make a redirect** to send that address somewhere
+useful, or **Delete** to clear a row you don't care about. **Empty the log** clears every row at once. Your
+redirects stay, but the log can't be brought back.
 
 Requests for images and files, and obvious hacking scans and scripts, aren't logged, so the list stays readable. Search
 engines are logged, so you see the broken links Google finds.

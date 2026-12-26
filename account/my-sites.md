@@ -4,8 +4,8 @@ description: The My sites page in your Yclas account - every marketplace you run
 section: account
 order: 80
 permalink: /my-sites/
-keywords: my sites, listing views, stats, kpi, trial day, renews, listings used, manage websites, sites, dashboard, yclas account, several sites, multiple sites, new website, another site, second site, free trial, status, expired, confirmation, open admin, site settings, delete site, delete trial, remove site, numbers, what the numbers mean
-updated: 2026-10-27
+keywords: my sites, listing views, stats, kpi, trial day, renews, listings used, manage websites, sites, dashboard, yclas account, several sites, multiple sites, new website, another site, second site, free trial, 3 free sites, status, payment failed, pay now, update card, expired, inactive, try again, open admin, site settings, delete site, delete trial, remove site, numbers, what the numbers mean
+updated: 2026-12-26
 ---
 
 **My sites** is the home page of your Yclas account. It lists every marketplace you run, shows whether each one is
@@ -27,23 +27,24 @@ address to open the site.
 
 | Item | What it tells you |
 | --- | --- |
-| Status | **Live**, **On maintenance**, **Waiting for confirmation**, **Inactive** or **Expired** (see below). |
+| Status | **Live**, **On maintenance**, **Payment failed**, **Inactive** or **Expired** (see below). |
 | Tags | The plan the site is on, then **Own domain** and **SSL on** once you've [connected your own domain](/custom-domain/). |
-| Trial or renewal | On a free trial, **Trial: day 6 of 15** with a progress bar and the date it **Ends**. On a plan, the date it **Renews** automatically, **Expires** (subscription cancelled) or **Expired**. |
-| **Listings** | How many listings the site has against your plan's limit, for example **1,240 of 5,000 listings**, with a bar. |
+| Trial or renewal | On a free trial, **Trial: day 6 of 15** with a progress bar and the date it **Ends**. On a plan, the date it **Renews** automatically, **Expires** (subscription cancelled) or **Expired**. After a failed renewal, the date it stays **Online until**. |
+| **Listings** | How many listings the site has against your plan's limit, for example **1240 of 100000 listings**, with a bar. |
 | Listing views | Listing views in the last 7 days, with the change compared with the week before (for example **↑ 12%**) and a small chart of the last 14 days. |
 
-Each card has three buttons:
+Each card has these buttons:
 
 - **Open admin** — signs you straight into the site's admin panel, no password needed.
 - **Settings** — the site's settings page: plan and billing, domain and SSL, usage and subscription.
+- **Choose a plan**, **Renew** or **Pay now** — when there's something to pay or a plan to choose.
 - **More** (···) — **Visit site**, **Use your own domain** (until you've connected one), **Get support**,
   **Plan, SSL and subscription**, **Create a staging copy** (see
   [Admin support tools](/admin-support-tools/#try-changes-on-a-staging-copy)), and **Delete site** on a free trial
   site (see below).
 
-A site that isn't online yet, such as one waiting for confirmation, shows its next step instead (for example
-**Resend confirmation email** or **Choose a plan**), and a **Delete** button if it was never activated.
+If something went wrong while a site was being created, its card says *We couldn't finish creating your site* and has a
+**Try again** button. A site that was never activated also has a **Delete** button.
 
 During a free trial, a banner at the top shows how many days are left in your free trial, the date to choose a plan by
 to keep the site online, and a **Choose a plan** button.
@@ -54,19 +55,20 @@ to keep the site online, and a **Choose a plan** button.
 | --- | --- | --- |
 | **Live** | Online and visible to visitors. | Nothing. |
 | **On maintenance** | Online, but only you and your team can see it. | Switch off [maintenance mode](/how-to-activate-maintenance-mode/) when you're ready. |
-| **Waiting for confirmation** | The site was created but not confirmed yet. | Click the link in the confirmation email, or **Resend confirmation email**. Unconfirmed names are released after 5 days. |
-| **Inactive** | The site isn't online, for example because no plan was chosen for it. | Click **Choose a plan**, or [ask support](/use-yclas-support-system/) if you're not sure why. |
+| **Payment failed** | A renewal payment didn't go through. The site is still online, until the date on the card. | Click **Pay now**, or **Update card** to save another card. |
+| **Inactive** | The site isn't online, for example because no plan was chosen for it or it couldn't be created. | Click **Choose a plan** or **Try again**, or [ask support](/use-yclas-support-system/) if you're not sure why. |
 | **Expired** | The plan or trial ended without payment, and the site is offline. | Click **Renew** or **Choose a plan**. The card shows the date until which your listings and settings are kept. |
 
-When a renewal payment of a paid plan fails, the site doesn't expire straight away: it stays **Live** for 60 days
+When a renewal payment of a paid plan fails, the site doesn't expire straight away: it stays online for 60 days
 while we try your card again, and a banner in its admin panel says so. See
 [If a renewal payment fails](/plans-and-billing/#if-a-renewal-payment-fails).
 
 ## Get your site ready
 
 For the first 45 days, each new site's card also shows **Get your site ready**, a four-step checklist: **Create your
-site**, **Set up your categories**, **Post your first 5 listings** and **Upload your logo**. Each step has a button that
-opens the right page in your site's admin. In the admin panel itself, **Set up your site** takes you through the
+site**, **Create your categories**, **Add your logo** and **Post your first 5 listings** (on a business directory, **Add
+your first 5 businesses**). Each step has a button that opens the right page in your site's admin, and **See every step
+in your admin** opens the full list. In the admin panel itself, **Set up your site** takes you through the
 launch steps for your kind of site, and the home page shows how far you've got; see
 [Set up your site](/admin-panel-tour/#set-up-your-site).
 
@@ -76,22 +78,23 @@ Click **Settings** on a card to open the site's settings page:
 
 | Section | What you can do |
 | --- | --- |
-| **Plan and billing** | See the **Current plan**, when it renews or expires and the **Subscription status**. **Choose a plan**, **Change plan** or **Renew now**. See [Plans and billing](/plans-and-billing/). |
-| **Domain** | See the **Address** and **SSL certificate** status. **Use your own domain**, **Activate SSL** or **Deactivate SSL**. See [Connect your own domain](/custom-domain/). |
-| **Usage** | How many **Listings** you have against your plan's limit, and when the site was created. |
+| **Plan and billing** | See the **Current plan**, when it renews or expires and the **Subscription status**. **Choose a plan** or **Renew now**; after a failed renewal, **Pay now** or **Update card**. Sites with a plan also have **Change plan**: see [Change plan](/plans-and-billing/#change-plan). |
+| **Domain** | See the **Address** and **SSL certificate** status. **Use your own domain** starts connecting one, and this section shows how far it is. **Activate SSL** or **Deactivate SSL**. See [Connect your own domain](/custom-domain/). |
+| **Usage** | How many **Listings** you have against your plan's limit, and the listing views in the last 7 days. |
+| **Mobile apps** | **Get your app**, when apps are available for your site. See [Mobile apps](/mobile-apps/). |
 | **Subscription** | **Cancel subscription** (you're asked why, and can add a note), or **Activate subscription** to turn automatic renewal back on. |
 
 **Visit site** and **Open admin** are at the top of the page.
 
 ## Run more than one site
 
-One Yclas account can run as many marketplaces as you like, each with its own plan, domain and members.
+One Yclas account can run several marketplaces, each with its own plan, domain and members. You can have up to 3 free
+sites at a time; expired trials count until you delete them.
 
 1. In **My sites**, click **New website**.
-2. The same sign-up wizard as for a new account opens, with *Let's build your next marketplace* at the top. Answer
-   its few questions: what you want to build, what people will list, your niche, the country and language, and a
-   name for the site.
-3. On the last step, check that it says **Creating as** with your email address, and click **Create my marketplace**.
+2. Answer the same few questions as when you first signed up: what you want to build, what people will list, what the site
+   is about, the country and language, and a name.
+3. On the last step, check that it says **Creating as** with your email address, and click **Create my site**.
 {: .steps}
 
 You don't need to sign up again or enter your email: the new site is added to the account you're signed in with.

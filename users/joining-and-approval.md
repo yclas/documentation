@@ -4,9 +4,9 @@ description: "Decide who joins your community: approve every new account yoursel
 section: users
 order: 55
 permalink: /joining-and-approval/
-keywords: approve members, member approval, approve new members, waiting for approval, pending accounts, moderate sign-ups, reject member, invite members, invitation, invite by email, request access, private site, closed community, join request, single sign-on, sso, openid connect, oidc, microsoft entra id, azure ad, google workspace, okta, auth0, keycloak, company login
-updated: 2026-11-16
-plans: Member approval and invitations on all plans. Single sign-on on the Professional and Marketplace plans (and older plans).
+keywords: approve members, member approval, approve new members, waiting for approval, pending accounts, moderate sign-ups, reject member, invite members, invitation, invite by email, request access, private site, closed community, join request, single sign-on, sso, openid connect, oidc, microsoft entra id, azure ad, google workspace, okta, auth0, keycloak, company login, sso plan
+updated: 2026-12-26
+plans: Member approval and invitations on all plans. Single sign-on in the All-in plan (and the older Professional and Marketplace plans).
 ---
 
 A community often wants to know who comes in. Yclas gives you four ways to control it, and you can combine them:
@@ -97,7 +97,7 @@ On a [private site](/private-site/), visitors see a **Request Access** button. W
 
 | Approve new members | What a request does |
 | --- | --- |
-| Off | Emails you the person's name and address, as before. You create the account yourself. |
+| Off | Emails you the person's name and address. You create the account yourself. |
 | On | Creates an account for the person, waiting on **Users › Waiting for approval**. Approving it emails them a link to sign in and choose a password. |
 
 With approval on, the visitor always sees the same thank-you message, whether or not their address already has an
@@ -106,7 +106,7 @@ asks for your site's captcha when it uses Turnstile or the picture captcha (see 
 
 ## Single sign-on (OpenID Connect)
 
-With single sign-on, the sign-in page shows a "Sign in with" button for your organisation's provider. Passwords keep
+Single sign-on is included in the All-in plan, not in the free trial. With it, the sign-in page shows a "Sign in with" button for your organisation's provider. Passwords keep
 working.
 
 1. Go to **Settings › General**.
@@ -138,9 +138,9 @@ Good to know:
 
 ## Good to know
 
-- **Forgot password?** and Google or Facebook sign-in are still not reachable on a private site. Set a new password
-  for a member in [Users](/manage-users/) if they're locked out.
-- Links in your site's own emails (confirm your email, sign-in links) now work for signed-out visitors on a private
+- **Forgot password?** and Google or Facebook sign-in can't be reached on a private site. Set a new password
+  for a member in [Users](/manage-users/) if they're locked out, and tell them what it is.
+- Links in your site's own emails (confirm your email, sign-in links) work for signed-out visitors on a private
   site.
 - The private site's landing page doesn't show the single sign-on button. Members can open `/oc-panel/auth/sso` to
   sign in with it.

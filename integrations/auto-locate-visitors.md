@@ -5,7 +5,7 @@ section: integrations
 order: 90
 permalink: /auto-locate-visitors/
 keywords: auto locate, geolocation, location, nearby, near me, distance, closest, user location, gps, km, miles
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -19,7 +19,8 @@ position, suggests the nearest of your locations, and lets them see listings by 
   distance to each. Picking one shows the home page for that location. A **Change Location** link in the footer
   clears the choice.
 - **On listing pages**, a button such as *50 km from you* lets them limit results to listings near them and see how
-  far away each one is, and the **Sort** menu gets a **Distance** option to show the nearest first.
+  far away each one is, and the **Sort** menu gets a **Distance** option to show the nearest first. On Nova, choosing
+  **Distance** asks for their location if they haven't shared it yet.
 
 Nothing is shared unless the visitor allows it in their browser, and their position stays in their browser: Yclas
 uses it to sort and filter, it doesn't save it to their account.
@@ -29,7 +30,8 @@ uses it to sort and filter, it doesn't save it to their account.
 - **A secure (https) site.** Browsers only share a location with secure sites. Sites hosted by Yclas have a
   certificate; if you use your own domain, check that it opens with https. See
   [Connect your own domain](/custom-domain/).
-- **Google Maps connected.** Auto-locate uses Google Maps to place visitors. See [Maps](/how-to-configure-Google-Map-Settings/).
+- **A Google Maps key.** Auto-locate uses Google Maps to place visitors, even if your maps come from OpenStreetMap or
+  Mapbox. Without a key it stays off. See [Maps](/how-to-configure-Google-Map-Settings/).
 - **Coordinates on your locations.** Only locations with a latitude and longitude can be suggested. Set them on each
   location in **Listings › Locations**. See [Locations](/how-to-add-locations/).
 - **Positions on your listings.** Distances can only be worked out for listings posted with the map in the posting
@@ -38,7 +40,8 @@ uses it to sort and filter, it doesn't save it to their account.
 ## Turn it on
 
 1. Go to **Add-ons** and open **Auto locate**.
-2. Click **Enable**.
+2. Switch on **Enable auto locate** and click **Save changes**. If the page says *Saved, but auto locate stays off
+   until you add a Google Maps key*, add the key first.
 3. Go to **Add-ons › Google Maps** and set **Nearby distance**: how far away a location can be and still be
    suggested. Click **Save**.
 {: .steps}
@@ -48,7 +51,7 @@ setting.
 
 | Setting | What it does |
 | --- | --- |
-| **Auto locate** (Addons) or **Locate visitors** (Google Maps) | Turns the feature on or off. |
+| **Enable auto locate** (Auto locate) or **Locate visitors** (Google Maps) | Turns the feature on or off. |
 | **Nearby distance** | The largest distance for suggested locations, and the starting distance of the *from you* filter on listing pages. It is in kilometres or miles, following **Measurement Units** in **Settings › General**. The default is 100. |
 
 ## Choosing the distance

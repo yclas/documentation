@@ -14,13 +14,19 @@ redirect_from:
   - /currency-converter-widget/
   - /map-widget/
 keywords: widget, widgets, sidebar, footer, header, block, search widget, image widget, text widget, html, share, follow, subscribe, languages, currency converter, map, seller information, links, rss
-updated: 2026-10-16
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
 Widgets are small blocks you add around your pages: a search form in the sidebar, social media buttons in the
 footer, an image banner, a list of your pages or a box of your own HTML. You choose which widgets to use, where they
 go and in what order, without touching any code.
+
+The **Widgets** page is under **Settings** on new sites, and under **Classic design** or **Design** on older sites.
+
+Widgets go around your listings and standard pages. To add blocks to your home page or to a page you designed, use the
+sections of [AI Studio](/ai-page-builder/#sections-worth-knowing) instead.
+{: .tip}
 
 ## Where widgets can go
 
@@ -37,7 +43,7 @@ Nova also has three ad slots for banners and ad code (top of every page, between
 see [Ad slots in Nova](/how-to-add-banner/#ad-slots-in-nova).
 
 Some older themes also have a **Header** area, above the content on every page. The sidebar position (left, right
-or none) is set in [Theme options](/theme-options/).
+or none) is set in [Theme options](/theme-options/) on older sites.
 
 In Nova, sidebar widgets replace the built-in filters on category pages. If you want visitors to keep filtering
 by price, location and custom fields, either leave the sidebar empty or add a **Search** widget with **Advanced
@@ -46,7 +52,8 @@ option** and **Custom fields in search** set to TRUE.
 
 ## Add a widget
 
-1. In the admin panel, go to **Design › Widgets**.
+1. In the admin panel, open **Settings › Widgets** (new sites), or **Classic design › Widgets** or **Design ›
+   Widgets** (older sites).
 2. In **Add a widget** on the right, find the widget (the search box helps) and click **+ Add**.
 3. In **Where do you want the widget displayed?**, choose the area: `sidebar`, `footer`, `publish_new` (next to
    the post-a-listing form) or `inactive`.
@@ -99,9 +106,9 @@ has chosen a location, for example with [auto-locate](/auto-locate-visitors/).
 fields](/users-custom-fields/).
 
 **Map** — a Google map of listings, following the category and location the visitor is browsing. Settings: **Map
-height in pixels** and **Zoom in the map**. It needs the [Google Maps integration](/how-to-configure-Google-Map-Settings/)
-set up, and only listings with an address Google can find appear on it. An empty map almost always means your
-listings have no recognisable address yet.
+height in pixels** and **Zoom in the map**. It needs the [Google Maps
+integration](/how-to-configure-Google-Map-Settings/) set up, and only listings with an address Google can find
+appear on it. An empty map almost always means your listings have no recognisable address yet.
 
 **Interactive Map** — the clickable region map you set up in [Interactive map](/how-to-add-interactive-map/).
 
@@ -119,8 +126,8 @@ sources you trust.
 | **Enter the image URL** | The full address of the image, starting with `https://`. |
 | **URL to redirect when clicked (Optional)** | Where a click on the image goes. Leave empty for an image that isn't a link. |
 
-The image must already be online. Any image you have inserted in a page or an email is listed under **Media ›
-Image library**, where **Copy URL** gives you its address.
+The image must already be online. Any image you have inserted in a page or an email is listed under
+**Settings › Media**, where **Copy URL** gives you its address.
 {: .tip}
 
 **Pages** — links to all your published [pages](/how_to_add_pages/). Setting: **Page title displayed**.
@@ -150,8 +157,8 @@ all, or list the ones you want, separated by commas, using these words: `whatsap
 **Instagram URL**, **Pinterest URL**, **Linkedin URL**, **Youtube URL**, **Flickr URL**, **Telegram URL** (a
 **Google+ URL** field is still there; leave it empty).
 
-In Nova you can also put Facebook, X (Twitter) and Instagram icons in the footer without a widget, in
-[Theme options](/theme-options/).
+In Nova you can also put your social icons in the footer without a widget: in **AI Studio › Site › Footer**, or on an
+older site in [Theme options](/theme-options/).
 {: .tip}
 
 **Subscribe** — lets visitors sign up for an email whenever a new listing matches what they're looking for.
@@ -166,7 +173,8 @@ Settings:
 
 Visitors who aren't signed in enter their email address, and an account is created for it. When a new listing is
 published in a matching category, location and price range, they get an email about it. Subscribers are
-listed under **Subscribers** in the admin panel. Make sure your [email settings](/general-email-configuration/) work.
+listed under **Users › Subscribers** in the admin panel. Make sure your [email
+settings](/general-email-configuration/) work.
 
 **Languages** — a menu of languages for [multilingual sites](/how-to-activate-multilingual-mode/). Leave
 **Languages to display coma separated** empty to list all of them, or enter language codes such as
@@ -205,12 +213,13 @@ coupons that can be used.
 ## Tips
 
 - Keep the sidebar short. Two or three useful widgets beat ten that push the listings down on phones.
-- After [switching theme](/how-to-change-theme/), check **Design › Widgets**: areas the new theme doesn't have
+- After [switching theme](/how-to-change-theme/), check your widgets: areas the new theme doesn't have
   aren't shown, and their widgets don't appear on the site.
 - Widgets that depend on a feature (blog, forum, coupons, maps) show nothing until that feature is set up.
 
 ## Related guides
 
+- [AI Studio](/ai-page-builder/) — add sections to your home page and other pages.
 - [Theme options](/theme-options/) — sidebar position and Nova's built-in filters.
 - [Banners and ad slots](/how-to-add-banner/) — Image and Text widgets for advertising.
 - [Menu and footer links](/modify-top-menu/) — links in the top bar and the footer.

@@ -6,7 +6,7 @@ section: users
 order: 100
 permalink: /set-recaptcha-website/
 keywords: captcha, turnstile, cloudflare turnstile, recaptcha, i'm not a robot, bots, spam, site key, secret key, google, cloudflare, human verification, captcha error, error loading captcha, captcha not working, can't post, invalid key type, invalid domain, google cloud, migration, migrate, eligible for migration, recaptcha enterprise, picture captcha, image captcha, sign-up captcha, captcha on sign-up, captcha off, fake sign-ups, bot sign-ups
-updated: 2026-11-17
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -54,7 +54,7 @@ Yclas picks the first one that applies:
 
 | Situation | Your forms use |
 | --- | --- |
-| **Captcha** is off in **Listings › Settings** | No captcha, except on the forms above that always ask guests for one. |
+| **Captcha** is off in **Listings › Listing settings** | No captcha, except on the forms above that always ask guests for one. |
 | You added your own Turnstile keys | Turnstile, with your keys. |
 | The visitor is on your site's yclas.com address (for example `yoursite.yclas.com`) | Turnstile, with Yclas's keys. Nothing to set up. |
 | You switched on reCAPTCHA | reCAPTCHA. |
@@ -72,7 +72,7 @@ fill in forms too fast.
 
 ## Make sure the captcha is on
 
-1. In the admin panel, go to **Listings › Settings**.
+1. In the admin panel, go to **Listings › Listing settings**.
 2. Under **Posting**, switch on **Captcha**.
 3. Click **Save changes**.
 {: .steps}
@@ -132,7 +132,7 @@ Open your sign-up page on your own domain in a private browser window: you shoul
 
 | Setting | Where | What it does |
 | --- | --- | --- |
-| **Captcha** | **Listings › Settings** | Shows a captcha on the forms listed above. Required for Turnstile and reCAPTCHA, except on the forms that always ask guests. |
+| **Captcha** | **Listings › Listing settings** | Shows a captcha on the forms listed above. Required for Turnstile and reCAPTCHA, except on the forms that always ask guests. |
 | **Use my own Turnstile keys** | **Add-ons › Cloudflare Turnstile** | Uses Turnstile with your keys, on every address of your site. |
 | **Site key**, **Secret key** | **Add-ons › Cloudflare Turnstile** | Your Turnstile widget's keys, from the Cloudflare dashboard. |
 | **Enable reCAPTCHA** | **Add-ons › reCAPTCHA** | Uses Google reCAPTCHA instead of the picture where Turnstile doesn't apply. |
@@ -159,7 +159,7 @@ address they use.
 | The box says "Invalid key type", or it shows an error instead of the tick box | The keys aren't **reCAPTCHA v2** "I'm not a robot" Checkbox keys. Create a new key of that type in the [reCAPTCHA admin console](https://www.google.com/recaptcha/admin/create) and paste both new keys in **Add-ons › reCAPTCHA**. |
 | The box says "Invalid domain for site key" | Add the exact domain visitors use to your key in the reCAPTCHA console. |
 | The box says "Invalid site key" | The site key was mistyped, or the key was deleted in the console. Copy it again. |
-| The box doesn't appear | Check **Captcha** is on in **Listings › Settings**, and [clear the cache](/modify-cache-time/). On your yclas.com address you see Turnstile instead, which is expected. |
+| The box doesn't appear | Check **Captcha** is on in **Listings › Listing settings**, and [clear the cache](/modify-cache-time/). On your yclas.com address you see Turnstile instead, which is expected. |
 | Every form says "Captcha is not correct" | The secret key is wrong or belongs to another key pair. Copy both keys again from the same site in the console. |
 | You want to go back to the picture captcha | Untick **Enable reCAPTCHA** and click **Save**. |
 

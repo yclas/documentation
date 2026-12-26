@@ -5,7 +5,7 @@ section: settings
 order: 20
 permalink: /how-to-activate-maintenance-mode/
 keywords: maintenance, offline, coming soon, under construction, hide site, launch, 503
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -19,14 +19,14 @@ import listings.
 ## Turn maintenance mode on
 
 1. In the admin panel, go to **Settings › General**.
-2. In **Access & privacy**, switch on **Maintenance Mode**.
+2. In **Access & privacy**, switch on **Maintenance mode**.
 3. Click **Save changes** in the bar at the bottom of the page.
 {: .steps}
 
 From now on, anyone who isn't signed in as an administrator or moderator is sent to the maintenance page. While
 you browse the site, a banner reminds you: *You are in maintenance mode, only you can see the website.*
 
-To open the site again, switch **Maintenance Mode** off and click **Save changes**.
+To open the site again, switch **Maintenance mode** off and click **Save changes**.
 
 ## What visitors and search engines see
 
@@ -41,6 +41,11 @@ To open the site again, switch **Maintenance Mode** off and click **Save changes
 Search engines treat a 503 as temporary, so a few hours or days in maintenance mode won't hurt your rankings.
 Leaving a live site in maintenance mode for weeks can, so switch it off as soon as you are done.
 {: .tip}
+
+## Show the site to someone before you open it
+
+Want a colleague or client to look at your design first? In [AI Studio](/ai-page-builder/#publish), use **Share a
+preview** to make a link. It works for 7 days, without logging in, even while maintenance mode is on.
 
 ## Maintenance mode or a private site?
 

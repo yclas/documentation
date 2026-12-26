@@ -5,7 +5,7 @@ section: tools
 order: 30
 permalink: /how-to-import-users/
 keywords: import users, import members, members, csv, bulk, spreadsheet, migrate, accounts, profile picture, user custom fields
-updated: 2026-10-20
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -41,21 +41,21 @@ password and sets their own with **Forgot password** on the login page.
 
 ## Import the file
 
-1. In the admin panel, go to **Tools** and click **Start** in the **Move your site to Yclas** card. (**Import** on
-   the **Users** page opens the same page.)
+1. In the admin panel, go to **Tools** and click **Start** in the **Move your site to Yclas** card.
+   (**More › Import** in **Users › Users** opens the same page.)
 2. Under **Where are you moving from?**, choose **CSV file (listings or users)**. Choose your file and click
    **Upload and continue**.
 3. On **Map columns and fields**, check that **This file has** says **Users** (Yclas picks it when the file has an
    email column and no category column), and that each field shows the right column. Click **Continue: preview**.
 4. On **Review before importing**, check the number of users and the rows that will be skipped.
 5. Click **Import 0 listings and … users** and keep the page open until it finishes.
-6. Check the new accounts under **Users**.
+6. Check the new accounts in **Users › Users**.
 {: .steps}
 
 ## What happens to each row
 
 - A new account is created as an active member with the **User** role. To make someone a moderator or
-  administrator, change their role afterwards under **Users**. See [Roles and permissions](/roles-work-classified-ads-script/).
+  administrator, change their role afterwards in **Users › Users**. See [Roles and permissions](/roles-work-classified-ads-script/).
 - **No email is sent.** Members aren't told they have an account. Let them know yourself, for example with a
   [newsletter](/how-to-send-the-newsletter/), and point them to **Forgot password** on the login page.
 - **Existing members are left as they are.** If the email already belongs to a member, no new account is made and

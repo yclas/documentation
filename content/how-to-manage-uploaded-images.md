@@ -5,7 +5,7 @@ section: content
 order: 100
 permalink: /how-to-manage-uploaded-images/
 keywords: media, images, image library, uploads, pictures, photos, cms images, copy image url, delete image
-updated: 2026-11-21
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -28,14 +28,14 @@ Images get into the library from the editor:
 The image is uploaded, added to the library and placed in your text. Click it in the editor to resize it (100%,
 50% or 25%), float it left or right, or remove it from the text.
 
-Images must be in one of the formats allowed under **Allowed Image Formats** and no bigger than
-**Max. Image Size** (both in **Media › Listing photos**). If an upload is refused, the message tells you which rule
-it broke.
+Images must be in one of the formats allowed under **Allowed photo formats** and no bigger than
+**Maximum photo size** (both in **Settings › Media**, under **Listing photos**). If an upload is refused, the message
+tells you which rule it broke.
 
 ## Manage the library
 
-In the admin panel, go to **Settings** › **Media**. The **Image library** at the top shows every image with its file name and how
-many there are.
+In the admin panel, go to **Settings › Media**. The **Image library** at the top shows every image with its file
+name and how many there are.
 
 | Action | How |
 | --- | --- |

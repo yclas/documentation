@@ -1,6 +1,7 @@
 ---
-title: Plans and billing
-description: How the free trial works, how to choose, change or downgrade a plan, pay monthly or yearly, get receipts and refunds, update your card and cancel.
+title: Plans, billing and refunds
+nav_title: Plans and billing
+description: How the free trial works, what the All-in plan costs, how to pay, what happens at renewal or when a payment fails, and how to get receipts and refunds, change your card and cancel.
 section: account
 order: 10
 permalink: /plans-and-billing/
@@ -8,20 +9,20 @@ redirect_from:
   - /renewal/
   - /upgrades/
   - /setup-fee/
-keywords: change card, update card, new card, save card, expired card, plan, plans, starter, professional, marketplace, $19, $69, price increase, promo ends, checkout, apple pay, google pay, card form, packages, pricing, price, cost, how much, billing, billing issue, invoice, receipt, payment, card, renew, renewal, annual, yearly, monthly, billing cycle, auto renew, money back, money-back guarantee, 30 days, upgrade, downgrade, downgrade to free, free plan, change plan, cancel, cancellation, cancel subscription, cancel account, stop subscription, stop paying, unsubscribe, refund, money back, charged, subscription, trial, vat, coupon, expired, payment failed, failed payment, declined, card declined, renewal failed, insufficient funds, grace period, site offline, banner, update card and pay, card expiring
-updated: 2026-11-17
+keywords: change card, update card, new card, save card, expired card, plan, plans, all-in, done for you, older plan, starter, professional, marketplace, $19, $69, for new sites only, price increase, promo ends, checkout, apple pay, google pay, card form, packages, pricing, price, cost, how much, billing, billing issue, invoice, receipt, payment, card, renew, renewal, annual, yearly, monthly, billing cycle, auto renew, money back, money-back guarantee, 30 days, upgrade, downgrade, downgrade to free, free plan, change plan, cancel, cancellation, cancel subscription, cancel account, stop subscription, stop paying, unsubscribe, refund, money back, charged, subscription, trial, vat, coupon, expired, payment failed, failed payment, declined, card declined, renewal failed, insufficient funds, grace period, site offline, banner, update card and pay, card expiring
+updated: 2026-12-26
 ---
 
 <div class="summary" markdown="1">
-- Every new site gets a 15-day free trial, no card needed; then click **Choose a plan** in the admin panel's sidebar.
-- Plans renew automatically from your card; change it in **Edit profile › Payment card** at yclas.com.
-- If a renewal payment fails, your site stays online for 60 days while we try the card again.
-- Every plan has a 30-day money-back guarantee; cancel from **My sites › Settings**, under **Subscription**.
+- Every new site gets a 15-day free trial, no card needed.
+- **All-in** is $19 a month for a new site's first 3 months, then $69 a month. It renews automatically.
+- If a renewal payment fails, your site stays online for 60 days.
+- Change your card in **Edit profile › Payment card**; cancel in **My sites › Settings**.
+- There's a 30-day money-back guarantee.
 </div>
 
 Every Yclas site starts with a free trial. To keep it online after that, you choose a plan and pay for it from your
-Yclas account. This guide covers the whole cycle: the trial, choosing and changing plans, paying, renewals, receipts
-and cancelling.
+Yclas account. This guide covers the whole cycle: the trial, choosing a plan, paying, renewals, receipts and cancelling.
 
 Plans and prices are on the [Pricing page](https://yclas.com/pricing.html). Prices are in US dollars.
 
@@ -30,6 +31,8 @@ Plans and prices are on the [Pricing page](https://yclas.com/pricing.html). Pric
 - Every new site gets **15 days free**. No credit card is needed to start.
 - During the trial, the admin panel's sidebar shows how many days are left, with a **Choose a plan** link. You also
   get an email reminder about a week before the trial ends.
+- You can add up to 1,000 listings and use most of what's in the plan. See
+  [what opens when you choose a plan](/compare-plans/#what-opens-when-you-choose-a-plan).
 - When you choose a plan, everything you set up during the trial stays exactly as it is.
 - During the trial your site is hidden from search engines, so only people you share it with find it. Once you
   choose a plan, search engines can list it.
@@ -37,90 +40,80 @@ Plans and prices are on the [Pricing page](https://yclas.com/pricing.html). Pric
   and you lose nothing.
 - Made a trial site you don't need? You can [delete it yourself](/my-sites/#delete-a-trial-site).
 - Want to skip the trial? On the [Pricing page](https://yclas.com/pricing.html), click **Or pay now and skip the
-  trial** under a plan. You name your site, then go straight to the checkout.
+  trial**. You create your site, then go straight to the checkout.
 
-## How the plans differ
+## What the plans cost
 
-There are three plans: **Starter**, **Professional** and **Marketplace**. They differ in how many listings your site
-can hold, how many photos each listing can have, how much AI is included every month (AI searches, listings written
-from a photo, AI page builder edits and more), a few features for bigger marketplaces and the level of support. Every
-paid plan includes your [own domain](/custom-domain/) with SSL.
-
-| Plan | Price | Listings |
+| Plan | Price | For |
 | --- | --- | --- |
-| **Starter** | $19 a month for your first 3 months on a new site, then $69 a month | up to 5,000 |
-| **Professional** | $99 a month | up to 100,000 |
-| **Marketplace** | $149 a month | up to 300,000 |
+| **All-in** | $19 a month for your first 3 months, then $69 a month | New sites. Every feature, up to 100,000 listings and AI every month. |
+| **Done for you** | $199 a month, for at least 12 months | Everything in All-in, plus our team: we design and set up your site, then make up to 5 changes a month. |
 
-Every plan includes the REST API. **Professional** adds, among others, copying a design from a website link, custom
-code sections, multilingual sites, memberships, auctions, bookings and rentals (with
-vehicle test drives and property viewings), sale prices, returns, disputes and [webhooks](/webhooks/) for Zapier and
-Make. **Marketplace** adds escrow and a commission on every sale, paid bookings with security deposits, the
-multi-seller shop (shopping cart, storefronts, bundles, live shipping rates and more), the Full API with
-[API keys](/api-keys/) that have their own permissions, the [MCP server](/mcp-server/) for AI assistants and your own branded iPhone app.
+Both are billed monthly and include your [own domain](/custom-domain/) with SSL. We add VAT in the European Union (see
+[VAT](#vat)). [Compare plans](/compare-plans/) shows everything that's included.
 
-See [Compare plans, listings and AI allowances](/compare-plans/) for everything each plan includes.
-
-What happens if you reach your listing limit? We email you when you reach 90%, so you can tidy up old listings or
-move to a bigger plan. Nothing is deleted.
+Is your site on Starter, Professional or Marketplace? Those plans are no longer sold, but your site keeps its plan and
+its price. See [If you're on an older plan](/compare-plans/#if-youre-on-an-older-plan).
 {: .note}
+
+**If you reach your listing limit**, your site stops accepting new listings until there's room. Nothing is deleted. We
+email you when you're close to the limit, so you can remove old listings first. Need more room? Ask us in the chat on
+yclas.com.
 
 ## Choose a plan
 
 You can start from either place:
 
 - In your site's admin panel, click **Choose a plan** in the sidebar (or in the trial pill at the top on a phone),
-  then **Choose this plan** under the plan you want.
-- At yclas.com, open **My sites**, click **Settings** next to the site and click **Choose a plan** (or
-  **Change plan**).
+  then **Choose this plan**.
+- At yclas.com, open **My sites** and click **Choose a plan** on the site's card. On the Pricing page, choose **All-in**
+  for that site.
 
 Then, on the checkout page:
 
-1. Pick your **Billing cycle**. Longer cycles, when offered, show how much you save compared with paying monthly.
-2. Check your **Billing details**: your country and, if you're a business in the EU, your VAT number (see "VAT" below).
-3. If you have a coupon, enter it under **Coupon** and click **Update and recalculate**.
-4. Under **Payment**, enter your card details and click **Pay** followed by the amount. On a phone or tablet with
+1. Check your **Billing details**: your country and, if you're a business in the EU, your VAT number (see
+   [VAT](#vat)). If you change them, click **Update and recalculate**.
+2. Under **Payment**, enter your card details and click **Pay** followed by the amount. On a phone or tablet with
    Apple Pay or Google Pay set up, you can tap that button instead, above the card form.
 {: .steps}
 
-The card form is part of the checkout page, so you never leave Yclas. Payments are processed by Stripe; we never see
-your card number. If your bank asks for a security check, it appears in the form.
+The order summary beside the form (folded under **Show order summary** on a phone) shows the plan, VAT, the
+**Total today** and what you pay later. The card form is part of the checkout page. Payments are processed by Stripe; we
+never see your card number. If your bank asks for a security check, it appears in the form.
 
-The plan starts straight away, and your site's page in **My sites** shows the new plan and its renewal date. The order
-summary beside the form (folded under **Show order summary** on a phone) shows the plan, billing cycle, any coupon,
-VAT and the **Total today**.
+The plan starts straight away, and your site's page in **My sites** shows the new plan and its renewal date.
 
 If nothing is due today, the button says **Save card and start plan**: your card is saved for the plan's renewals and
 the plan starts.
 
+**Card declined?** Nothing is charged. Try another card, or ask your bank to allow the payment. If you're stuck, click
+**Chat with us**.
+
 Left the checkout without paying? Your order is saved, and about an hour later we email you a reminder with a link
 straight back to it.
 
-## Renewals: monthly, every 6 months or yearly
+For **Done for you** there's no checkout: ask us in the chat on yclas.com.
 
-The plans on the Pricing page are billed monthly; the Marketplace plan has no 6-month option. Some older plans renew
-every 6 months or yearly, and keep doing so. When a plan has another cycle, you pick it under **Billing cycle** at checkout;
-compare the price per month before you choose. When you click **Renew now** (see below), the checkout
-shows the other cycle too if your plan has one, so you can switch there. To move to a cycle the checkout doesn't
-offer, [open a support ticket](/use-yclas-support-system/).
+## Renewals
 
-Plans renew automatically for the same cycle: a yearly plan renews every year, a monthly plan every month. The
-payment is taken the day before your plan's end date, from the card you used, at the plan's regular price (a coupon
-applies to your first payment only). Your site's settings page on yclas.com shows
-**Subscription status: Active — Renews automatically** and the date it renews.
+Your plan renews automatically every month. We take the payment the day before your plan's end date, from the card you
+paid with. Your site's settings page on yclas.com shows **Subscription status: Active — Renews automatically** and the
+date.
+
+**The $19 price:** it covers your first 3 monthly payments. After that, All-in renews at $69 a month on its own, with
+nothing for you to do. About a week before the first $69 payment, we email you the new amount and the date.
+{: .note}
+
+There's no yearly option for All-in. If your older plan renews every 6 months or yearly, it keeps doing so. A coupon
+applies to your first payment only.
+
+To pay a renewal yourself, open **My sites › Settings** for the site and click **Renew now**.
 
 If a payment doesn't go through, your site stays online for 60 days while you sort it out: see
 [If a renewal payment fails](#if-a-renewal-payment-fails) below.
 
-**Starter at $19:** the new-site price covers your first 3 monthly payments. After that, the plan renews at the
-regular Starter price of $69 a month on its own, with nothing for you to do. About a week before the first $69
-payment, we email you the new amount and the date.
-{: .note}
-
-To pay an overdue or upcoming renewal yourself, open **My sites › Settings** for the site and click **Renew now**.
-
-Keep your card up to date to avoid interruptions: see "Change your card" below. If the card we charge expires
-before your next renewal, we email you 30 days and again 7 days before the renewal, with an **Update my card**
+Keep your card up to date to avoid interruptions: see [Change your card](#change-your-card). If the card we charge
+expires before your next renewal, we email you 30 days and again 7 days before the renewal, with an **Update my card**
 button that takes you straight to it.
 {: .tip}
 
@@ -138,14 +131,16 @@ renewal date, with your listings, members and settings just as they are, while w
   through*, the date the site stays online until, the days left and, when your bank gave one, its reason. In the last
   week it turns red and says *Your site goes offline in … days*. Every administrator of the site sees it, but only the
   site's owner can pay.
+- **In My sites**, the site shows **Payment failed**, the date it stays online until, and the buttons **Pay now** and
+  **Update card**.
 - **Reminder emails** about 9, 21 and 40 days after the renewal date, while the payment is still missing.
 - **A last reminder**, *Last reminder: … goes offline on …*, the day before the 60 days end, after our last automatic
   try.
 
 **Pay and keep the site online**
 
-1. Click **Update card and pay** in the banner, or **Update card and renew** in the email. It opens the checkout for
-   that renewal at yclas.com (sign in first if you're asked to).
+1. Click **Update card and pay** in the banner, **Update card and renew** in the email or **Pay now** in **My sites**. It
+   opens the checkout for that renewal at yclas.com (sign in first if you're asked to).
 2. Enter your card, or a new one, and click **Pay**.
 {: .steps}
 
@@ -181,27 +176,16 @@ The 60 days are for paid plans that renew automatically. It works differently in
 
 ## Change plan
 
-You can move to another plan at any time. At yclas.com, open **My sites › Settings** for the site, click
-**Change plan** and choose the new one. You pay for the new plan at checkout, and it takes effect straight away.
+**All-in** is the only plan you can choose yourself, and it's for new sites: a site on the free trial, or one that hasn't
+had a paid plan yet. If your site already has a plan, it keeps it, and the plans page says **For new sites only**.
 
-The days left on your current plan aren't lost: they're converted at the new plan's price and added on. For example,
-if you have 20 days left on a plan that costs half as much as the new one, about 10 days are added to the new plan.
-Partial days are rounded up in your favour.
+- **You need a feature your older plan doesn't have.** Ask us in the chat on yclas.com and tell us which one.
+- **You want our team to do the work.** Ask us in the chat about **Done for you**.
+- **You want to pay less.** There's no smaller plan or free plan to move to. You can
+  [cancel your subscription](#cancel-your-subscription), and the site stays online until the end of the period you've
+  paid for.
 
-- Introductory (promo) prices are for new sites only, so you can't switch an existing paid site to one.
-
-## Downgrade to a smaller plan or to free
-
-To pay less, move to a smaller plan with **Change plan**, as above. Check the smaller plan's limits on the
-[Pricing page](https://yclas.com/pricing.html) first: if it allows fewer photos per listing, your site's photo limit
-is lowered to match, and AI features the smaller plan doesn't include stop (see
-[Compare plans](/compare-plans/#ai-included-every-month)). Moving from Professional to Starter also turns off
-[bookings](/bookings/) (with test drives and viewings) and [sale prices](/sale-prices/): bookings already made stay
-readable, and your settings are kept for an upgrade.
-
-There's no free plan to move to: the free trial is only for new sites, and a paid site can't go back to it. If you
-want to stop paying altogether, cancel your subscription (below). The site stays online until the end of the period
-you've paid for.
+[Compare plans](/compare-plans/#if-youre-on-an-older-plan) shows what each older plan keeps.
 
 ## Receipts and invoices
 
@@ -236,14 +220,15 @@ The **Payment card** section appears once you've paid by card.
 1. At yclas.com, open **My sites** and click **Settings** next to the site.
 2. In **Subscription**, click **Cancel subscription**.
 3. Tell us why you're cancelling: pick a reason and, if you like, add a few words under
-   **Anything else we should know?**. It helps us improve Yclas.
+   **Anything else we should know? (optional)**. It helps us improve Yclas.
 4. Click **Cancel subscription** to confirm.
 {: .steps}
 
 Nothing renews after that. The site stays online until the end of the period you've paid for, then goes offline. We
 email you a confirmation.
 
-Changed your mind? On the same page, click **Activate subscription** and the plan renews as before.
+Changed your mind? On the same page, click **Activate subscription** and the plan renews as before. If you have no saved
+card, pay once with **Renew now** to save one.
 
 An expired site isn't deleted straight away: **My sites** shows *The site is offline. Your listings and settings are
 kept until…* with the date. After that date the site is deleted with all its listings, members and photos. If you
@@ -256,7 +241,7 @@ account or have a site deleted, see [Back up, export or close your site](/export
 
 ## Refunds and the money-back guarantee
 
-Every plan comes with a **30-day money-back guarantee**. If you're not happy, ask for a full refund within 30 days of
+Every plan has a **30-day money-back guarantee**. If you're not happy, ask for a full refund within 30 days of
 paying, and you get the whole amount back. It also covers a renewal you didn't want: cancel the subscription first
 (above) so it doesn't renew again, then ask for the refund. Custom design and development work isn't covered.
 
@@ -271,7 +256,7 @@ need changed, reply to your receipt email or [open a support ticket](/use-yclas-
 
 ## Related guides
 
-- [Compare plans](/compare-plans/) — prices, limits and the AI included in each plan.
+- [Compare plans](/compare-plans/) — what All-in includes, the AI allowances and older plans.
 - [My sites](/my-sites/) — every site you run, with its plan and status.
 - [Your Yclas account settings](/yclas-account-settings/) — billing details, card and security.
 - [Connect your own domain](/custom-domain/) — included on every paid plan.

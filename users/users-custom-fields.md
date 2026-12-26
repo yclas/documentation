@@ -5,7 +5,7 @@ section: users
 order: 30
 permalink: /users-custom-fields/
 keywords: user fields, only for, account type, business fields, custom fields, profile fields, registration form, sign-up form, extra information, company, whatsapp, language, required field, fields per account type, own account types
-updated: 2026-10-27
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -17,7 +17,7 @@ They're separate from [listing custom fields](/how-to-create-custom-fields/), wh
 
 ## Create a field
 
-1. Go to **Users** and click **User fields** (it's also under **Settings › User Custom Fields** in the sidebar).
+1. Go to **Settings › User fields** (it's also in the **More** menu on the **Users** page).
 2. Click **New field**.
 3. Fill in the form (see the table below) and click **Create field**.
 {: .steps}
@@ -33,11 +33,11 @@ The field appears straight away on members' **Edit profile** page, and on the si
 | **Type** | What kind of answer the field takes (see the next table). It can't be changed later either. |
 | **Label** | The question members see, for example "Company". |
 | **Tooltip** | An optional hint shown next to the field. |
-| **Values** | For **Select** and **Radio** only: the choices, separated by commas, for example `Private, Business`. |
+| **Values** | For **Drop-down list** and **One choice (buttons)** only: the choices, separated by commas, for example `Private, Business`. |
 | **Show on sign-up** | Asks for the field on the registration form. |
 | **Show on profile** | Shows the answer on the member's public profile page. |
 | **Required** | Members must fill it in to register. |
-| **Searchable** | Adds the field as a filter on the public [members directory](/member-profiles/#the-members-directory). |
+| **Searchable** | Adds the field as a filter on the public [members directory](/member-profiles/#the-members-directory). Works only when **Show on profile** is on too. |
 | **Admin only** | Hides the field from members: only administrators can see and edit it, on the member's page in **Users**. Use it for internal notes or checks. |
 | **Only for** | Shown when you [ask the account type at sign-up](/account-types/), with a box for each type, [your own types](/account-types/#your-own-account-types) included. Tick one or more types to ask the field only of their members: the others don't see it at sign-up, on their **Edit profile** page or on their public profile. Leave them all unticked to ask everyone. |
 
@@ -45,11 +45,11 @@ The field appears straight away on members' **Edit profile** page, and on the si
 
 | Type | Members enter |
 | --- | --- |
-| **Short text (256 characters)** | A short line of text. |
+| **Short text** | A short line of text, up to 256 characters. |
 | **Long text** | Several lines of text. |
 | **Number** / **Decimal number** | A whole number, or a number with decimals. |
 | **Date** | A date, picked from a calendar. |
-| **Select** / **Radio** | One choice from your list of values, as a drop-down or as buttons. |
+| **Drop-down list** / **One choice (buttons)** | One choice from your list of values. |
 | **Email** | An email address. |
 | **Country** | A country, from a ready-made list. |
 | **Checkbox** | Yes or no. |
@@ -72,12 +72,12 @@ A few names make Yclas do more than store the answer. Create the field with exac
 | Name | Suggested type | What it does |
 | --- | --- | --- |
 | `verifiedbadge` | **Checkbox** | Shows a "verified" tick next to the member's name. Members can't tick it themselves. See [Verified members](/verified-user/). |
-| `whatsapp` | **Short text (256 characters)** | Asks for a WhatsApp number (with country code) and shows a WhatsApp button on the member's profile. |
-| `skype`, `telegram` | **Short text (256 characters)** | Show Skype and Telegram buttons on the member's profile. See [Messaging between members](/how-to-use-messaging-system/). |
+| `whatsapp` | **Short text** | Asks for a WhatsApp number (with country code) and shows a WhatsApp button on the member's profile. |
+| `skype`, `telegram` | **Short text** | Show Skype and Telegram buttons on the member's profile. See [Messaging between members](/how-to-use-messaging-system/). |
 | `language` | **Language** | Emails your site sends to this member use the language they chose, on [multilingual sites](/how-to-activate-multilingual-mode/). |
 | `paypalaccount` | **Email** | The PayPal address buyers pay this seller at. See [PayPal](/paypal/). |
-| `bitcoinaddress` | **Short text (256 characters)** | A Bitcoin address shown on the seller's listings. See [Special-purpose fields](/special-custom-fields/). |
-| `vatnumber`, `vatcountry` | **Short text (256 characters)**, **Country** | The member's VAT number and country, checked against the EU VIES service. See [VAT and taxes](/eu-vat/). |
+| `bitcoinaddress` | **Short text** | A Bitcoin address shown on the seller's listings. See [Special-purpose fields](/special-custom-fields/). |
+| `vatnumber`, `vatcountry` | **Short text**, **Country** | The member's VAT number and country, checked against the EU VIES service. See [VAT and taxes](/eu-vat/). |
 
 ## Tips
 

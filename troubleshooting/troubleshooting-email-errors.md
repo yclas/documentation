@@ -4,8 +4,8 @@ description: Find out why your site's emails aren't sending or arriving and fix 
 section: troubleshooting
 order: 10
 permalink: /troubleshooting-email-errors/
-keywords: emails not sending, email not working, emails stopped, transactional emails, email not sent, emails not arriving, not receiving, bounce, bounced, smtp, smtp error, bare lf, bare line feeds, 822.bis, character set, charset, utf-8, accents, strange characters, question marks, email template, email not sent please set up the smtp settings, spam, templates missing, email templates empty, en_US, confirmation email, contact form
-updated: 2026-10-07
+keywords: emails not sending, email not working, emails stopped, transactional emails, email not sent, emails not arriving, not receiving, bounce, bounced, smtp, smtp error, bare lf, bare line feeds, 822.bis, character set, charset, utf-8, accents, strange characters, question marks, email template, email not sent please set up the smtp settings, spam, templates missing, email templates empty, en_US, confirmation email, contact form, unsubscribed, test email, send me a test, email was not sent please review your email configuration
+updated: 2026-12-26
 ---
 
 Your marketplace sends a lot of email: sign-up confirmations, password resets, messages between members, listing
@@ -26,15 +26,19 @@ Every automatic email has a template, and a template can be switched off.
 3. Open it, switch on **Send this email**, then click **Save changes**.
 {: .steps}
 
+To check one email, click **Save and send me a test** on its page: it's sent to your own address with *[Test]* in the
+subject, even when the template is switched off. This works with every sending service, so it's also the quickest way
+to see whether your site's emails go out at all. You can send up to 10 tests an hour.
+
 See [Email templates](/automatic-emails-sent-to-users/) for what each template does.
 
 ## 3. "My email templates list is empty"
 
-If **Email templates** says *No templates in en_US* (or another language) and the list is empty, nothing is broken.
+If **Email templates** says *No templates in …* with your language's name, and the list is empty, nothing is broken.
 Your site still sends every email, using the built-in templates of its default language. They aren't copied into
 your site's language yet, so there is nothing to show.
 
-To see and edit them, click **Copy templates from en_UK** on that page. The templates are copied into your language
+To see and edit them, click the **Copy templates from …** button on that page. The templates are copied into your language
 and appear in the list. This happens most often on sites set to American English (`en_US`).
 
 ## 4. Is it going to the right address?
@@ -44,8 +48,8 @@ Messages meant for you go to the addresses under **Email › Addresses**:
 | Setting | What arrives there |
 | --- | --- |
 | **Contact form email** | Messages sent through your site's contact form. |
-| **Moderation email** | Notices about listings waiting for your approval. |
-| **New listing alerts** | When switched on, an email to you each time someone posts. |
+| **Moderation email** | Notices about listings waiting for your approval. Leave it empty and none are sent. |
+| **New listing alerts** | When switched on, administrators and moderators get an email for each new listing. |
 
 Check for typos, and make sure the mailbox exists and isn't full.
 
@@ -57,8 +61,9 @@ Under **Email › Sending service** you choose who delivers your emails.
 - **SMTP**, **Mailgun** or **Elastic Email** send through your own account. If anything in that account is wrong,
   emails fail.
 
-After you save your own service, click **Send a test email** at the top of the Email settings page. If the test
-doesn't arrive, the service settings are the problem.
+When you save your own service, your site sends a test email to check it works. **Send a test email**, at the top of
+the Email settings page, sends another. If you see *Email was not sent, please review your email configuration.*, or
+the test doesn't arrive, the service settings are the problem.
 
 ### "Email not sent. Please set up the SMTP settings."
 
@@ -66,9 +71,9 @@ This message appears when your SMTP server refused the email. Check:
 
 | Problem | Fix |
 | --- | --- |
-| Wrong host or port | Use exactly what your email provider documents. Common pairs: port `587` with **SMTP Secure** set to **TLS**, or port `465` with **SSL**. |
-| Wrong user name or password | **SMTP User** is usually your full email address. Gmail, Outlook and Yahoo need an *app password* when two-step login is on, not your normal password. |
-| A secure-connection error | Switch **SMTP Secure** from SSL to TLS and the port from 465 to 587, or the other way round. |
+| Wrong server or port | Use exactly what your email provider documents for **SMTP server** and **SMTP port**. Common pairs: port `587` with **Encryption** set to **TLS**, or port `465` with **SSL**. |
+| Wrong username or password | **SMTP username** is usually your full email address. Gmail, Outlook and Yahoo need an *app password* when two-step login is on, not your normal password. |
+| A secure-connection error | Switch **Encryption** from SSL to TLS and the port from 465 to 587, or the other way round. |
 | The sender isn't allowed | Many providers only send from the mailbox you log in with. Set **Sender email** to that address. |
 
 See [Send email through SMTP](/smtp-configuration/) for provider-by-provider settings.
@@ -115,8 +120,9 @@ members see `�`, `Ã©` or codes such as `=E7` instead:
 ## 7. Did the member opt out?
 
 Members can unsubscribe with the link at the bottom of emails, and choose how often they get the digest in their
-profile. Newsletters and digests only go to members who are subscribed. Sign-up, password and message emails are
-still sent.
+profile. Members who unsubscribed don't get newsletters, digests, alerts or reminders such as "your listing is about
+to expire". They still get the emails they need: confirming their account, password resets, sign-in links, messages
+from other members, confirming a new listing, "your listing is live" and what they bought.
 
 ## 8. Still stuck?
 

@@ -6,8 +6,8 @@ section: users
 order: 125
 permalink: /members-groups-documents/
 keywords: members only, members-only, member content, who counts as a member, every approved account, membership plan, members-only category, hidden category, members-only post, members-only page, closed community, club, association, chapter, committee, groups, member groups, category access, who may post, who may see, member tags, document library, documents, pdf, minutes, bylaws, newsletters, private documents, download
-updated: 2026-11-16
-plans: Available on all plans (Groups and the document library on Professional and Marketplace)
+updated: 2026-12-26
+plans: Available on all plans (Groups and the document library in the All-in plan)
 ---
 
 Clubs, associations and other communities often keep part of their site for members: a category of listings, a
@@ -73,12 +73,12 @@ a new translation of the page is members only too.
 Members-only pages are left out of your sitemap. Visitors who aren't members see what the page is about and a link
 to your plans or to sign in.
 
-Fields marked **Members only** in **Listings › Custom Fields** can't be used as a search filter or sort by visitors
+Fields marked **Members only** in **Listings › Custom fields** can't be used as a search filter or sort by visitors
 who aren't members, so nobody can find out the hidden values by filtering.
 
 ## Groups
 
-*Professional and Marketplace plans.*
+*Included in the All-in plan (and the older Professional and Marketplace plans), not in the free trial.*
 
 Groups decide who may post in each category, and who may see its listings. A group is one of these:
 
@@ -110,7 +110,7 @@ If your plan stops including Groups, the rules you set keep applying, so nothing
 
 ## Document library
 
-*Professional and Marketplace plans.*
+*Included in the All-in plan (and the older Professional and Marketplace plans), not in the free trial.*
 
 The document library turns one category into a place for your documents: minutes, rules, newsletters, forms. Only
 your administrators post in it. Each entry holds up to 20 PDF files of up to 10 MB each, and each file is for

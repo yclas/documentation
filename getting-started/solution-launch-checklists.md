@@ -6,17 +6,16 @@ order: 45
 permalink: /solution-launch-checklists/
 keywords: launch checklist, solutions, jobs, job board, business directory, rentals, bookings, community, club, association, equipment, machinery, hire, marketplace selling, commission, stripe connect, payouts, shopping cart, shipping, storefronts, turn on, switch on, tools, who posts, who adds the businesses, what is rented, who can post, how buyers pay sellers, sale or hire
 nav_title: Launch checklists
-updated: 2026-11-21
-plans: Available on all plans. Some tools need the Professional or Marketplace plan; the checklist shows which.
+updated: 2026-12-26
+plans: Available on all plans. Every tool is included in the All-in plan; on an older plan, the checklist marks the tools it doesn't include.
 ---
 
 <div class="summary" markdown="1">
-- Every solution on the **Solutions** page has a launch checklist: vehicles, real estate, equipment, jobs, business
-  directory, rentals and bookings, community, and marketplace selling.
-- Each checklist asks one question about how your site works, then lists the tools that are ready but switched off,
-  each with a **Turn on** button.
-- Tips under the list come from your site's own numbers, such as requests waiting for an answer.
-- Open them from the **Launch checklist** card on your dashboard, or from **Solutions** in the sidebar.
+- Every solution on the **Solutions** page has a launch checklist, from vehicles and jobs to marketplace selling.
+- Each one asks a question about how your site works, then lists the tools that are ready but switched off, with a
+  **Turn on** button.
+- Suggestions above the list come from your site's own numbers.
+- Open them from the card on your dashboard, or from **Solutions**.
 </div>
 
 A launch checklist gathers, on one page, the tools made for your kind of site, so you don't have to look for them in
@@ -27,15 +26,16 @@ same page.
 
 There are three ways in:
 
-- **Your dashboard.** When a solution is on, the dashboard shows its **Launch checklist** card with how many of its
-  tools are on. Click **Open the checklist**.
+- **Your dashboard.** When a solution is on, the dashboard shows its card, for example **Jobs launch checklist**, with
+  how many of its tools are on. Click **Open the checklist**.
 - **Solutions**, in the sidebar under **Grow**. Each solution that's on has a **Launch checklist** card. See
   [Solutions](/admin-panel-tour/#solutions).
 - **Tabs.** When more than one solution is on, for example a community that also takes bookings, the checklist page
   has a tab for each one.
 
 The checklists for vehicles and real estate work the same way; see
-[Run a vehicle marketplace](/run-a-vehicle-marketplace/#the-launch-checklist) for the vehicles one.
+[Run a vehicle marketplace](/run-a-vehicle-marketplace/#the-launch-checklist) and
+[Run a property portal](/run-a-property-portal/#the-launch-checklist).
 
 ## How a checklist works
 
@@ -44,15 +44,18 @@ Each checklist has three parts:
 1. **One question** about how your site works, such as *Who posts on your site?*. Your answer decides which tools
    are listed: tools that don't fit your answer are left out, and they stay in **Settings**. You can change the
    answer at any time.
-2. **The tools**, each with what it does, whether it's on, and a **Turn on** or **Turn off** button. Turning a tool on
-   here is the same as turning it on from its own settings page.
-3. **Tips** worked out from your site's numbers, each with a link to the page that helps.
+2. **Suggestions**: tips worked out from your site's numbers, each with a link to the page that helps. They only show
+   when there's something to suggest.
+3. **Tools**, each with what it does, whether it's on, and a **Turn on** or **Turn off** button. Turning a tool on
+   here is the same as turning it on from its own settings page. Tools that need a choice from you first, such as a
+   price or a category, have a link to their page instead of a button.
 {: .steps}
 
 Some tools say why they can't be turned on yet:
 
-- **Your plan** — the tool shows the plan that includes it and **See plans**.
-- **Another tool first** — for example, *Turn on reviews first*.
+- **Your plan** — every tool is included in the All-in plan. On the free trial, some tools aren't open yet: they show
+  the plan's name and **See plans**. On an older plan, a tool that isn't included says so; ask us in the chat.
+- **Another tool first** — for example, *Turn on reviews first.*
 - **A way to get paid** — tools that charge people, such as featured listings or paid bookings, need a payment
   method. See [Make money](/make-money/).
 - **Set by Yclas support for your site** — our team set this one for you. [Contact support](/use-yclas-support-system/)
@@ -137,8 +140,9 @@ tip tells you when your settings don't match your answer.
 | **Announcements** | Post news on your site and send it to members once. |
 | **Embed on your website** | Show your events or listings on another website, such as your club's own. |
 
-Dues, donations and tickets are also on **Make money**, under **More ways to earn**. They're not available on a site
-that pays in credits ([eWallet](/ewallet/)).
+Dues, donations and tickets are also on **Make money**, under **More ways to earn**. For membership dues you first
+need a plan marked as a membership. Donations and tickets aren't available on a site that pays in credits
+([eWallet](/ewallet/)).
 
 ## Marketplace selling
 
@@ -158,9 +162,13 @@ every payment and pay sellers out*. The other way is left out of the list; it st
 | **Shipping profiles** | Sellers set their shipping prices once, by country and weight, and buyers see the cost before paying. Needs the shopping cart. |
 | **Seller storefronts** | Each seller gets their own store page with their logo, banner and listings, and a stores directory. |
 | **Returns** | Buyers ask to return an item within the days you set, and the seller accepts or refuses. |
+| **Make an offer** | Buyers offer a price in the chat, and the seller accepts, refuses or answers with another price. Needs messaging. |
+| **Reserved listings** | A seller marks a listing as reserved for a buyer, so others know it may go soon. |
+| **Reviews** | Visitors rate and review listings, and the ratings show on each listing. |
+| **Monthly seller email** | Each seller gets a monthly email with the views, contacts and sales their listings got. |
 
-The checklist also lists offers and reserved listings when they fit your site. The **Marketplace selling** group on
-**Solutions** links to **Commission on sales**, **Orders** and, when you collect payments, **Withdrawals**.
+The **Marketplace selling** group on **Solutions** links to **Commission on sales**, **Orders** and, when you collect
+payments, **Withdrawals**.
 
 ## Equipment
 
@@ -174,6 +182,10 @@ the one you don't use are left out.
 | **Dealer accounts and dealer pages** | Dealers get a business account and their own page with their stock. |
 | **Listing documents** | Sellers attach service records, inspection reports and manuals as PDF files. |
 | **Finance estimate** | Listings show "from … a month", worked out from the term and rate you set. |
+| **Boosts and featured listings** | Sellers pay to move a listing to the top or feature it for some days. |
+| **Leads inbox** | Every seller gets an inbox of the enquiries their listings get, with follow-ups. |
+| **Monthly seller email** | Each seller gets a monthly email with the views, contacts and clicks their listings got. |
+| **Still-for-sale reminders** | Asks sellers by email whether their older listings are still for sale, so sold items come down. |
 
 Hire bookings and the finance estimate need a choice from you (the categories, or a term and a rate), so their rows
 link to the settings and show whether they're set up.

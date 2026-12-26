@@ -5,33 +5,33 @@ section: users
 order: 635
 permalink: /leads/
 keywords: leads, lead, crm, leads inbox, enquiries, enquiry, inquiries, buyer enquiries, sales pipeline, pipeline, follow up, follow-up, reminder, follow-up reminder, won, lost, win rate, won value, notes, contacted, meeting, viewing, contact form, booking request, test drive request, viewing request, quote request, trade-in, phone tap, whatsapp tap, valuation request, csv, export leads, download leads, ai reply, write a reply with ai, reply draft, nudge, still new
-updated: 2026-11-21
-plans: Professional and Marketplace plans (and older plans)
+updated: 2026-12-26
+plans: All-in plan (and the older Professional and Marketplace plans), and the free trial
 ---
 
 With Leads on, every seller on your site gets a **Leads** page: one list of every buyer who contacted them, whatever
 way they did it. The seller moves each lead along (**New**, **Contacted**, **Meeting or viewing**, **Won**, **Lost**),
 keeps notes, sets a follow-up date and gets an email on the morning it is due.
 
-Leads are part of the **Professional** and **Marketplace** plans, and of the free trial. Older plans keep them too.
+Leads are included in the **All-in** plan and in the free trial.
 {: .note}
 
 ## Switch Leads on or off
 
 Leads are on for every seller as soon as your plan includes them. To check or change it:
 
-1. In the admin panel sidebar, click **Marketing** (under **Grow**), then **Leads**.
-2. Tick or untick **Leads for every seller**. The page saves straight away.
+1. In the admin panel, go to **Marketing › Leads** (under **Grow** in the sidebar).
+2. Switch **Leads for every seller** on or off.
+3. Click **Save**.
 {: .steps}
 
-Unticked, nothing new is recorded and the page disappears for your sellers. Leads already recorded are kept and come
-back when you tick it again.
+While it's off, nothing new is recorded and the page disappears for your sellers. Leads already recorded are kept and come
+back when you switch it on again.
 
-If the box is greyed out with *Set by Yclas support for this site.*, our support team has set it for you: write to us
-to change it. If your plan doesn't include Leads, the page shows **Leads is included in the Professional plan and up**
-with a **See plans** link.
+If the switch is greyed out with *Set by Yclas support for this site.*, our support team has set it for you: write to us
+to change it. If your plan doesn't include Leads, the page says so instead of showing the switch.
 
-The admin's **Leads** page lists the admin's own leads as a seller. There is no list of every seller's leads: each
+**Open your leads inbox** on that page shows your own leads as a seller. There is no list of every seller's leads: each
 seller's leads are private to them. You see counts per member on their [timeline](/member-timeline/).
 {: .tip}
 
@@ -66,9 +66,9 @@ Some things are not new leads:
 
 ### Phone and WhatsApp taps
 
-On the admin's **Leads** page, tick **Phone and WhatsApp taps as leads**. A tap then shows as a lead with the
+In **Marketing › Leads**, switch on **Phone and WhatsApp taps as leads** and click **Save**. A tap then shows as a lead with the
 listing and the time, once a day per visitor. Visitors stay anonymous, signed in or not, so a tap lead has no name or
-contact details. It is off until you tick it.
+contact details. It is off until you switch it on.
 
 ### Paid quote requests
 
@@ -166,7 +166,8 @@ no message (a phone tap, or a quote request not paid for yet) has no button.
 - Moving a lead back to **New**, or to **Won** or **Lost**, removes its follow-up date.
 - **Won value** counts only leads marked **Won** that have a value.
 - Every new lead can also be sent to another app with the **New lead** [webhook](/webhooks/), or to Salesforce, Zoho
-  CRM or ActiveCampaign (see [CRM integrations](/crm-email-marketing/)).
+  CRM or ActiveCampaign (see [CRM integrations](/crm-email-marketing/)). When a business pays for a quote request, the
+  **Lead details unlocked** webhook sends it again, now with the buyer's details.
 
 ## Related guides
 

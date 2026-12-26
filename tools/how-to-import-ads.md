@@ -4,8 +4,8 @@ description: Load thousands of listings at once from a spreadsheet, with their s
 section: tools
 order: 20
 permalink: /how-to-import-ads/
-keywords: import, import listings, import ads, csv, bulk, bulk upload, upload, spreadsheet, excel, google sheets, listings, ads, migrate, custom fields, images, photos, columns, paste, pasted text, facebook group, whatsapp, whatsapp messages, paste whatsapp messages, whatsapp chat export, ai import, text to listings, facebook group posts, turn posts into listings
-updated: 2026-10-27
+keywords: import, import listings, import ads, csv, bulk, bulk upload, upload, spreadsheet, excel, google sheets, listings, ads, migrate, custom fields, images, photos, columns, old address, redirect old listings, reference, update listings, paste, pasted text, facebook group, whatsapp, whatsapp messages, paste whatsapp messages, whatsapp chat export, ai import, text to listings, facebook group posts, turn posts into listings
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -26,19 +26,20 @@ you can undo the import afterwards.
 ## Before you start
 
 - **Set up your custom fields first.** To import custom field values, the fields must already exist under
-  **Listings › Custom Fields**.
+  **Listings › Custom fields**.
 - **Check the number of photos.** The import takes as many photo columns as **Photos per listing** allows, under
-  **Listings › Settings › Form fields**.
+  **Listings › Listing settings › Form fields**.
 - **Check your plan.** The import stops when you reach the number of listings your plan allows.
 
 ## Build the file
 
 Save your spreadsheet as **CSV** (comma-separated values), encoded as UTF-8, with the column names in the first row.
-The names and the order of the columns are up to you: on the next step you tell Yclas which column is which. Use
-these names and Yclas matches them for you:
+The names and the order of the columns are up to you: on the next step you tell Yclas which column is which. Files
+separated by semicolons or tabs work too; Excel files (`.xlsx`) don't, so save them as CSV first. Use these names and
+Yclas matches them for you:
 
 ```
-title,description,price,category,location,address,phone,website,user_email,user_name,date,image_1,image_2,image_3
+title,description,price,category,location,state,address,phone,website,user_email,user_name,date,old_url,image_1,image_2,image_3
 ```
 
 | Field | What to put in it |
@@ -50,9 +51,11 @@ title,description,price,category,location,address,phone,website,user_email,user_
 | **Price** | A number. Currency symbols and thousands separators are removed: `1.500,00`, `$ 20` and `1500` all work. Empty means no price. |
 | **Category** | The category name, exactly as on your site. A new name creates a new top-level category; empty puts the listing in **General**. |
 | **Location** | The location name. A new name creates a new top-level location. Optional. |
+| **Region** | The state, province or county the location is in. Optional. |
 | **Address**, **Phone**, **Website** | Optional. |
 | **Language** | A language code such as `en_US`, if your site is [multilingual](/how-to-activate-multilingual-mode/). Rows without one, or with a language your site doesn't offer (such as `English` or `en`), get your site's main language. |
 | **Date published** | When the listing was published, for example `2026-10-01` or `2026-10-01 14:30:00`. Empty means today. |
+| **Old address (link on your old site)** | The listing's address on your old site. Once your domain points to Yclas, links to it take visitors to the new listing. See [Old links keep working](/how-to-migrate-osclass-to-yclas/#old-links-keep-working). |
 | **Photo 1 (URL)**, **Photo 2 (URL)**… | The full web address of each photo, starting with `https://`. Leave empty if there is none. |
 
 Columns that match none of these are ignored. Stock levels can't be imported: set them on the listings afterwards.
@@ -64,6 +67,13 @@ Add one column per custom field you want to fill. Name it `cf_` followed by the 
 `cf_bedrooms`, and Yclas matches it; any other name you can pick on the next step. You don't need a column for every
 field. Use `1` or `0` for checkboxes, `YYYY-MM-DD` for dates, and the option text exactly as it is set up for
 drop-down fields.
+
+### On a property site
+
+With the [property pack](/property-pack/) on, the columns are also matched to your property fields by their headings, and
+there are a few more choices: **Photos (URLs, several in one column)**, **Latitude** and **Longitude**, and **Reference**.
+With a reference column, importing the file again updates those listings instead of adding them twice. The title isn't
+required: without one, Yclas writes it from the property's details.
 
 ## Import the file
 
@@ -88,7 +98,8 @@ If you leave the page, go back to **Tools › Move your site to Yclas** and clic
 
 - **They go live straight away.** Imported listings skip [moderation](/how-ads-moderation-works/) and payment.
 - **Nobody is emailed.** Sellers don't get a "listing published" email and new members don't get a welcome email.
-  Listings aren't posted to your [social media](/auto-post-social-media/) channels and don't trigger listing alerts.
+  Listings aren't posted to your [social media](/auto-post-social-media/) channels and don't trigger listing alerts. If
+  you use [webhooks](/webhooks/) for listings, they are sent for imported listings too.
 - **New members get a random password.** They set their own with **Forgot password** on the login page.
 - **Old dates don't expire listings.** A listing keeps its date unless your [expiry setting](/ad-expiration/) would
   already have expired it; then it is dated today and gets a full listing period.
@@ -139,11 +150,11 @@ used their account since keep it. See [Cancel or undo an import](/how-to-migrate
 
 | Message | What to check |
 | --- | --- |
-| *Could not read this file as CSV.* | Save the file again as CSV, comma-separated, UTF-8. |
+| *Could not read this file as CSV.* | Save the file again as CSV, in UTF-8. |
 | *That file is bigger than the 25 MB limit.* | Split it into several files. |
 | *Row …: no title, skipped.* | That row's title column is empty, or the wrong column is mapped to **Title**. |
 | *Row … (…): no valid seller email, skipped.* | That row's seller email is empty or not a valid address. |
-| *Your plan allows … listings: the import stopped there…* | Your plan's listing limit. See [Plans and billing](/plans-and-billing/). Upgrade, then import the rest. |
+| *Your plan allows … listings: the import stopped there…* | Your plan's listing limit. See [Plans and billing](/plans-and-billing/), or ask us through [Support](/use-yclas-support-system/). |
 | *Photo …: …* | That photo couldn't be downloaded. The message says why. |
 
 ## Related guides
@@ -156,5 +167,5 @@ used their account since keep it. See [Cancel or undo an import](/how-to-migrate
 - [Business sellers](/business-sellers/) — dealers import their own listings from a CSV file or a stock feed.
 - [Add businesses from open data](/import-businesses-open-data/) — fill a new directory from open map data, included in your plan.
 - [Import businesses from Google](/import-businesses-from-google/) — fill a new directory from a Google Places search.
-- [Property pack](/property-pack/#import-from-a-property-feed) — import an estate agent's Kyero or XML property feed.
+- [Property pack](/property-pack/#import-from-a-property-feed) — import an estate agent's Kyero, BLM or XML property feed, once or on a schedule.
 {: .cards}

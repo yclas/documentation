@@ -4,8 +4,8 @@ description: How members save listings they like with the heart button, find the
 section: listings
 order: 150
 permalink: /add-chosen-ads-favourites/
-keywords: favourites, favorites, favourite, favorite, heart, save, saved, wishlist, my favorites, bookmark, most favorited, price drop, price drop email, price alert
-updated: 2026-10-22
+keywords: favourites, favorites, favourite, favorite, heart, save, saved, wishlist, my favorites, bookmark, most favorited, price drop, price drop email, price alert, auction reminder
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -34,18 +34,24 @@ from the page, and comes back if it is published again. Deleted listings are rem
 ## How you can use favourites
 
 - **See what is popular.** On the listing page, themes like Nova show how often it has been saved: *Saved N times*.
-- **Sort by popularity.** **Favorited** is one of the orders in **Sort Listings** on **Listings › Settings**, so you
-  can show the most-saved listings first. See [Publishing options](/how-to-configure-publish-options/).
+- **Sort by popularity.** **Most favorited** is one of the orders in **Default sort order** on **Listings › Listing
+  settings**, so you can show the most-saved listings first. See [Publishing
+  options](/how-to-configure-publish-options/).
 - **Tell sellers.** A listing that is saved often but never contacted may have a price that is too high: worth
   mentioning when sellers ask why they get no messages.
 
 ## Price drop emails
 
 With **Price drop emails** on, members who saved a listing get an email with the old and new price when the seller
-lowers it, at most once a day per listing. Switch it on or off in **Listings › Settings › Listing details**. It works
-on any site, and is on by default where the [vehicles pack](/vehicles-pack/#price-drop-emails) or the
+lowers it, at most once a day per listing. Switch it on or off in **Listings › Listing settings › Listing details**.
+It works on any site, and is on by default where the [vehicles pack](/vehicles-pack/#price-drop-emails) or the
 [property pack](/property-pack/) is on. Members stop these emails by removing the favourite or with the email's
 unsubscribe link.
+
+## Auction reminders
+
+If you run [auctions](/auctions/#before-the-end), members who saved an auction can get an email shortly before it ends.
+You switch these reminders on in the auction settings.
 
 Saving a favourite doesn't notify the seller. For alerts about new listings, members can subscribe to categories:
 see [Notifications and alerts](/notification-system/).

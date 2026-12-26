@@ -5,7 +5,7 @@ section: payments
 order: 40
 permalink: /paypal/
 keywords: paypal, paypal account, paypal email, sandbox, ipn, instant payment notification, buy now, seller paypal, paypalaccount, pay with paypal
-updated: 2026-10-27
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -57,7 +57,7 @@ want one, use [Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connec
 1. Go to **Add-ons › PayPal**.
 2. Make sure **PayPal email** is filled in, then tick **Buy Now button**.
 3. Click **Save**.
-4. Make sure the **Price** field is on in the posting form (**Listings › Settings › Form fields**).
+4. Make sure the **Price** field is on in the posting form (**Listings › Listing settings › Form fields**).
 {: .steps}
 
 Buyers don't need an account on your site: a buyer who isn't signed in can still pay with PayPal from the checkout

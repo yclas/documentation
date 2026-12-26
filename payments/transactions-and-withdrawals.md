@@ -1,16 +1,16 @@
 ---
 title: Transactions and withdrawals
-description: See every eWallet movement on the Transactions page, and pay your sellers their balance from the Withdrawals page when you collect payments for them.
+description: See every eWallet movement on the Transactions page, and pay your sellers their balance by PayPal or bank transfer from the Withdrawals page when you collect payments for them.
 section: payments
 order: 620
 permalink: /transactions-and-withdrawals/
-keywords: transaction, transactions, without stripe connect, no stripe connect, collect payments yourself, transaction history, withdrawal, withdrawals, withdraw, payout, payouts, pay sellers, pay my sellers, seller balance, balance, cash out, earnings, mark paid, reject withdrawal, adjust balance, held until delivery, smallest withdrawal, minimum withdrawal, ewallet history, wallet movements
-updated: 2026-11-21
+keywords: transaction, transactions, without stripe connect, no stripe connect, collect payments yourself, transaction history, withdrawal, withdrawals, withdraw, payout, payouts, pay sellers, pay my sellers, seller balance, balance, cash out, earnings, mark paid, reject withdrawal, adjust balance, held until delivery, send with paypal, paypal payouts, automatic payouts, smallest withdrawal, minimum withdrawal, ewallet history, wallet movements
+updated: 2026-12-26
 ---
 
 Two pages in the admin sidebar show money that belongs to your members rather than to you:
 
-- **Transaction** lists every movement in your members' [eWallets](/ewallet/): top-ups, payments, transfers between
+- **Transactions** lists every movement in your members' [eWallets](/ewallet/): top-ups, payments, transfers between
   members and rewards. It only appears while the eWallet is on.
 - **Withdrawals** is where sellers ask to be paid their balance when **you collect the payments for them** instead of
   using Stripe Connect. It appears once that option is on in **Commission on sales**.
@@ -51,9 +51,12 @@ If you want to pay out credit a seller earned, arrange it with them yourself.
 If Stripe Connect isn't available in your country, or you'd rather handle the money yourself, you can collect the
 payments for your sellers:
 
-- buyers pay **you**, through the payment methods you already set up (PayPal, Stripe, bank transfer or another);
+- buyers pay **you**, through PayPal, Stripe, Mercado Pago, Mollie, Paymill or [Mangopay](/mangopay/), or by bank
+  transfer or cash that you [mark as paid](/how-to-manage-orders/#mark-an-order-as-paid). Other payment methods
+  aren't offered for these sales;
 - each sale goes on the seller's **balance**, less your [commission](/commission-and-service-fees/);
-- sellers ask for a withdrawal by PayPal or bank transfer, and you pay them yourself.
+- sellers ask for a withdrawal by PayPal or bank transfer, and you pay them: by hand, or for PayPal with a
+  [button](#send-paypal-withdrawals-with-a-button).
 
 Switch it on in **Commission on sales**, in the section **Without Stripe Connect: you collect, sellers withdraw**:
 
@@ -67,14 +70,18 @@ Switch it on in **Commission on sales**, in the section **Without Stripe Connect
 | --- | --- |
 | **Collect payments for your sellers** | Listings with a price get a Buy now button, and the buyer pays you. |
 | **Hold the seller's money until delivery** | A sale stays *held* on the seller's balance until the buyer confirms they received it, or you mark the order received. Only then can it be withdrawn. |
-| **Release held money automatically after (days)** | Marks every paid sale received after this many days, unless a dispute is open. Leave it empty to release only when the buyer or you mark the order received. |
+| **Release held money automatically after (days)** | Marks every paid sale received after this many days, unless a [dispute](/disputes/) is open or a [return](/returns/) is on its way. Leave it empty to release only when the buyer or you mark the order received. |
 | **Smallest withdrawal** | The lowest amount a seller can ask for. 0 means no minimum. |
 
 Stripe Connect wins: while Buy now through Stripe Connect is on, sellers are paid by Stripe and this option stays off.
-It is also off while the eWallet is on. Paid bookings are paid through Stripe Connect only.
+The section then says **Stripe Connect is used instead**. It is also off while the eWallet is on.
 {: .note}
 
-On the Marketplace plan with the Nova theme, the same section also offers the **Shopping cart**. With your own Stripe
+[Paid bookings](/paid-bookings/) work this way too: guests pay you by card on your own Stripe account or with your
+PayPal, and the seller's share goes on their balance 2 days after the booking ends. If a booking paid with PayPal is
+refunded, you send the money back from PayPal yourself.
+
+With the Nova theme, the same section also offers the **Shopping cart**. With your own Stripe
 keys set up, buyers pay for items from several sellers at once by card through your Stripe account, and each
 seller's part, less your commission, goes on their balance.
 
@@ -90,16 +97,18 @@ twice.
 You get an email at your site's notification address (*Withdrawal request from …*) with the amount and the payment
 details, partly hidden. The full details are on the **Withdrawals** page.
 
-Open **Orders** › **Withdrawals** in the admin sidebar. The tabs **Requested**, **Paid** and **Rejected** sort the requests; the
-number next to **Requested** is how many are waiting. Each request shows:
+Open **Orders** › **Withdrawals** in the admin sidebar. The tabs **Requested**, **Sending**, **Paid** and **Rejected**
+sort the requests; the number next to **Requested** is how many are waiting. Each request shows:
 
 - the amount and the seller's name (click it to open their user page);
 - **Asked on** and the seller's email;
-- **Balance now**: what the seller still has available in that currency;
+- **Balance now**: what the seller still has available in that currency, and how much of it comes from bookings;
 - where to pay: *PayPal:* and an email address, or *Bank transfer:* with the account holder, IBAN or account number,
   bank name and any extra details (SWIFT/BIC, routing number).
 
 ### Pay a withdrawal
+
+To pay a request by hand:
 
 1. Send the money yourself, from your own PayPal or bank, to the details shown.
 2. On the request, enter the **Payment reference (optional)**, for example the PayPal transaction ID or your bank's
@@ -110,12 +119,46 @@ number next to **Requested** is how many are waiting. Each request shows:
 The request moves to **Paid** with its reference and date, and the seller gets an email (*Your withdrawal of … was
 paid*) with the reference. The seller's balance doesn't change again: the amount already came off when they asked.
 
-Yclas doesn't send the money for you. **Mark paid** only records that you paid it, so pay first, then mark it.
+**Mark paid** only records that you paid. It never sends money, so pay first, then mark it.
 {: .important}
 
 If the seller's available balance has gone below zero since they asked (after a refund or a chargeback), **Mark paid**
 is refused until you tick **Pay anyway: the available balance is below zero**. Usually it's better to reject the
 request instead.
+
+### Send PayPal withdrawals with a button
+
+If you connect your PayPal business account's API, you can pay PayPal withdrawals from the page instead of signing in to
+PayPal each time. Bank transfers are still paid by hand.
+
+1. At developer.paypal.com, create an app in **Live** mode. **Payouts** must be enabled on your PayPal business account.
+2. In **Commission on sales**, in the section **Without Stripe Connect: you collect, sellers withdraw**, paste its
+   **PayPal API client ID (optional)** and **PayPal API secret**.
+3. Click **Save**.
+{: .steps}
+
+PayPal requests now have a **Send with PayPal** button, which pays the amount from your PayPal balance after you confirm.
+The request moves to **Sending** until PayPal answers:
+
+- **PayPal pays it**: the request becomes **Paid** by itself and the seller gets the usual email.
+- **PayPal refuses or returns it**: the amount goes back on the seller's balance.
+- **The email has no PayPal account**: PayPal waits up to 30 days for the seller to claim it.
+
+If you paid a request another way, use **I paid it myself: mark paid** instead of the button. If a payout stays in
+**Sending**, check it in your PayPal account, then use **Mark paid** if PayPal paid it, or **Put back on the balance** if it
+didn't.
+
+Only put an amount back once you have checked in PayPal that it wasn't paid. Otherwise the seller could be paid twice.
+{: .warning}
+
+To stop using the button, tick **Remove the PayPal API credentials** and save. With [Mangopay](/mangopay/), withdrawals to a
+seller's bank account have a **Send with Mangopay** button that works the same way.
+
+### Held booking credits
+
+If you take [paid bookings](/paid-bookings/), a **Held booking credits** list can appear: bookings whose payout stopped
+because a refund failed or a dispute was opened. Once you know who the money belongs to, click **Release to the seller**,
+or **Take it back** if the buyer is owed it.
 
 ### Reject a withdrawal
 

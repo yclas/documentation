@@ -5,7 +5,7 @@ section: listings
 order: 195
 permalink: /ai-search/
 keywords: ai search, smart search, natural language search, search in a sentence, ai, artificial intelligence, understand search, filters, chips, search as typed, monthly searches, allowance, limit
-updated: 2026-10-20
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -77,15 +77,13 @@ The number of AI searches your site gets each month depends on your plan:
 
 | Plan | AI searches a month |
 | --- | --- |
-| **Starter** | 500 |
-| **Professional** | 1,000 |
-| **Marketplace** | 2,000 |
-| Older plans and the free trial | 1,000 |
+| **All-in** | 500 during your first three months, then 1,000 |
+| Free trial | 1,000 |
 
-See [Compare plans](/compare-plans/#ai-included-every-month) for every plan's AI allowances.
+For older plans, see [Compare plans](/compare-plans/#ai-included-every-month).
 
 They're counted per calendar month, and the AI search card on the [AI page](/ai-features/) shows how many you've used,
-for example *312 of 2,000 searches this month*. Repeats don't use the allowance: the same search typed again on your
+for example *312 of 1,000 searches this month*. Repeats don't use the allowance: the same search typed again on your
 site the same day gives the same answer for free.
 
 If your site uses up its searches, or AI can't answer for any reason, search keeps working as normal: the buyer's

@@ -7,8 +7,9 @@ permalink: /other-payment-gateways/
 redirect_from:
   - /2checkout-configuration/
   - /bitcoin-integration/
-keywords: payment gateway, 2checkout, authorize.net, bitpay, bitcoin, mercadopago, mollie, paguelofacil, payfast, payline, paymill, paysbuy, paytabs, razorpay, robokassa, securepay, serfinsa, zenith, globalpay, crypto, local payments
-updated: 2026-11-03
+keywords: payment gateway, 2checkout, flutterwave, bitcoin, mobile money, ussd, africa, nigeria, ghana, kenya, uganda, mercadopago, mollie, paguelofacil, payfast, payline, paymill, paysbuy, paytabs, razorpay, robokassa, securepay, serfinsa, zenith, globalpay, crypto, local payments
+plans: Available on all plans
+updated: 2026-12-26
 ---
 
 Besides [Stripe](/stripe/) and [PayPal](/paypal/), Yclas works with a range of regional payment providers. Use one
@@ -23,13 +24,16 @@ top-ups. They can't pay sellers for their items; for that, use Stripe Connect, P
 1. Open an account with the provider and get your API details from their dashboard.
 2. In your admin panel, go to **Add-ons**, open the **Payments** tab and click the provider.
 3. Enter the details, tick **Sandbox** if you want to test first, and click **Save**.
-4. Some providers need your site's addresses: the page shows them under **Integration URIs**. Copy them into the
-   provider's dashboard.
+4. Some providers need your site's addresses: the page shows them, usually under **Integration URLs**. Copy them
+   into the provider's dashboard.
 5. Make sure your **Currency** (**Settings › Payments**) is a currency the provider accepts.
 {: .steps}
 
 The gateway's button then appears at checkout next to your other payment methods. You can connect several at once;
 members choose.
+
+Secret keys and passwords aren't shown again once saved. Leave the field blank to keep the saved one, or tick **Remove
+the saved key** and save to delete it.
 
 Several of these providers have changed hands, renamed their products or closed to new merchants since they were
 added. Check that the provider still offers the service in your country before you sign up, and always test a payment.
@@ -37,9 +41,9 @@ added. Check that the provider still offers the service in your country before y
 
 ## The gateways
 
-Paymill, Paysbuy, SecurePay, Zenith GlobalPAY and BitPay have closed, or the connection Yclas uses no longer works.
-They are hidden on the Add-ons page, unless your site already had one set up: then its card stays, so you can
-still see or clear its settings. For a new site, choose another gateway.
+Paymill, Paysbuy, SecurePay and Zenith GlobalPAY have closed, or the connection Yclas uses no longer works.
+PagueloFacil isn't offered to new sites either. They are hidden on the Add-ons page, unless your site already had one
+set up: then its card stays, so you can still see or clear its settings. For a new site, choose another gateway.
 {: .note}
 
 Paystack, M-Pesa, Omise, CCAvenue, eWay, Braintree, CoinGate, Xendit, VNPAY, iyzico, Tap Payments, Paymob, Safepay,
@@ -52,34 +56,43 @@ Pakistan and Bangladesh, [Peach Payments and Chapa](/peach-chapa/) for southern 
 
 ### 2Checkout
 
-International card payments. Enter your **Merchant Code** and **Secret Word** from the 2Checkout dashboard. In
+International card payments. Enter your **Merchant code** and **Secret word** from the 2Checkout dashboard. In
 2Checkout's site settings, set the return method to a header redirect so members come back to your site after
 paying.
 
-### Authorize.net
+### Bitcoin and other cryptocurrencies
 
-Card payments for merchants in the US, Canada, the UK, Europe and Australia. Enter your **Authorize API Login** and
-**Authorize transaction Key**. Members enter their card details in a form on your checkout page, so they must be
-signed in to see it.
-
-### BitPay (Bitcoin)
-
-No longer offered to new sites: BitPay retired the connection Yclas uses. Accept Bitcoin. Create a pairing code in
-your BitPay merchant dashboard and enter it in **Bitpay pairing code**. Tick **Sandbox** to pair with BitPay's test
-network instead.
-
-Saving the pairing code isn't enough on its own: the pairing also has to be completed for your site before the
-BitPay button appears at checkout. Contact [Yclas support](/use-yclas-support-system/) once you have your code and
-we'll finish it with you.
-{: .important}
+To take payments in crypto, connect [CoinGate](/coingate/).
 
 To let sellers show their own Bitcoin address on listings and profiles instead, use the `bitcoinaddress`
 [special-purpose field](/special-custom-fields/). To show prices in Bitcoin, choose **Bitcoin** as your
-[Money Format](/how-to-currency-format/).
+[Price format](/how-to-currency-format/).
+
+### Flutterwave
+
+Many African countries. Members pay on Flutterwave's page by card, bank transfer, USSD or mobile money, in your site's
+currency.
+
+1. In your Flutterwave dashboard, go to **Settings › API Keys** and copy the **Secret Key** (v3).
+2. In your admin panel, go to **Add-ons**, open the **Payments** tab and click **Flutterwave**.
+3. Paste the key in **Secret Key** and click **Save**.
+4. Copy the **Webhook URL** shown on the page into Flutterwave, under **Settings › Webhooks**. It confirms payments
+   that complete after the member has left, such as bank transfers.
+{: .steps}
+
+At checkout, members click **Pay with Flutterwave**. The button appears when your **Currency** is one of these: NGN, GHS,
+KES, UGX, TZS, RWF, ZAR, XAF, XOF, ZMW, MWK, EGP, ETB, SLL, MZN, USD, EUR, GBP or CAD.
+
+To test, save your test Secret Key and pay with Flutterwave's test cards. Those payments pay real orders on your site,
+so switch to your live key before you tell your members.
+{: .warning}
+
+A Flutterwave account has only one webhook URL. If you run more than one site, use a separate account for each.
+{: .important}
 
 ### Mercado Pago
 
-Popular across Latin America. Enter your **Client ID** and **Client Secret** from Mercado Pago's developer panel.
+Popular across Latin America. Enter your **Client ID** and **Client secret** from Mercado Pago's developer panel.
 
 ### Mollie
 
@@ -88,16 +101,18 @@ out). Members choose on Mollie's payment page from the methods you have switched
 
 ### PagueloFacil
 
-Panama. Enter your **CCLW** code, and copy the **Result URL** shown on the page into your PagueloFacil settings.
+No longer offered to new sites. Panama. Enter your **CCLW** code and your **Access token**, and copy the **Result URL**
+shown on the page into your PagueloFacil settings. Both are needed: without the access token, which Yclas uses to check
+each payment, the button doesn't appear.
 
 ### PayFast
 
-South Africa. Enter your **Merchant ID** and **Merchant Key**, from **Settings** in your PayFast account. Use
+South Africa. Enter your **Merchant ID** and **Merchant key**, from **Settings** in your PayFast account. Use
 **Sandbox** with PayFast's sandbox details to test.
 
 ### Payline
 
-Card payments in Europe. Enter your **Merchant ID**, **Access Key** and **Contract Number**, and copy the
+Card payments in Europe. Enter your **Merchant ID**, **Access key** and **Contract number**, and copy the
 **Result URL** into Payline. **Sandbox** uses Payline's test (homologation) environment.
 
 ### Paymill
@@ -111,12 +126,12 @@ Thailand. Paysbuy closed its payment gateway in 2017, so it isn't offered any mo
 
 ### PayTabs
 
-The Middle East and North Africa. Enter your **Merchant Email** and the **Secret Key** from your PayTabs merchant
+The Middle East and North Africa. Enter your **Merchant email** and the **Secret key** from your PayTabs merchant
 dashboard.
 
 ### Razorpay
 
-India. Enter your **Key Id** and **Key Secret** from the Razorpay dashboard. Razorpay always charges in Indian rupees,
+India. Enter your **Key ID** and **Key secret** from the Razorpay dashboard. Razorpay always charges in Indian rupees,
 so use it only if your currency is **Indian Rupee**.
 
 ### Robokassa
@@ -131,11 +146,7 @@ No longer offered to new sites: the old SecurePay connection doesn't work. Austr
 
 ### Serfinsa
 
-El Salvador. Enter your **Serfinsa Token**, and copy the **Result URL** into Serfinsa.
-
-The Serfinsa button appears only on the checkout page of older themes, not in Nova, Mercury or Atlantic Lite.
-Check your theme before you sign up.
-{: .note}
+El Salvador. Enter your **Serfinsa token**, and copy the **Result URL** into Serfinsa.
 
 ### Zenith GlobalPAY
 

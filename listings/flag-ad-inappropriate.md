@@ -5,7 +5,7 @@ section: listings
 order: 160
 permalink: /flag-ad-inappropriate/
 keywords: report, flag, inappropriate, abuse, scam, fraud, complaint, report this listing, reports queue, illegal content, prohibited item, digital services act, dsa, statement of reasons, spam
-updated: 2026-10-27
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -28,7 +28,7 @@ of reasons to the seller when you act on it.
 
 The button itself is controlled in your listing settings:
 
-1. Go to **Listings › Settings**.
+1. Go to **Listings › Listing settings**.
 2. In **Listing details**, switch on **Report button**.
 3. Click **Save changes** in the bar at the bottom.
 {: .steps}
@@ -68,7 +68,7 @@ When reports come in, you get an email at your **Sender email** address (on the 
 own account's address if that is empty. You get at most one email an hour, however many reports arrive, with a link to
 the queue.
 
-1. In the admin panel, open **Reports**. The number next to it is the count of new reports.
+1. In the admin panel, go to **Trust & safety › Reports**. The number next to it is the count of new reports.
 2. The queue has a tab for each status: **New**, **Reviewing**, **Actioned** and **Dismissed**. Click a report to open
    it.
 3. Check the listing (the link opens it), the reason, the details and who reported it.

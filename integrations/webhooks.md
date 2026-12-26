@@ -5,9 +5,9 @@ description: Send new listings, sign-ups, paid orders and reviews to Zapier, Mak
 section: integrations
 order: 900
 permalink: /webhooks/
-keywords: webhook, webhooks, zapier, make, integromat, pabbly, pabbly connect, webhook by pabbly, slack, google sheets, spreadsheet, hubspot, crm, mailchimp, automation, automate, catch hook, notify, new listing, new user, order paid, signing secret, signature, delivery log, endpoint, n8n, paused, webhook paused, order created, order refunded, booking webhook, dispute webhook, return webhook, new lead, lead webhook, enquiry webhook, lead revealed, lead details unlocked, paid quote webhook
-updated: 2026-11-18
-plans: Professional and Marketplace plans
+keywords: webhook, webhooks, zapier, make, integromat, pabbly, pabbly connect, webhook by pabbly, slack, google sheets, spreadsheet, hubspot, crm, mailchimp, automation, automate, catch hook, notify, new listing, new user, order paid, signing secret, signature, delivery log, endpoint, n8n, paused, webhook paused, order created, order refunded, booking webhook, dispute webhook, return webhook, new lead, lead webhook, enquiry webhook, lead revealed, lead details unlocked, paid quote webhook, auction webhook, bid placed, auction ended, import webhook
+updated: 2026-12-26
+plans: All-in plan (and the older Professional and Marketplace plans)
 ---
 
 A webhook is a message your marketplace sends to another app the moment something happens: a listing is published,
@@ -17,8 +17,7 @@ channel, adds a row to a spreadsheet, creates a contact in your CRM or starts a 
 You don't need to write code. Services such as Zapier and Make give you a webhook URL; you paste it into your admin
 panel and pick the events to send.
 
-Webhooks are part of the **Professional** and **Marketplace** plans. Apps that subscribe to webhooks themselves with an
-[API key](/api-keys/) need the Full API on the **Marketplace** plan.
+Webhooks are included in the **All-in** plan. If your site is on an older plan, see [Compare plans](/compare-plans/).
 {: .note}
 
 ## Before you start
@@ -30,7 +29,8 @@ Webhooks are on the **Add-ons** page in the admin panel, in the **Automation** t
 - **Webhooks**: the full page, for any other app or your own code, with every event, the personal-data options and
   the delivery log.
 
-Both feed the same list of webhooks. Only administrators can open these pages.
+Both feed the same list of webhooks. Only administrators can open these pages. Sellers can have their own webhooks for
+their own sales: see [Sellers' own keys](/api-keys/#sellers-own-keys).
 
 On sites created from mid-October 2026, webhooks are switched on from the start, but nothing is sent until you add a
 URL. On older sites they start switched off; connecting one of the ready-made add-ons switches them on for you.
@@ -96,6 +96,14 @@ are refused.
 | **Return requested** | A buyer asks to [return](/returns/) what they bought. | `return.requested` |
 | **New lead** | A seller gets a new enquiry: a message, the contact form, a booking, viewing or test drive request, a quote request, a trade-in offer, a valuation request or (if switched on) a phone or WhatsApp tap. See [Leads](/leads/). | `lead.created` |
 | **Lead details unlocked** | A seller pays for a quote request that is charged per lead, so the buyer's contact details are unlocked. | `lead.revealed` |
+| **Bid placed** | A bid is placed on an [auction](/auctions/), including each automatic bid. | `auction.bid` |
+| **Auction ended** | An auction ends: sold, without reaching its reserve price, without bids, or cancelled. | `auction.ended` |
+
+**Bid placed** and **Auction ended** are listed once your site uses auctions.
+
+Listings brought in by an [import](/how-to-import-ads/) or a [feed](/import-listing-feed/) send the listing events too;
+listings the import leaves unchanged don't. A big import can take hours to reach your app, and other events go first.
+Members created by an import don't send **User signed up**.
 
 Drafts that sellers haven't posted yet don't send anything. An order's **Order created** always arrives before its
 **Order paid** or **Order refunded**.
@@ -134,8 +142,7 @@ Next to each one:
 | **New secret** | Creates a new signing secret. The old one stops working at once. |
 | **Delete** | Removes the webhook and its delivery log. |
 
-You can have up to 10 webhooks, plus, on the Marketplace plan, up to 5 that apps add themselves with an
-[API key](/api-keys/).
+You can have up to 10 webhooks, plus up to 5 that apps add themselves with an [API key](/api-keys/).
 
 To stop all webhooks at once, switch off **Enable webhooks**. Your webhooks are kept, and nothing is sent until you
 switch it on again.
@@ -173,6 +180,12 @@ expected = "sha256=" + hex(hmac_sha256(secret, timestamp + "." + body))
 
 Reject requests whose timestamp is more than 5 minutes old. Redirects aren't followed, so give the final URL.
 
+The content of `data` depends on the event. Prices and amounts are plain numbers, with the `currency` next to them.
+`ad.updated` also has `changed`, the names of the fields that were edited. To see a real example of any event, call
+`GET /api/v1/webhooks/sample?event=…` with an [API key](/api-keys/), or read the reference at `/api/docs` on your site.
+
+A webhook added with the **Slack** add-on gets a short text message instead of this JSON.
+
 ### The New lead event
 
 `data` for `lead.created`:
@@ -198,6 +211,30 @@ Reject requests whose timestamp is more than 5 minutes old. Redirects aren't fol
   messages between users**, `message` is `null`.
 - An app that subscribes with an [API key](/api-keys/) needs the `messages:read` permission for these events.
 
+### Auction events
+
+`data` for `auction.bid`:
+
+```json
+{"ad_id": 456, "title": "…", "url": "https://…", "currency": "EUR", "price": 120, "bids": 7,
+ "ends_at": "…", "reserve_met": true, "buy_now": false, "bidder_id": 89}
+```
+
+`data` for `auction.ended`:
+
+```json
+{"ad_id": 456, "title": "…", "url": "https://…", "currency": "EUR", "outcome": "sold", "price": 150,
+ "bids": 9, "winner_id": 89, "order_id": 512}
+```
+
+- `price` is the price after this bid, or the final price. It is `null` when an auction ended without bids or was
+  cancelled.
+- `buy_now` is `true` when the buyer used **Buy now**. `auction.ended` follows straight after.
+- `outcome` is `sold`, `reserve_not_met`, `no_bids` or `cancelled`. `order_id` is only filled in when it sold.
+- The reserve price and members' maximum bids are never sent.
+- An app that subscribes with an [API key](/api-keys/) needs `users:read` for `auction.bid` and `orders:read` for
+  `auction.ended`.
+
 The full reference, with every field and the API for apps that subscribe themselves (REST hooks), is on your own site
 at `/api/docs`, linked as **API & webhook docs** at the top of the **Add-ons** page. See also the
 [REST API](/api-documentation/#webhook-subscriptions-rest-hooks).
@@ -207,12 +244,11 @@ at `/api/docs`, linked as **API & webhook docs** at the top of the **Add-ons** p
 - If the Webhooks page says *Yclas support has switched webhooks off for your site*, the switch is greyed out. Ask us
   through [Support](/use-yclas-support-system/) if you need them.
 - A webhook's events and personal-data options can't be changed after you add it. Add a new one and delete the old.
-- Listings and members brought in by an import don't send events.
 
 ## Related guides
 
-- [API keys](/api-keys/) — for apps that subscribe to webhooks themselves (Marketplace plan).
-- [Connect an AI assistant](/mcp-server/) — run your marketplace from Claude or ChatGPT (Marketplace plan).
+- [API keys](/api-keys/) — for apps that subscribe to webhooks themselves.
+- [Connect an AI assistant](/mcp-server/) — run your marketplace from Claude or ChatGPT.
 - [ActiveCampaign, Constant Contact and Zoho CRM](/crm-email-marketing/) — ready-made CRM and email list connections (Enterprise).
 - [Add-ons and integrations](/addons/) — everything on the Add-ons page.
 - [REST API](/api-documentation/) — read and write your data from your own app.

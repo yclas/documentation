@@ -5,7 +5,7 @@ section: users
 order: 90
 permalink: /how-to-avoid-spam-in-my-site/
 keywords: spam, spammers, fake accounts, bots, junk listings, scam, moderation, captcha, turnstile, recaptcha, akismet, black list, banned words, disposable email, fraud
-updated: 2026-10-27
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -21,10 +21,10 @@ If you do nothing else, do this:
 
 | Step | Where | Guide |
 | --- | --- | --- |
-| Keep **Captcha** on (it is on new sites). On your own domain, add free Turnstile keys. | **Listings › Settings** and **Add-ons › Cloudflare Turnstile** | [Captcha](/set-recaptcha-website/) |
+| Keep **Captcha** on (it is on new sites). On your own domain, add free Turnstile keys. | **Listings › Listing settings** and **Add-ons › Cloudflare Turnstile** | [Captcha](/set-recaptcha-website/) |
 | Keep the **Black list** add-on on (it is on new sites). | **Add-ons › Black list** | [Black list and banned words](/activate-blacklist-works/) |
 | Add an Akismet key. | **Add-ons › Akismet** | below |
-| Turn on **User Must Verify Email**. | **Settings › General**, **Sign-ups** | [Sign-up and login settings](/registration-and-login/) |
+| Turn on **Verify email addresses**. | **Settings › General**, **Sign-ups** | [Sign-up and login settings](/registration-and-login/) |
 | If spam still gets through, approve listings before they go live. | **Settings › General**, **How new listings go live** | [Moderation](/how-ads-moderation-works/) |
 
 ## Every tool, and what it stops
@@ -52,18 +52,20 @@ If you do nothing else, do this:
 
 ### Slow spammers down
 
-- **Require Login to Post** and **Limit published listings per day**, in **Listings › Settings**, make mass-posting
+- **Require login to post** and **Daily posting limit**, in **Listings › Listing settings**, make mass-posting
   much harder. See [Publishing options](/how-to-configure-publish-options/).
-- **Require Login to Contact** stops anonymous messages to your sellers.
-- **Login limits** block an account for a while after repeated wrong passwords. See
+- **Require login to contact** stops anonymous messages to your sellers.
+- **Login limits** stop someone guessing a member's password. See
   [Sign-up and login settings](/registration-and-login/#too-many-wrong-passwords).
 
 ### Deal with spammers who got through
 
 - **Mark as spam** — on a listing in **All listings**, or on the member in **Users**. The member is signed out and,
-  with the Black list on, their email address can't post or send messages again. See
-  [Black list and banned words](/activate-blacklist-works/).
+  with the Black list on, their email address can't post or send messages again. The messages they already sent are hidden from the people
+  they wrote to. See [Black list and banned words](/activate-blacklist-works/).
 - **Report this listing** — let members flag suspicious listings to you. See [Reported listings](/flag-ad-inappropriate/).
+- **Contact details in messages** — flag, hide or block phone numbers, email addresses and links that members send
+  each other. See [Contact details in messages](/admin-support-tools/#contact-details-in-messages).
 - **Fraud checks on payments** — FraudLabs Pro screens card payments. See [Other integrations](/other-integrations/).
 
 Public profiles of members without any listings are hidden from search engines automatically, so accounts created
@@ -80,7 +82,7 @@ commercial ones.
 3. Paste the key into **API key** and click **Save**.
 {: .steps}
 
-To switch Akismet off, empty the field and click **Save**.
+To switch Akismet off, tick **Remove the saved key** and click **Save**.
 
 Akismet sometimes flags genuine posts. If a member says their listing is refused as spam ("This post has been
 considered as spam!"), check whether they were marked as spam in **Users**, restore them, and consider moderation
@@ -92,7 +94,7 @@ instead for that kind of content.
 1. In **Users**, open the **Spam** and **Unconfirmed** tabs and sort by **Newest** to see the latest fake accounts.
 2. Delete the accounts you're sure about. Deleting removes their listings too.
 3. In **All listings**, search for the spammers' typical words and mark what's left as spam.
-4. Add those words to **Banned Words**, and switch on the tools from the starting setup above that you hadn't yet.
+4. Add those words to **Banned words**, and switch on the tools from the starting setup above that you hadn't yet.
 {: .steps}
 
 ## Related guides

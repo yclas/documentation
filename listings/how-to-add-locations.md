@@ -5,7 +5,7 @@ section: listings
 order: 90
 permalink: /how-to-add-locations/
 keywords: location, locations, country, region, state, province, county, city, town, neighbourhood, geonames, import, csv, spreadsheet, coordinates, latitude, longitude, order, alphabetical, sub-locations, state and city search, pick a city, city filter, category in city, plumbers in dallas, location page text, seo text
-updated: 2026-10-27
+updated: 2026-12-26
 plans: Available on all plans (Write with AI on paid plans)
 ---
 
@@ -57,11 +57,11 @@ GeoNames service, so the names are in GeoNames' spelling; you can rename them af
 | --- | --- |
 | **Name** | The name shown on your site. |
 | **Parent** | The location it sits in. |
-| **Seoname** | The part of the web address for this location. *Leave empty to make it from the name.* |
+| **SEO name** | The part of the web address for this location. *Leave empty to make it from the name.* |
 | **Description** | A short text about the location. |
 | **Latitude** / **Longitude** | Where it is on the map. Type an address and click **Find on the map** to fill them in (needs a Google Maps key, see [Maps](/how-to-configure-Google-Map-Settings/)). |
 
-After saving, the location's edit page also has **SEO Meta Data** (or **Translations** on a multilingual site), a
+After saving, the location's edit page also has **Search engines** (or **Translations** on a multilingual site), a
 **Location icon** for themes that use one, and **See what is inside**.
 
 Coordinates matter if you use distance search or [auto-locate visitors](/auto-locate-visitors/): searching around a
@@ -71,11 +71,11 @@ location only finds anything when the location has latitude and longitude.
 ## Order and find locations
 
 - Drag a location by its handle to change its position. The order is saved when you drop it.
-- To list every location A to Z instead, switch on **Automatically Sort All Locations Alphabetically** in
+- To list every location A to Z instead, switch on **Sort locations A to Z** in
   **Settings › General › Search**. Your own order is then ignored.
 - With hundreds of places, use **Search all locations** at the top of the list.
 - To let buyers pick several locations (and categories) at once in search, switch on
-  **Multi Select Category and Location Search** in the same section.
+  **Pick several categories and locations** in the same section.
 
 ## How visitors pick a location
 
@@ -115,8 +115,8 @@ made-up numbers or "best" claims. Edit the draft before you save.
 
 ## Delete locations
 
-Click **Edit** next to a location and, in **Delete this location**, click **Delete location**. *We will move the siblings locations and ads to
-the parent of this location* — nothing inside it is lost.
+Click **Edit** next to a location and, in **Delete this location**, click **Delete location**.
+Its sub-locations and listings move to the parent location, so nothing inside it is lost.
 
 **Start over › Delete all locations** at the top level deletes every location; inside a location it deletes everything
 inside that location. It can't be undone.

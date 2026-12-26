@@ -6,7 +6,7 @@ section: payments
 order: 59
 permalink: /iyzico/
 keywords: iyzico, iyzipay, turkey, türkiye, turkish lira, lira, try, tl, usd, eur, gbp, installments, taksit, card payments, credit card, debit card, checkout form, merchant portal, api key, secret key, notification url, merchant notifications, fraud review, sandbox, test, turkish payments
-updated: 2026-11-03
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -67,10 +67,10 @@ again. See [Renewals](/membership-plans/#renewals).
 | **Secret Key** | From your iyzico Merchant Portal. It signs every request your site sends to iyzico. Once saved it isn't shown again: leave the field blank to keep it. |
 | **Sandbox** | Uses iyzico's sandbox (sandbox-merchant.iyzipay.com) with the keys of a sandbox account, so no real money is charged. Turn it off and paste your live keys to accept real payments. |
 | **Notification URL** | Read only. The address iyzico tells about payments. Add it in your Merchant Portal. |
-| **Remove the saved keys (switches iyzico off)** | Shown once a Secret Key is saved. Tick it and save to delete both keys and stop taking iyzico payments. |
+| **Remove the saved key** | Shown once a Secret Key is saved. Tick it and save to delete both keys and stop taking iyzico payments. |
 
 Both keys are needed: until they are filled in, the iyzico button doesn't appear. To switch iyzico off, tick
-**Remove the saved keys (switches iyzico off)** and save.
+**Remove the saved key** and save.
 
 **Why the notification URL matters.** If a buyer pays but doesn't make it back to your site (for example, they close
 the page), iyzico's notification still lets your site confirm the order. As the panel puts it: *A payment held for
@@ -106,7 +106,7 @@ iyzico checks payments for fraud, and sometimes holds one for review after the b
 **not** marked as paid:
 
 - The buyer sees *Your payment is being reviewed by iyzico. The site will confirm your order once it is approved.*
-- Your site emails the address in **Sender email** (**Settings › Email**) with the subject
+- Your site emails the address in **Sender email** (**Email**) with the subject
   *iyzico: a payment for order #… needs checking*.
 
 Your site doesn't find out when the review ends, so you finish it by hand:
@@ -132,7 +132,7 @@ iyzico doesn't refund from your admin panel. To give money back:
 See [Refunds and cancellations](/how-to-manage-orders/#refunds-and-cancellations).
 
 If a buyer pays the same order twice, the second payment doesn't apply the order again. Your site emails the address
-in **Sender email** (**Settings › Email**) with the subject *iyzico: an extra payment for order #…*, so you can check
+in **Sender email** (**Email**) with the subject *iyzico: an extra payment for order #…*, so you can check
 it in your Merchant Portal and refund it.
 
 ## Before you go live

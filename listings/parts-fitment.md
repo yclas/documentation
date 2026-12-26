@@ -6,7 +6,7 @@ section: listings
 order: 1123
 permalink: /parts-fitment/
 keywords: parts fitment, fitment, car parts, auto parts, spare parts, used parts, parts that fit, fits my car, compatible vehicles, compatibility, make model year, ymm, parts search, find parts, parts marketplace, breakers, salvage parts, motorcycle parts
-updated: 2026-11-17
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -28,14 +28,14 @@ Only administrators can switch it on, from the [launch checklist](/run-a-vehicle
 2. Click **Turn on**, or click **Settings** to open the **Parts fitment** page, switch it on and click **Save**.
 {: .steps}
 
-The launch checklist is on sites with the [vehicles pack](/vehicles-pack/) on. The **Vehicle pack** page also has a
-**Parts fitment** button that opens the page directly. The vehicle search section and the make and model pages need
+The launch checklist is on sites with the [vehicles pack](/vehicles-pack/) on. **Parts fitment** also has its own card
+on the **Solutions** page, in the **Vehicles** group. The vehicle search section and the make and model pages need
 the vehicles pack.
 {: .note}
 
 Turning it on adds a custom field called *fitment* that stores which vehicles each part fits. Then:
 
-1. Go to **Listings › Custom Fields** and edit the *fitment* field.
+1. Go to **Listings › Custom fields** and edit the *fitment* field.
 2. Limit it to your parts categories, so it only shows when a seller posts a part.
 {: .steps}
 
@@ -50,8 +50,8 @@ On the posting and edit form, sellers get **Fits these vehicles**. For each vehi
 - **Model (empty: all models)**, with suggestions for the make;
 - **Year from** and **Year to**, which they can leave empty for every year.
 
-**Add a vehicle** adds another row, **Remove** takes one away. A listing can have up to 20 rows. A year range is
-searched for its first 60 years only.
+**Add a vehicle** adds another row, **Remove** takes one away. A listing can have up to 20 rows. In a year range
+longer than 60 years, only the latest 60 are searched.
 
 ## What buyers see
 

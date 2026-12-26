@@ -5,7 +5,7 @@ section: users
 order: 60
 permalink: /how-to-login-using-social-auth-facebook-google-twitter/
 keywords: social login, sign in with google, continue with facebook, facebook login, google login, oauth, oauth2, single sign-on, sso, hybridauth, client id, client secret, redirect uri, data deletion, data deletion request, data deletion instructions url, user data deletion, facebook app review, meta app, privacy policy url
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -76,8 +76,11 @@ instructions instead:
 {: .steps}
 
 When a member asks, delete their account in **Users** (see [Manage users](/manage-users/#delete-a-member)). That
-removes their account, listings, photos and everything else linked to it from your site. Members can't delete their
-own accounts themselves, so the request always comes to you.
+removes their account, listings, photos and everything else linked to it from your site.
+
+Members can also do it themselves if you switch on **Privacy & data for users** in **Settings › General**, under
+**Access & privacy**: they then find **Privacy & data** in their profile. Mention it on the page too. See
+[Cookie consent and privacy](/cookie-consent/).
 
 Link the same page from your privacy policy, so members who didn't sign in with Facebook find it too. See
 [Pages](/how_to_add_pages/).
@@ -86,25 +89,24 @@ Link the same page from your privacy policy, so members who didn't sign in with 
 ## Switch on social login on your site
 
 1. In the admin panel, go to **Add-ons** and open **Social login**.
-2. Click **Enable**.
-3. Under **Google**, tick **Enabled** and paste the Client ID into **Id** and the Client secret into **Secret**.
-4. Under **Facebook**, tick **Enabled** and paste the App ID into **Id** and the App Secret into **Secret**.
-5. Click **Save**.
-6. Sign out and open your login page: the new buttons appear above the form. Try each one.
+2. Under **Google**, switch on **Enabled** and paste your keys into **Client ID** and **Client secret**.
+3. Under **Facebook**, switch on **Enabled** and paste your keys into **App ID** and **App secret**.
+4. Click **Save changes** in the bar at the bottom.
+5. Sign out and open your login page: the new buttons appear above the form. Try each one.
 {: .steps}
 
 ### Social login settings
 
 | Setting | What it does |
 | --- | --- |
-| **Enable** / **Disable** | Switches the Social login add-on on or off. |
 | **Enabled** (per provider) | Shows that provider's button on the login and sign-up pages. |
-| **Id**, **Secret** | The keys from the provider's developer console. |
-| **OAuth2: Client id**, **Client secret** | The keys from your OAuth2 provider. |
-| **URL authorize**, **URL access token**, **URL resource owner details** | The three addresses your OAuth2 provider publishes for the "authorization code" flow. |
+| Google: **Client ID**, **Client secret** | The keys from the Google Cloud Console. |
+| Facebook: **App ID**, **App secret** | The keys from Meta for Developers. |
+| OAuth2: **Client ID**, **Client secret** | The keys from your OAuth2 provider. |
+| **Authorization URL**, **Access token URL**, **Resource owner details URL** | The three addresses your OAuth2 provider publishes for the "authorization code" flow. |
 
-A provider's **Enabled** box is what puts its button on the page. To remove social login completely, untick
-**Enabled** for each provider as well as clicking **Disable**.
+There is no single switch for the whole add-on. To remove social login completely, switch **Enabled** off for every
+provider and save.
 {: .note}
 
 ## Connect your own OAuth2 provider
@@ -114,7 +116,8 @@ a membership platform, Auth0, Keycloak and the like), you can let them sign in w
 
 1. In your provider, register a new web application with the OAuth2 redirect address from the table above.
 2. Copy its client ID, client secret and the authorize, token and user-info addresses.
-3. Under **OAuth2** on the Social login page, tick **Enabled**, fill in the five fields and click **Save**.
+3. Under **OAuth2** on the Social login page, switch on **Enabled**, fill in the five fields and click **Save
+   changes**.
 {: .steps}
 
 An **OAuth** button then appears with the other social buttons. The provider must return the member's email
@@ -123,7 +126,11 @@ address and a unique ID (`sub` or `id`) from its user-info address.
 ## How accounts are matched
 
 - The first time someone uses a social button, Yclas creates an account with the name and email address the provider
-  gives. If [email verification](/registration-and-login/#confirm-email-addresses) is on, they confirm it first.
+  gives.
+- With [email verification](/registration-and-login/#confirm-email-addresses) on, a member whose address the provider
+  has already verified doesn't confirm it again: they're signed in straight away. If the provider doesn't say it is
+  verified, or the member typed the address, they confirm it first.
+- With [member approval](/joining-and-approval/) on, new accounts still wait for you.
 - If an account with that email already exists, it's linked when the provider confirms the address is verified (Google
   and Facebook do). Otherwise the member sees "An account with this email already exists. Please log in with your
   password."
@@ -141,7 +148,7 @@ password too, they can use **Forgot password?** on the login page to set one.
 | Google says `redirect_uri_mismatch` | The redirect address at Google must match exactly, including `https`, `www` and `?hauth.done=Google`. |
 | Facebook says the URL is blocked | Add the Facebook redirect address (with `hauth_done`) to **Valid OAuth Redirect URIs**, and check the app is live. |
 | Only you can sign in with Google | Publish the consent screen, or add the person as a test user. |
-| The buttons don't appear | Tick **Enabled** for the provider and click **Save**, then [clear the cache](/modify-cache-time/) if needed. |
+| The buttons don't appear | Switch on **Enabled** for the provider and save, then [clear the cache](/modify-cache-time/) if needed. |
 
 ## Related guides
 

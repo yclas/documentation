@@ -6,9 +6,9 @@ order: 70
 permalink: /how-to-add-categories/
 redirect_from:
   - /hide-categories/
-keywords: category, categories, subcategory, parent, child, tree, order, reorder, drag, seoname, url, description, price to post, paid category, change price, bulk price, replace price, all categories, same price, several categories, multiple categories, how many categories, hide, home page, meta title, translations, delete, business price, who can post, business only category, private sellers only
-updated: 2026-10-27
-plans: Available on all plans (business price on Professional and Marketplace)
+keywords: category, categories, subcategory, parent, child, tree, order, reorder, drag, seoname, url, description, price to post, paid category, change price, bulk price, replace price, all categories, same price, several categories, multiple categories, how many categories, hide, home page, meta title, translations, delete, business price, who can post, business only category, private sellers only, members only category
+updated: 2026-12-26
+plans: Available on all plans (business price on the All-in plan and the older Professional and Marketplace plans, and the free trial)
 ---
 
 Categories are the backbone of your marketplace: sellers file each listing under one, and buyers browse and filter
@@ -35,7 +35,7 @@ To create a large tree in one go, use a spreadsheet: in **Import from a spreadsh
 
 1. Go to **Listings › Categories** and click **New category**.
 2. Fill in the fields below.
-3. Click **Submit**.
+3. Click **Save**.
 {: .steps}
 
 | Field | What it does |
@@ -43,10 +43,10 @@ To create a large tree in one go, use a spreadsheet: in **Import from a spreadsh
 | **Name** | The name shown on your site, up to 145 characters. |
 | **Order** | Its position among its sister categories. You can also drag it into place later. |
 | **Parent** | The category it sits under. Choose *Home category* (the invisible top of the tree) to make it a main category. |
-| **Seoname** | The part of the web address for this category, for example `/used-cars`. Filled in from the name; letters, numbers and dashes. |
+| **Name in the URL** | The part of the web address for this category, for example `/used-cars`. Filled in from the name; letters, numbers and dashes. |
 | **Description** | A short text about the category. Themes show it on the category page and it is used for search engines. |
 | **Price** | The price to post a listing in this category, used when you charge for posting (see below). Leave 0 for free. |
-| **Business price** | What [business accounts](/account-types/#charge-businesses-a-different-price) pay to post here instead of the **Price**, on the Professional and Marketplace plans. Leave 0 to charge them the **Price**. |
+| **Business price** | What [business accounts](/account-types/#charge-businesses-a-different-price) pay to post here instead of the **Price**. Included in the All-in plan and the free trial (and in the older Professional and Marketplace plans). Leave 0 to charge them the **Price**. |
 | **Icon Font** | Pick an icon from the icon library. See [Category icons and images](/how-to-add-icons-to-categories/). |
 
 Once the category exists, its edit page has more:
@@ -57,6 +57,9 @@ Once the category exists, its edit page has more:
 - **Category icon** — upload an image icon.
 - **Who can post here** — shown while [business accounts](/business-sellers/) are on: everyone, business accounts
   only or private sellers only. See [Who can post in each category](/account-types/#who-can-post-in-each-category).
+- **Members only** — shown while you use members-only content. Switch on **Only members see this category** to hide the
+  category and its listings from everyone else. Its subcategories follow it. See
+  [Members-only categories](/members-groups-documents/#members-only-categories).
 - **Custom fields** — which [custom fields](/how-to-create-custom-fields/) apply to this category. Click
   **+ Add** to add one, **Remove** to take it away.
 - **View on site ↗** — opens the category page.
@@ -78,7 +81,7 @@ show a *… to post* pill in the tree.
 - A subcategory with a price of 0 uses the price of the nearest category above it that has one.
 - If no category above it has a price either, posting there is free.
 - If a seller moves a listing to another paid category, they are asked to pay for the new one.
-- On the Professional and Marketplace plans, business accounts pay the **Business price** where you set one. See
+- Business accounts pay the **Business price** where you set one. See
   [Private and business accounts](/account-types/#charge-businesses-a-different-price).
 
 You also need a [payment gateway](/setup-payment-gateways/) to take the money.
@@ -127,14 +130,14 @@ members' email alerts for specific categories are deleted too. It can't be undon
 - Each listing belongs to exactly one category. A listing in a subcategory also shows up when buyers browse the
   categories above it, so put it in the most specific one (*Vehicles › Cars* rather than *Vehicles*). If an item
   really fits two places, the seller posts it in the one buyers are most likely to look in.
-- Changing a **Seoname** changes the address of the category page, so old links to that page stop working.
+- Changing the **Name in the URL** changes the address of the category page, so old links to that page stop working.
   Listing pages keep working.
 - New categories may take a moment to appear on your site because of caching. If they don't show up, see
   [My changes don't show up](/changes-not-showing/).
 - The [Categories widget](/overview-of-widgets/) adds a category list to a sidebar or footer.
 - Big trees stay tidy in Nova's search filters: with more than 24 categories, each category's subcategories fold
   under an "N subcategories" toggle in the filter sidebar, except for the category being searched.
-- The [AI page builder](/ai-page-builder/) can also rename, add and remove categories and change their icons. Its
+- [AI Studio](/ai-page-builder/) can also rename, add and remove categories and change their icons. Its
   changes go live when you publish the design.
 
 ## Related guides

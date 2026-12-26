@@ -5,7 +5,7 @@ section: settings
 order: 60
 permalink: /smtp-configuration/
 keywords: smtp, mail server, gmail, google workspace, outlook, office 365, microsoft 365, zoho, amazon ses, sendgrid, brevo, mailgun, port, 465, 587, ssl, tls, app password, email not sent
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -28,24 +28,25 @@ built for sending lots of email.
 
 1. Get the SMTP details from your provider: host, port, security type, user name and password.
 2. In the admin panel, open **Email** in the sidebar.
-3. Under **Email Service**, choose **SMTP**.
+3. Under **Email service**, choose **SMTP**.
 4. Fill in the fields (see the table below).
 5. Under **Addresses**, set **Sender email** to the address you send from. With most providers it must be the
    mailbox you sign in with, or an address verified with them.
 6. Click **Save changes**.
 {: .steps}
 
-Yclas sends a test email to your **Sender email** straight away and tells you whether it worked. Use **Send a test
+When the service or its details change, Yclas sends a test email to your **Sender email** straight away and tells you
+whether it worked. Use **Send a test
 email** at the top of the page to try again after a change.
 
 | Setting | What to enter |
 | --- | --- |
-| **SMTP Host** | The server name, for example `smtp.zoho.com`. |
-| **SMTP Port** | Usually `587` (with TLS) or `465` (with SSL). |
-| **SMTP Secure** | **TLS** for port 587, **SSL** for port 465, **None** only if your provider says so. |
-| **SMTP Auth** | **Enabled** for almost every provider: the server needs your user name and password. |
-| **SMTP User** | Usually your full email address, or the user name your provider gives you. |
-| **SMTP Password** | Your password, or an app password or SMTP key (see below). |
+| **SMTP server** | The server name, for example `smtp.zoho.com`. |
+| **SMTP port** | Usually `587` (with TLS) or `465` (with SSL). |
+| **Encryption** | **TLS** for port 587, **SSL** for port 465, **None** only if your provider says so. |
+| **Sign-in required** | **Enabled** for almost every provider: the server needs your user name and password. |
+| **SMTP username** | Usually your full email address, or the user name your provider gives you. |
+| **SMTP password** | Your password, or an app password or SMTP key (see below). For your safety a saved password isn't shown again: leave the field empty to keep it. |
 
 Port 465 always goes with **SSL** and port 587 with **TLS**. Mixing them up is the most common reason the test
 email fails.
@@ -73,10 +74,11 @@ turning off password sign-in for SMTP; if Microsoft 365 refuses your details, us
 
 If the test email fails, or you see "Email not sent. Please set up the SMTP settings." in the admin panel:
 
-- **Check host, port and security together.** 465 with SSL, 587 with TLS.
+- **Check that SMTP server is filled in.** Without it nothing is sent, and the page can't be saved.
+- **Check server, port and encryption together.** 465 with SSL, 587 with TLS.
 - **Check the password.** Gmail and Zoho with two-factor sign-in need an app password. Copy it without spaces.
 - **Check the sender.** Your **Sender email** must be an address the server lets you send from, usually the same one
-  as **SMTP User**.
+  as **SMTP username**.
 - **Check your provider's limits.** A mailbox that has hit its daily limit refuses emails until the next day.
 - **Look at your provider's dashboard.** Many providers block a first sign-in from a new server and ask you to
   confirm it was you.

@@ -6,8 +6,8 @@ section: payments
 order: 500
 permalink: /shopping-cart/
 keywords: cart, shopping cart, basket, add to cart, checkout, check out, one payment, single payment, split payment, multi-vendor, multivendor, several sellers, many sellers, pay all at once, saved card, save card, remember card, pay after delivery, payout, hold payment, marketplace, abandoned cart, abandoned cart email, cart reminder, left in cart, recover carts, quantity pricing, bundles, live shipping rates, save card for next time, card saved for next time
-updated: 2026-10-27
-plans: Marketplace plan
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan), and the free trial
 ---
 
 With [Buy Now](/pay-directly-from-ad/), a buyer pays for one listing at a time. The shopping cart lets them collect
@@ -16,7 +16,7 @@ pays each seller their part, minus your commission.
 
 It's what buyers expect from an online shop, and it turns several small purchases into one order.
 
-The shopping cart is part of the **Marketplace plan** and works with the **Nova** theme. It is off until you switch
+The shopping cart is included in the All-in plan and the free trial, and works with the **Nova** theme. It is off until you switch
 it on.
 {: .note}
 

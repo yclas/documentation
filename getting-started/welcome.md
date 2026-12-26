@@ -36,7 +36,7 @@ redirect_from:
   - /yclas-self-hosted-support/
   - /yclas-self-hosted/
 keywords: self-hosted, self hosted, download, install on my server, introduction, overview, what is yclas, start, classifieds, marketplace, help centre, guides, videos
-updated: 2026-10-28
+updated: 2026-12-26
 ---
 
 Yclas lets you run your own classifieds site or marketplace without writing code or managing a server. You choose
@@ -69,10 +69,10 @@ longer sold, downloadable or supported. Running a self-hosted Yclas or Open Clas
 Every site can use any of the [109 templates](https://yclas.com/templates.html): complete home pages made for a
 trade, such as cars, homes, jobs or machinery, that fill in with your own listings.
 
-Every site starts with a 15-day free trial, no credit card needed. After that you pick a plan to keep it online:
-Starter, Professional or Marketplace, each with AI included every month. Professional adds features for dealers and
-rentals, such as business accounts, memberships, bookings, custom code sections and webhooks. Marketplace adds
-selling with escrow and a commission, a multi-seller shop, the Full API and an MCP server for AI assistants. See
+Every site starts with a 15-day free trial, no credit card needed. After that you choose a plan to keep it online.
+New sites have one plan, **All-in**: every feature, up to 100,000 listings and AI included every month, for $19 a month
+for your first 3 months, then $69 a month. With **Done for you**, at $199 a month for at least 12 months, our team
+designs and sets up your site and then makes up to 5 changes a month for you; ask about it in the chat on yclas.com. See
 [Compare plans](/compare-plans/) and [Plans and billing](/plans-and-billing/).
 
 ## How this Help Centre is organised

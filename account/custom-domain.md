@@ -1,23 +1,30 @@
 ---
 title: Connect your own domain
-description: "Show your marketplace at your own address, such as yourdomain.com, with free SSL: the one DNS record to add and how the certificate turns on."
+description: "Show your marketplace at your own address, such as www.yourdomain.com, with free SSL: the one DNS record to add, and how your site moves by itself."
 section: account
 order: 20
 permalink: /custom-domain/
 redirect_from:
   - /redirect-www-to-non-www/
   - /move-classifieds-site-http-https/
-keywords: custom domain, could not verify dns, dns not pointing to us, domain not recognised, change my domain, change domain name, too many redirects, dns only, grey cloud, proxied, orange cloud, confirm your email, transfer.yclas.com, own domain, domain name, dns, cname, cname record, one record, cloudflare, ssl, https, certificate, www, non-www, redirect, registrar, godaddy, namecheap, hover, nameservers, dns provider
-updated: 2026-11-21
+keywords: custom domain, could not verify dns, dns not pointing to us, domain not recognised, change my domain, change domain name, too many redirects, dns only, grey cloud, proxied, orange cloud, confirm your email, transfer.yclas.com, own domain, domain name, dns, cname, cname record, one record, www record, subdomain, record found, not found yet, needs a change, alias, aname, caa, stop connecting, check again, cloudflare, ssl, https, certificate, www, non-www, redirect, forwarding, registrar, godaddy, namecheap, hover, nameservers, dns provider, point my domain, domain without www, not working
+updated: 2026-12-26
 ---
 
+<div class="summary" markdown="1">
+- Type your domain on the **Domain & SSL** page, then add the one DNS record it shows you: a **CNAME** for `www`
+  pointing to `transfer.yclas.com`.
+- Your site stays online at its current address while you wait. It moves by itself once the record works, with https
+  already on, and we email you.
+- Your old `.yclas.com` address then forwards to the new one.
+</div>
+
 Every Yclas site starts at an address like `yourname.yclas.com`. When you're ready, you can show it at your own
-domain instead, such as `yourdomain.com`. Members, search engines and your emails then use your address, and the
+domain instead, such as `www.yourdomain.com`. Members, search engines and your emails then use your address, and the
 site runs on https with a free SSL certificate.
 
 Connecting a domain is included on every paid plan. It takes about 5 minutes of work: you add **one DNS record**
-where you bought your domain, and we take care of the certificate. You don't need a Cloudflare account or any other
-service.
+where your domain is managed, and we take care of the rest. You don't need a Cloudflare account or any other service.
 
 Connect your domain before you promote your site. Links people share and pages search engines index then use the
 final address from the start.
@@ -25,18 +32,16 @@ final address from the start.
 
 ## Before you start
 
-You need **a domain name**. If you don't have one, buy it from any domain registrar.
+You need **a domain name**. If you don't have one, buy it from any domain registrar; the page links to one option.
 
-Open the setup page from either place:
+Open the page from either place:
 
 - In your site's admin panel, click **Settings** › **Domain & SSL** in the sidebar.
-- At yclas.com, open **My sites**, click **Settings** next to the site, then **Use your own domain**.
+- At yclas.com, open **My sites**, click **More** (···) on the site's card, then **Use your own domain**.
 
-The page, **Use your own domain**, walks you through the same three steps as below.
-
-If your Yclas account's email address isn't confirmed yet, you see a **Confirm your email** page first: click **Send
-me the link** and open the link we email you, and you come straight back here. Accounts that have paid for a plan
-skip this. See [Confirm your email](/yclas-account-settings/#confirm-your-email).
+If your Yclas account's email address isn't confirmed yet, you see a **Confirm your email** link instead of the box for
+your domain: click it, and open the link we email you. Accounts that have paid for a plan skip this. See
+[Confirm your email](/yclas-account-settings/#confirm-your-email).
 
 Already connected a domain before? Your setup stays exactly as it is. See
 [Sites connected before](#sites-connected-before) at the end of this guide.
@@ -44,7 +49,7 @@ Already connected a domain before? Your setup stays exactly as it is. See
 
 ## Step-by-step for your domain company
 
-If your domain is at one of these companies, its guide shows exactly where to add the DNS record:
+If your domain is at one of these companies, its guide shows exactly where to add the record:
 
 - [GoDaddy](/custom-domain-godaddy/)
 - [Namecheap](/custom-domain-namecheap/)
@@ -53,107 +58,137 @@ If your domain is at one of these companies, its guide shows exactly where to ad
 - [IONOS](/custom-domain-ionos/)
 - [Hostinger](/custom-domain-hostinger/)
 
-## Step 1: Get a domain name
+## Step 1: Enter your domain
 
-If you already own the domain, skip this step. Otherwise buy one from any registrar; the setup page links to one
-option.
-
-## Step 2: Add one DNS record
-
-Sign in where your domain's DNS is managed (usually the company you bought the domain from) and open its DNS
-settings. Delete any **A** record for your domain itself, then add this record:
-
-| Type | Name | Target |
-| --- | --- | --- |
-| CNAME | `@` (your domain) | `transfer.yclas.com` |
-
-The **Use your own domain** page shows the same target, ready to copy. That's the only record you need: there's no SSL setting to
-choose and no verification record to add.
-
-Some DNS providers don't allow a CNAME record on the domain itself (`@`) and only offer A records there. If yours
-refuses it, look for an **ALIAS**, **ANAME** or "CNAME flattening" option, or [open a ticket](/use-yclas-support-system/)
-and tell us who manages your DNS.
-{: .note}
-
-**Is your domain's DNS on your own Cloudflare account?** Add the same CNAME record there, under **DNS**, and set its
-proxy status to **DNS only** (grey cloud), not **Proxied** (orange cloud). Delete any A records for your domain
-first. With the record proxied, or with old A records left in place, our certificate can't be issued and visitors
-can see a "too many redirects" error. Cloudflare's own **SSL/TLS** setting doesn't matter for this record.
-{: .important}
-
-Leave your email (MX) records as they are, so your email keeps working. See
-[Email addresses on your domain](/host-email-with-your-domain/).
-
-## Step 3: Connect it in Yclas
-
-1. Back on the **Use your own domain** page, type your domain without `www`, for example `yourdomain.com`.
+1. Under **What’s your domain?**, type your domain, with or without `www`, for example `yourdomain.com`.
 2. Click **Connect my domain**.
 {: .steps}
 
-You're taken back to **My sites** with the message *Domain name for your site changed!*. Your site now uses your
-domain, and your old `.yclas.com` address stops working, so update any links you've shared.
+Nothing changes on your site yet. You see a **Connecting yourdomain.com** card with your address now and after, the
+record to add, and what we see in your domain's DNS at this moment.
 
-You can add the DNS record before or after this step, but it's best to add it first: your site moves to the new
-address as soon as you click, and visitors can only reach it there once the record is live. DNS changes usually
-take a few minutes, sometimes up to 48 hours.
-{: .tip}
+## Step 2: Add the DNS record
+
+The card tells you which company manages your domain's DNS, with a link to it when we recognise the company. Sign in
+there, open the DNS settings and add the record shown. Each value has a **Copy** button.
+
+| Type | Name | Target |
+| --- | --- | --- |
+| CNAME | `www` | `transfer.yclas.com` |
+
+- If there's already an A, AAAA or CNAME record named `www`, delete it or change it into this one: a name can only
+  point to one place.
+- Leave your other records as they are, above all **MX** and **TXT**: your email uses them. See
+  [Email addresses on your domain](/host-email-with-your-domain/).
+- It must be a **CNAME** record. An ALIAS, ANAME or A record can't be verified, even if it leads to the same place.
+
+**Using a subdomain?** If you connect a name such as `market.yourdomain.com`, the card shows that name instead: a CNAME
+for `market`. The website on your main domain isn't touched.
+{: .note}
+
+**Is your domain's DNS on Cloudflare?** Set the record's proxy status to **DNS only** (grey cloud). On Cloudflare the
+card also shows an optional second record, a CNAME for `@`, so your domain works without `www` too. See
+[Connect a Cloudflare domain](/custom-domain-cloudflare/).
+{: .important}
+
+### If someone else manages your domain
+
+Open **Someone else manages your domain? Send them the steps** at the bottom of the card. It has a ready message with
+the record: click **Copy**, or **Open in email**.
+
+## Step 3: Wait while we check
+
+You don't have to do anything else. DNS changes usually take a few minutes, sometimes up to 48 hours. While the page is
+open it looks again every 30 seconds, and **Check again** looks straight away. You can also close it: we keep checking
+in the background.
+
+Under **What we see now**, the record has one of these labels, with a sentence on what to do:
+
+| Label | What it means |
+| --- | --- |
+| **Not found yet** | We don't see the record. If you've just added it, wait a few minutes. |
+| **Needs a change** | Something is in the way: another record with the same name, an ALIAS or A record instead of a CNAME, or a target with your own domain added at the end. |
+| **Checking** | We couldn't read the record just now, or it goes through your own Cloudflare proxy. If it isn't connected within an hour, set it to **DNS only**. |
+| **Record found** | The record is right. We're setting up https, usually within a few minutes. |
+
+If your domain still isn't connected after a day, and again after a week, we email you what we see and the record to
+add. After 30 days we stop waiting and tell you by email; your site stays where it is, and you can connect the domain
+again whenever you like.
+
+Changed your mind, or mistyped the name? Click **Stop connecting** and start again. Your site keeps its current
+address.
+
+## When your site moves
+
+As soon as the record and the certificate work, your site moves to your domain by itself, with https already on. You
+get an email saying your domain is connected.
+
+- Your old `.yclas.com` address forwards to the new one, so links you've shared keep working.
+- You sign in to your admin panel at the new address, for example `https://www.yourdomain.com/oc-panel`.
+- **Keep the DNS record in place.** Your site needs it for as long as it uses the domain.
+
+Then take a few minutes for the things that depend on your address: your
+[sender email](/general-email-configuration/), your [captcha keys](/set-recaptcha-website/),
+[social login](/how-to-login-using-social-auth-facebook-google-twitter/) if you use it, and your
+[sitemap](/sitemap-classifieds-website/).
 
 ## SSL (https) turns on by itself
 
-Once your DNS record is live, we detect it, a free certificate is issued for your domain, and your site switches to
-https on its own. There's nothing to buy, renew or switch on.
+There's nothing to buy, renew or switch on. The free certificate is issued while your domain is connecting, and your
+site only moves once it's ready, so visitors always get https.
 
-Until then your site opens with http, and its settings page on yclas.com shows **SSL certificate: Off**. To see how
-far it has got, open **My sites › Settings** and click **Activate SSL**. The page shows one of two states:
-
-| You see | What it means |
-| --- | --- |
-| **Waiting for your DNS record** | We haven't seen your record yet, or the certificate is still being issued. No action needed: it turns on by itself once it's ready. |
-| **Your certificate is ready** | The certificate is issued. Click **Check now** to turn https on straight away, or wait a few minutes and it turns on by itself. |
-
-When https is on, **My sites** shows **Own domain · SSL on** on the site's card.
+To check it, open **Settings › Domain & SSL**: **https** says **On** and **Certificate** says **Ready**. In your Yclas
+account, **My sites** shows **Own domain** and **SSL on** on the site's card.
 
 ## www or no www?
 
-Your site's main address is the domain without `www`, and that's the address this setup connects. If you also want
-people who type `www.yourdomain.com` to reach your site, set up a redirect from `www` to your domain at your registrar
-(most call it "domain forwarding"), or [open a ticket](/use-yclas-support-system/) and we'll help.
+The record connects `www.yourdomain.com`, and that becomes your site's address. We ask for `www` because every DNS
+company accepts a CNAME there, while most refuse one on the domain itself.
+
+To make `yourdomain.com` (without `www`) open your site too, set up **forwarding** (a redirect) from it to
+`https://www.yourdomain.com` at the company that manages your domain. The guides above show where.
+
+On Cloudflare you can add the CNAME for `@` instead, and no forwarding is needed. Your site's address is then
+whichever name works first, or the one without `www` if both do. The other one forwards to it.
+
+## Move to another domain
+
+If your site is on its own domain already and you want another one, open **Settings › Domain & SSL** in the admin panel
+and click **Move to another domain**. The steps are the same: your site stays at its current domain until the new
+one works. Your previous domain then stops opening your site, so update the links you've shared.
+
+If you see *To move your site to another domain, open a ticket* there instead, your domain was connected the older
+way: we'll do it with you.
 
 ## Troubleshooting
 
-| Problem | What to check |
+| What you see | What to do |
 | --- | --- |
-| The SSL page keeps saying **Waiting for your DNS record** | The `@` record is a CNAME pointing to `transfer.yclas.com`, and there's no old A record left for your domain. DNS changes can take up to 48 hours. |
-| "Too many redirects", or the SSL page never gets past **Waiting for your DNS record**, and your domain's DNS is on Cloudflare | In your Cloudflare account, the `@` CNAME to `transfer.yclas.com` must be **DNS only** (grey cloud), with no A records left for your domain. |
-| My DNS provider won't accept a CNAME on `@` | Use its ALIAS, ANAME or CNAME flattening option, or [open a ticket](/use-yclas-support-system/). |
-| "Domain name in use or invalid" | The domain is already connected to another Yclas site, or it's not a valid domain name. Type it without `http://` and without `www`. |
+| **Not found yet**, hours after adding the record | Check the record's **Name** is just `www`, that it was saved, and that you added it at the company named on the card. Another company's DNS settings have no effect. |
+| *There is another record for www…* | Delete the A, AAAA or CNAME record it shows, then add ours. |
+| *Your DNS provider added your domain to the end of the target* | Type the target with a dot at the end: `transfer.yclas.com.` |
+| *This is an ALIAS, ANAME or A record…* | Replace it with a CNAME record. |
+| *A CAA record on yourdomain.com stops us from getting your https certificate* | Delete the CAA record, or add CAA records that allow `pki.goog` and `ssl.com`. |
+| *We can’t find yourdomain.com* | Check the spelling, and that the domain is registered and paid for. |
+| *The name servers of yourdomain.com don’t answer* | Set them back to the ones your DNS company gave you, where you bought the domain. |
+| *Domain name in use or invalid, please try another one* | The domain is connected to another Yclas site, or it isn't a valid name. |
+| "Too many redirects", and your DNS is on Cloudflare | Set our record to **DNS only** (grey cloud). |
 | Some images or links still use the old address | Clear your site's cache (**Tools › Cache**) and your browser's cache. See [Cache](/modify-cache-time/). |
-| Email stopped working | Your MX records were changed or deleted. Add them back in your DNS settings. |
+| Email stopped working | An MX record was changed or deleted. Add it back in your DNS settings. |
 
-Still stuck? [Open a ticket](/use-yclas-support-system/) and tell us which step you're on.
+Still stuck? [Open a ticket](/use-yclas-support-system/) and tell us your domain and who manages its DNS.
 
 ## Sites connected before
 
-If your site was already on its own domain before the one-record setup arrived, nothing changes: it keeps running
-through your own Cloudflare account, with the records and the **Flexible** SSL setting you chose then. Don't change
-those settings.
+If your site is already on its own domain, nothing changes and there's nothing to do. That includes two older setups:
 
-If you change the domain of such a site, the **Use your own domain** page shows the original steps instead:
+- **A CNAME for `@` pointing to `transfer.yclas.com`.** It keeps working. Leave the record as it is.
+- **Your own Cloudflare account**, with a proxied record pointing to `yclas.ovh` and SSL/TLS set to **Flexible**. Leave
+  the records and that setting as they are. SSL comes from Cloudflare here; if you see too many redirects or an SSL
+  error, check that **SSL/TLS** is still **Flexible** (not **Full** or **Full (strict)**).
 
-1. Add the domain to a free [Cloudflare](https://www.cloudflare.com/) account and set Cloudflare's two name servers
-   at your registrar.
-2. In Cloudflare, open **DNS**, delete any **A** records for your domain and for `www`, and add a proxied (orange
-   cloud) **CNAME** for `@` pointing to `yclas.ovh`, plus an optional proxied **CNAME** for `www` pointing to your
-   domain.
-3. In Cloudflare, open **SSL/TLS** and choose **Flexible** (not **Full** or **Full (strict)**, which can stop your
-   site from loading).
-4. Type your domain, click **Test domain**, and when you see *Your domain points to Yclas. You can switch your site to
-   it.*, click **Switch to my domain**.
-{: .steps}
-
-On these sites, SSL comes from Cloudflare and is switched on when you switch domain. You can turn it off and on from
-**My sites › Settings** with **Deactivate SSL** and **Activate SSL** (then **Turn on SSL**); before turning it back on, make sure **SSL/TLS**
-in Cloudflare is still set to **Flexible**. If you see too many redirects or an SSL error, check that setting first.
+On sites with their own Cloudflare account you can turn SSL off and on from **My sites › Settings** at yclas.com, with
+**Deactivate SSL** and **Activate SSL** (then **Turn on SSL**).
 
 ## Related guides
 

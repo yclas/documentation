@@ -1,13 +1,13 @@
 ---
 title: Add code to the head and footer
-description: Paste verification tags, chat widgets, ad scripts or other third-party code into every page of your site, from Design › Custom code.
+description: Paste verification tags, chat widgets, ad scripts or other third-party code into every page of your site, from the Custom code page.
 section: design
 order: 80
 permalink: /html-in-head-element/
 redirect_from:
   - /html-in-footer/
 keywords: html, head, header code, footer code, custom code, script, javascript, meta tag, verification, google search console, pinterest, facebook domain verification, chat widget, adsense, embed code, html in head element, html in footer, safe mode, design=safe, cookie consent
-updated: 2026-10-20
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -15,14 +15,21 @@ Many services ask you to "paste this code into the `<head>` of your website" or 
 Search Console verification tag, a live-chat widget, an advertising script, a cookie tool. Yclas has two boxes for
 exactly that, and whatever you put in them is added to every page of your site.
 
-The boxes used to be in **Settings › General › Advanced** (as **HTML in HEAD Element** and **HTML in Footer**). They
-are now in **Design › Custom code**, next to your [custom CSS](/how-to-use-custom-css/). Code you saved before is
-still there and still works.
+Both are on the **Custom code** page, next to your [custom CSS](/how-to-use-custom-css/):
+
+| Your site | Path |
+| --- | --- |
+| New sites | **Settings › Custom code** |
+| Older sites on Nova | **Classic design › Custom code** |
+| Older sites on another theme | **Design › Custom code** |
+
+Older instructions may mention **HTML in HEAD Element** and **HTML in Footer** in **Settings › General**. They are these
+same two boxes.
 {: .note}
 
 ## Where to paste the code
 
-1. In the admin panel, go to **Design › Custom code**.
+1. In the admin panel, open the **Custom code** page (see the table above).
 2. Scroll to **Head and footer code** and paste the code into the right box:
    - **Code in the page head**: when the service says *head*, or the code is a `<meta>` or `<link>` tag.
    - **Code in the footer**: when the service says *before the closing body tag*, *footer* or *end of the page*.
@@ -77,7 +84,7 @@ page, the sign-in page included. Test your code carefully, and if it ever stops 
 ## If the code breaks your site
 
 Right after you save, your site checks your home page, your newest listing and the login page. If one of them no
-longer loads properly, it puts back the code your visitors had before. The next time you open **Design › Custom code**
+longer loads properly, it puts back the code your visitors had before. The next time you open **Custom code**
 you see a message saying what went wrong. The code you typed is still in the box, so you can fix it and save again.
 
 That check only sees what your server sends. A script that hides the page or sends visitors elsewhere once it runs

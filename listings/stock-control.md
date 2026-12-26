@@ -5,7 +5,8 @@ section: listings
 order: 180
 permalink: /stock-control/
 keywords: stock, quantity, inventory, in stock, out of stock, sold out, only left, buy now, shop, units, cart, options, variants, sizes
-updated: 2026-10-22
+updated: 2026-12-26
+plans: Available on all plans
 ---
 
 On a marketplace where sellers offer more than one of the same item — a shop with 20 T-shirts, a farm with 50 boxes
@@ -18,7 +19,7 @@ Stock control works together with **Buy Now**, where buyers pay for an item on y
 ## Switch stock control on
 
 1. Go to **Settings › Payments**.
-2. In **Pay to post**, switch on **Stock Control** (*Sellers set a quantity; the listing sells out at zero.*).
+2. In **Pay to post**, switch on **Stock control**.
 3. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
@@ -42,9 +43,8 @@ Leaving **In Stock** empty means the listing sells out after the first sale.
 | Set **In Stock** to 0 by hand | The listing goes offline (**Unavailable**). Editing the stock back above 0 publishes it again. |
 | Sold out through sales | The listing is **Sold**. In **My Listings**, use **Activate the listing**, then **Edit** and set the new stock. |
 
-With a [moderation mode](/how-ads-moderation-works/), sellers can't reactivate a sold-out listing themselves, and every
-edit goes back to the moderation queue. You can reactivate it with **Activate** in
-[All listings](/how-to-manage-advertisements/), then the seller edits the stock.
+With a [moderation mode](/how-ads-moderation-works/), a sold-out listing the seller activates again goes to your
+moderation queue first, and so does every edit.
 {: .tip}
 
 ## Good to know

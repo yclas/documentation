@@ -5,9 +5,9 @@ description: Show your latest listings or upcoming events on your organisation's
 section: listings
 order: 1110
 permalink: /embed-and-community-board/
-keywords: embed, embeds, iframe, widget, website widget, show listings on my website, events on my website, community board, neighbourhood board, club, school, buy and give, swap board, free items, reserved, reserve, mark as reserved, on hold, given, given away, lend and borrow, lost and found
-updated: 2026-11-21
-plans: Available on all plans (embeds on Professional and Marketplace)
+keywords: embed, embeds, iframe, widget, website widget, show listings on my website, events on my website, community board, neighbourhood board, club, school, buy and give, swap board, free items, reserved, reserve, mark as reserved, hide phone number on reserved listing, on hold, given, given away, lend and borrow, lost and found
+updated: 2026-12-26
+plans: Available on all plans (embeds on the All-in plan and the older Professional and Marketplace plans)
 ---
 
 These features help a neighbourhood, club, school or organisation run its board on Yclas:
@@ -23,13 +23,13 @@ Embeds and reserved listings are off until you switch them on.
 An embed is a small, always up-to-date board you paste into a page of another website. Each listing in it opens on
 your Yclas site in a new tab.
 
-Embeds come with the **Professional** and **Marketplace** plans; sites on an older plan keep them too. On other
-plans the page says which plan includes them.
+Embeds are included in the **All-in** plan, not in the free trial. Until then, the page says *Included in the All-in
+plan.*
 
 ### Switch embeds on
 
 1. In the admin panel, go to **Marketing** (under **Grow** in the sidebar) and open **Embed on your website**.
-2. In **Embeds**, tick **Turn on embeds**.
+2. In **Embeds**, switch on **Turn on embeds**.
 3. In **Websites that may show your embeds**, write the address of each website, one per line, for example
    `www.example.org`. Write `*.example.org` for every subdomain, or `*` only if any website may show them.
 4. Click **Save**.
@@ -56,8 +56,10 @@ The **Preview** below the code shows the embed as it will look. The frame grows 
 ### What an embed shows
 
 Only what any visitor may see on your site: published listings in categories open to everyone, with their title,
-photo, price, place and, for events, the date. Descriptions and custom fields are never shown. A reserved listing
-carries a **Reserved** tag.
+photo, price, place and, for events, the date. A listing without a photo shows its category's icon, if it has one.
+Descriptions and custom fields are never shown. A reserved listing carries a **Reserved** tag.
+
+**See all listings** under the board opens the same category and location on your site.
 
 ## Start a community board
 
@@ -76,7 +78,7 @@ these seven in your language; if the AI set-up isn't used, no starter categories
 
 ### On an existing site
 
-1. Go to **Listings › Custom Fields**.
+1. Go to **Listings › Custom fields**.
 2. Under **Start from a template**, click **Community board** and confirm.
 {: .steps}
 
@@ -93,8 +95,9 @@ Reserved listings are on every plan.
 ### Switch reserved listings on
 
 1. Go to **Marketing** › **Embed on your website**.
-2. In **Reserved and given**, tick **Let sellers mark a listing as reserved**.
-3. Click **Save**.
+2. In **Reserved and given**, switch on **Let sellers mark a listing as reserved**.
+3. Optionally, switch on **Hide contact details while reserved** (see below).
+4. Click **Save**.
 {: .steps}
 
 ### How sellers use it
@@ -102,7 +105,7 @@ Reserved listings are on every plan.
 In **My listings**, a published listing has a **Mark as reserved** button. Once reserved, the button reads **Not
 reserved any more**. Marking the listing as sold, or deleting it, also ends the reservation.
 
-As an administrator or moderator, you can free a seller's reserved listing from the **Listings** page in the admin
+As an administrator or moderator, you can free a seller's reserved listing from **Listings › All listings** in the admin
 panel with **Not reserved any more**. You can't reserve another seller's listing.
 
 ### What a reservation blocks
@@ -117,6 +120,16 @@ While a listing is reserved, these can't be started, and the buyer sees *This li
 A purchase already under way is never stopped: if a buyer's payment for an accepted offer or an existing order
 arrives after the seller reserved the listing, the order is paid and the listing is sold as usual. Bookings that
 already exist on a listing aren't affected.
+
+### Hide the contact details
+
+With **Hide contact details while reserved** on, a reserved listing also stops taking new enquiries, so nobody else asks
+whether it's still available. On the Nova theme, the phone number, WhatsApp and the contact form make way for *This
+item is reserved, so the seller isn't taking new enquiries for now.* Other themes may still show the phone number, but
+a new message is refused on every theme.
+
+A member who already has a conversation about the listing, such as the buyer it is reserved for, can carry on in
+**Messages**. The contact details come back when the seller frees the listing.
 
 ### Given
 
