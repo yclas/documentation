@@ -5,16 +5,16 @@ description: Switch on the vehicles pack for key specs, compare, test drives, tr
 section: listings
 order: 1120
 permalink: /vehicles-pack/
-keywords: vehicles pack, car marketplace, car site, cars, vehicles, motors, car dealer, dealers, dealer page, dealer stock, dealer badge, verified dealer, test drive, book a test drive, trade-in, trade in, offer a trade-in, part exchange, permuta, price label, good price, fair price, high price, fees note, dealer fees, price drop, price drop email, vin, vin checked, vin check, vin decoder, chassis number, vehicle history report, carfax, autocheck, carvertical, hide vin, number plates, licence plates, blur number plates, hide number plates, compare cars, similar vehicles, recently viewed, key specs, landing pages, make and model pages, finance calculator, from per month, monthly payment, get finance, finance partner, walkaround video, 360 view, switch on the vehicle pack
-updated: 2026-11-17
-plans: Available on all plans (test drives on Professional and Marketplace)
+keywords: vehicles pack, car marketplace, car site, cars, vehicles, motors, car dealer, dealers, dealer page, dealer stock, dealer badge, verified dealer, test drive, book a test drive, trade-in, trade in, offer a trade-in, part exchange, permuta, price label, good price, fair price, high price, fees note, dealer fees, price drop, price drop email, vin, vin checked, vin check, vin decoder, chassis number, vehicle history report, condition and history, service history, previous owners, accident history, inspection report, carfax, autocheck, carvertical, hide vin, number plates, licence plates, blur number plates, hide number plates, compare cars, similar vehicles, recently viewed, key specs, landing pages, make and model pages, finance calculator, from per month, monthly payment, get finance, finance partner, walkaround video, 360 view, switch on the vehicle pack
+updated: 2026-12-26
+plans: Available on all plans
 ---
 
 <div class="summary" markdown="1">
 - The vehicles pack adds key specs, compare, test drives, price labels, monthly prices, VIN checks, dealer pages and make and model landing pages.
-- It's off on existing sites: open **Switch on the vehicle pack** from **Settings › General › Listing types** to check your fields first, or click **Add vehicle catalogue** in **Listings › Custom Fields**.
+- It's off on existing sites: open **Switch on the vehicle pack** from **Settings › General › Listing types** to check your fields first, or click **Add vehicle catalogue** in **Listings › Custom fields**.
 - It only changes listings with a make or model filled in.
-- Test drives need the Professional or Marketplace plan.
+- Test drives are included in the All-in plan and the free trial.
 </div>
 
 The vehicles pack turns an ordinary classifieds site into a car marketplace. Vehicle listings get a **Key specs**
@@ -35,7 +35,7 @@ There are three ways to switch it on:
   **Listing types**, and under **Vehicles pack** click **Check your fields first, then switch on →**. The page shows
   which of your fields the pack will read for the make, model, year and the rest, lets you correct it, previews what
   your live listings get, and then switches the pack on. See [Your vehicle fields](/vehicle-fields/).
-- **With the vehicle fields.** Go to **Listings › Custom Fields** and, under **Vehicles**, click
+- **With the vehicle fields.** Go to **Listings › Custom fields** and, under **Vehicles**, click
   **Add vehicle catalogue**. This adds the standard vehicle fields and switches the pack on. See
   [Vehicle data](/vehicle-data/).
 - **With the fields you already have.** Go to **Settings › General**, open **Listing types**, switch on
@@ -44,7 +44,8 @@ There are three ways to switch it on:
 {% include figure.html src="panel/listing-types.webp" alt="Settings › General, Listing types section, with switches for auctions, the vehicles, equipment and property packs and the jobs pack" caption="Settings › General › Listing types. Switch on **Vehicles pack** and save." %}
 
 The **Check your fields first** link shows only on a site that looks like a vehicle site (it has a make or model
-field, or was set up for vehicles). Once the pack is on, the same place shows **Your vehicle fields →**.
+field, or was set up for vehicles). On any other site, open the same page from **Set up** on the **Vehicles** card in
+**Solutions**. Once the pack is on, the link becomes **Your vehicle fields →**.
 {: .note}
 
 If the switch is greyed out with *Set by Yclas support for your site.*, ask us through
@@ -72,7 +73,8 @@ the start. Sites selling motorcycles, boats, RVs, trucks or powersports get thos
 | **Similar vehicles** | Other listings of the same make, the same model first. When there are few, vehicles of the same body type at a similar price. |
 | **Compare this vehicle** | A side-by-side table of up to 3 vehicles, remembered in the visitor's browser. With [Compare listings](/compare-listings/) on, it opens your site's general compare page instead. In Nova, vehicle cards in search results get a **Compare** button too. |
 | **Recently viewed** | In Nova, a row of the vehicles the visitor looked at before, kept in their own browser only, with **Clear**. |
-| **Book a test drive** | A calendar on the listing for buyers to ask for a test drive (Professional and Marketplace plans). |
+| **Book a test drive** | A calendar on the listing for buyers to ask for a test drive. |
+| **Condition and history** | Optional: service history, previous owners, accidents and an inspection report, as the seller states them. |
 | **Trade-in accepted** | A badge on listings whose seller accepts a vehicle in part exchange, and an **Offer a trade-in** option on the contact form. |
 | **Price label** | *Good price*, *Fair price* or *High price*, compared with similar listings. |
 | **From X / month** | In Nova, a monthly price and a small finance calculator, once you set an interest rate. Optional **Get finance** link to your partner. |
@@ -98,7 +100,7 @@ dealer stock page shows on Nova and on themes that use the standard profile page
 
 ## Vehicle settings
 
-Once the pack is on, **Listings › Settings** has a **Vehicles** section. Click **Save** when you're done.
+Once the pack is on, **Listings › Listing settings** has a **Vehicles** section. Click **Save** when you're done.
 
 | Setting | What it does |
 | --- | --- |
@@ -106,7 +108,7 @@ Once the pack is on, **Listings › Settings** has a **Vehicles** section. Click
 | **Fees note under the price label** | Adds a small line under the label: *Compared with asking prices on this site. Fees may not be included.* On for new vehicle sites. |
 | **Fees hint on the listing form** | Asks sellers, under the price field, to include any dealer or documentation fees in the price. Some places expect advertised vehicle prices to include them. |
 | **Verified dealer badge** | A dealer who is also [verified](/verified-user/) shows one **Verified dealer** badge on their listings and dealer page, instead of separate **Dealer** and **Verified** badges. On for new vehicle sites. |
-| **Book a test drive** | Lets buyers ask for test drives. Needs the Professional or Marketplace plan (see [Book a test drive](#book-a-test-drive)). On for existing sites until you switch it off; new vehicle sites start with it off, as a one-click switch on the launch checklist. |
+| **Book a test drive** | Lets buyers ask for test drives. Included in the All-in plan (see [Book a test drive](#book-a-test-drive)). On for existing sites until you switch it off; new vehicle sites start with it off, as a one-click switch on the launch checklist. |
 | **Video on vehicle listings** | Sellers can paste a YouTube or Vimeo walkaround video and a 360 view link on the listing form. See [Walkaround video](#walkaround-video). |
 | **Default interest rate (%/year)** | The starting rate of the finance calculator. Above 0, vehicle listings with a price also show **From X / month** (Nova). Leave it at 0 to show nothing on listings. |
 | **Default term (months)** | The starting loan term, 1 to 120 months (60 if empty). |
@@ -147,11 +149,10 @@ you've made bookable as a rental keeps its own booking form instead. The hours a
 can't be changed yet.
 {: .note}
 
-Test drives are booking requests, so they come with the same plans as bookings: **Professional** and **Marketplace**
-(they also work during the free trial, and sites on an older plan that's no longer sold keep them). On the Starter
-plan, the vehicle settings say *Test drives are included in the Professional plan and up* with a **See plans** link,
-and vehicle listings show no **Book a test drive** button. Test drives already booked stay under **Bookings** in your
-members' accounts.
+Test drives are booking requests, so they come with [bookings](/bookings/): in the All-in plan and the free trial. If
+your site's older plan doesn't include them, the vehicle settings say so and vehicle listings show no **Book a test
+drive** button. Test drives already booked stay under **Bookings** in your members' accounts. See
+[Compare plans](/compare-plans/).
 {: .important}
 
 ## Trade-in
@@ -191,13 +192,13 @@ When a seller lowers the price of a published listing, everyone who saved it as 
 gets an email with the old and new price, at most once a day per listing. Members can stop them by removing the
 favourite or with the email's unsubscribe link.
 
-Switch them on or off in **Listings › Settings › Listing details** with **Price drop emails**. They work on any site,
-and are on by default only where the vehicles or property pack is on. The email is the **Price dropped on …** template
+Switch them on or off in **Listings › Listing settings › Listing details** with **Price drop emails**. They work on any
+site, and are on by default only where the vehicles or property pack is on. The email is the **Price dropped on …** template
 in your emails list, where you can change or translate it.
 
 ## VIN checked and history reports
 
-The **VIN checked** badge needs a field for the VIN. **Add vehicle catalogue** in **Listings › Custom Fields** adds a
+The **VIN checked** badge needs a field for the VIN. **Add vehicle catalogue** in **Listings › Custom fields** adds a
 **VIN** field (it isn't required, and isn't a search filter). If you'd rather make your own, create a text field
 called *VIN* (or *VIN number* or *Chassis number*). When the seller uses the VIN look-up on the posting form, the VIN
 is copied into it.
@@ -215,10 +216,22 @@ and year and says it is not a vehicle history check.
 Add a **History report link** in the vehicle settings to show a link to a history report on every vehicle listing
 with a VIN. It opens in a new tab and is marked as sponsored for search engines.
 
+## Condition and history
+
+Buyers of used vehicles want to know how the vehicle was looked after. To let sellers say so, go to
+**Listings › Custom fields** and, under **Vehicles**, click **Add condition and history**. It adds six optional fields:
+**Service history**, **Previous owners**, **Prior use**, **Accident history**, **Last service** and **Inspection
+report** (a link).
+
+What the seller fills in shows on the listing in one block, **Condition and history (from the seller)**, with the line
+*This is what the seller states. It has not been checked by us.* Sellers can also attach PDF documents, such as an
+inspection report, from their listing's edit page. The block needs the vehicles pack, and shows nothing until a seller
+fills in at least one field.
+
 ## Walkaround video
 
-Switch on **Video on vehicle listings** in **Listings › Settings › Vehicles**. It adds two link fields to the listing
-form: a YouTube or Vimeo video, and a 360 view or tour link (Matterport, Kuula, YouTube or Vimeo). A link to any
+Switch on **Video on vehicle listings** in **Listings › Listing settings › Vehicles**. It adds two link fields to the
+listing form: a YouTube or Vimeo video, and a 360 view or tour link (Matterport, Kuula, YouTube or Vimeo). A link to any
 other site is refused when the listing is saved.
 
 The listing shows a play button, and the video only loads when a visitor clicks it, so pages stay fast and nothing

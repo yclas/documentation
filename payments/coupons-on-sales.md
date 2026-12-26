@@ -6,8 +6,8 @@ section: payments
 order: 540
 permalink: /coupons-on-sales/
 keywords: seller coupons, seller coupon, my coupons, discount code, promo code, voucher, sale coupon, coupon on sales, coupon in cart, cart coupon, shop discount, store discount, coupon for buy product, discount on items
-updated: 2026-10-27
-plans: Marketplace plan
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan), and the free trial
 ---
 
 Sellers run their own promotions: 10% off for a weekend, 5 off for returning customers, a code printed on a flyer.
@@ -17,8 +17,8 @@ own. Buyers enter the code when they pay for their [cart](/shopping-cart/).
 These coupons work on sales between members. For discounts on what members pay **you** (featured listings, plans,
 pay to post), use the [Coupons](/how-to-use-coupon-system/) page as usual.
 
-Coupons on sales apply in the [shopping cart](/shopping-cart/) paid in one payment, so they need the
-**Marketplace plan**, Stripe Connect and the **Nova** theme. They are off until you switch them on.
+Coupons on sales apply in the [shopping cart](/shopping-cart/) paid in one payment, so they need Stripe
+Connect and the **Nova** theme. They're included in the All-in plan and the free trial, and are off until you switch them on.
 {: .note}
 
 ## Switch coupons on sales on
@@ -58,6 +58,9 @@ it.
 Their coupons are listed below the form with the uses **Left** and the **Last day**. **Switch off** stops a coupon
 (*Not active*). A seller can have up to 50 coupons.
 
+A fixed amount is in your site's currency, and only works on a cart in that currency. A percentage works on any cart.
+{: .note}
+
 A seller's coupon takes its discount off their items, not their shipping. A fixed amount is shared across their
 items in the cart and never takes more than their items cost. Your commission is then worked out on the lower price,
 and any VAT for VAT-registered sellers too.
@@ -66,7 +69,7 @@ and any VAT for VAT-registered sellers too.
 
 Your coupons are ordinary [coupons](/how-to-use-coupon-system/) whose product is **Buy product**:
 
-1. Go to **Settings › Coupons** and click **+ New coupon**.
+1. Go to **Settings › Coupons** and click **New coupon**.
 2. In **Applies to**, choose **Buy product**, then fill in the code, discount, end date and uses as for any coupon.
 3. Click **Create coupon**.
 {: .steps}

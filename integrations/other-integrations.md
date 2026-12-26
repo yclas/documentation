@@ -5,7 +5,7 @@ section: integrations
 order: 130
 permalink: /other-integrations/
 keywords: akismet, spam, fraudlabs pro, fraudlabspro, fraud, smartarget, whatsapp button, popup, logbee, instagram, integrations
-updated: 2026-11-02
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -31,7 +31,7 @@ To connect it:
 3. Paste the key into **API key** and click **Save**.
 {: .steps}
 
-To switch it off, empty the field and click **Save**.
+Once saved, the key isn't shown again. To switch Akismet off, tick **Remove the saved key** and click **Save**.
 
 If Akismet can't be reached, posts and messages go through normally, so an outage never blocks your members.
 Akismet is very accurate but not perfect: if a member says a genuine listing was refused, ask them to rephrase it,
@@ -59,11 +59,11 @@ Know how it decides before you switch it on:
 
 - Only a clear **approve** lets the payment through. Payments FraudLabs Pro marks for **review** are refused too, and so
   are all payments if FraudLabs Pro can't be reached or your plan's monthly checks run out.
-- It checks payments made through Stripe and the other card gateways. PayPal, Bitpay, Mollie and Escrow payments
-  aren't checked.
+- It checks payments made through Stripe and the other card gateways. PayPal, Mollie and Escrow payments aren't
+  checked.
 
 Adjust the rules in your FraudLabs Pro dashboard so that genuine buyers are approved, and keep an eye on your plan's
-usage.
+usage. To switch it off, tick **Remove the saved key** and click **Save**.
 </div>
 
 ## Smartarget
@@ -110,7 +110,9 @@ switched off; if it is on, go to **Add-ons**, open **Social posting**, untick **
 | **ActiveCampaign**, **Constant Contact** and **Zoho CRM** (Enterprise) | [Send members and orders to ActiveCampaign, Constant Contact and Zoho CRM](/crm-email-marketing/) |
 | **Plausible Analytics** and **Google Search Console** | [Google Analytics](/google-analytics/#plausible-analytics-instead) |
 | **Mapbox** | [Maps](/how-to-configure-Google-Map-Settings/#mapbox-map-tiles) |
-| **API keys** and **MCP server** | [API keys](/api-keys/) and [Connect an AI assistant](/mcp-server/) |
+| **API keys**, **MCP server** and **Your own front end** | [API keys](/api-keys/), [Connect an AI assistant](/mcp-server/) and [Your own front end](/your-own-front-end/) |
+| **Google AdSense** | [Banners and ad slots](/how-to-add-banner/) |
+| **Dropbox** and **Google Drive** | [Files from Google Drive and Dropbox](/cloud-photo-uploads/) |
 | Payment gateways | [Take payments on your site](/setup-payment-gateways/) |
 
 ## Related guides

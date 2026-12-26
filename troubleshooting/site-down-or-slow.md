@@ -6,7 +6,7 @@ order: 15
 nav_title: Site down or slow
 permalink: /site-down-or-slow/
 keywords: site down, website down, server down, not loading, not working, offline, can't access, error 504, 504 gateway timeout, 502, bad gateway, 503, 520, 521, 522, 524, 525, 526, cloudflare error, timeout, slow, very slow, loading slowly, speed, too many redirects, outage
-updated: 2026-10-27
+updated: 2026-12-26
 ---
 
 When your marketplace won't open, or only opens very slowly, a few quick checks tell you whether the problem is on
@@ -36,13 +36,15 @@ A paid site whose renewal payment fails stays online for 60 days first; see
 If you connected your [own domain](/custom-domain/), a change in its DNS settings can take your site offline even
 though nothing changed at Yclas. What to check depends on how the domain was connected.
 
-**Connected with one CNAME record** (the setup for domains connected now): the domain needs one record,
-a **CNAME** for `@` pointing to `transfer.yclas.com`.
+**Connected with a CNAME record** (the setup for domains connected now): the domain needs a **CNAME** for `www`
+pointing to `transfer.yclas.com`. A site at an address such as `market.yourdomain.com` has it for `market` instead,
+and some sites have it for `@`.
 
 | You see | Check in your DNS settings |
 | --- | --- |
-| "DNS address could not be found" | The CNAME record for `@` pointing to `transfer.yclas.com` is still there. |
-| Too many redirects, or an SSL error, and your DNS is on Cloudflare | The CNAME is set to **DNS only** (grey cloud), not **Proxied**, and no old **A** record is left for your domain. |
+| "DNS address could not be found" | The CNAME record pointing to `transfer.yclas.com` is still there. |
+| `www.yourdomain.com` works but `yourdomain.com` doesn't | The forwarding from the bare domain to `https://www.yourdomain.com` is still set up. See [www or no www](/custom-domain/#www-or-no-www). |
+| Too many redirects, or an SSL error, and your DNS is on Cloudflare | The CNAME is set to **DNS only** (grey cloud), not **Proxied**, and no old **A** record is left for the same name. |
 | The site opens with http but never switches to https | See [SSL (https) turns on by itself](/custom-domain/#ssl-https-turns-on-by-itself). |
 
 **Connected through your own Cloudflare account** (domains connected before): the domain's DNS is managed in your
@@ -70,7 +72,7 @@ Code you paste into your site runs on every page, for every visitor. A broken ta
 (a chat widget, an ad network, a tracking code) can stop pages from loading properly or make them very slow, while
 the admin panel, which doesn't load that code, keeps working.
 
-1. Go to **Design › Custom code**.
+1. Go to **Design › Custom code** (or **Settings › Custom code** if you have no **Design** link).
 2. Copy what's in **Code in the page head** and **Code in the footer** somewhere safe, then empty both boxes.
 3. Click **Save changes** and reload your site in a private window.
 {: .steps}

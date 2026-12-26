@@ -5,15 +5,15 @@ description: Turn your site into a business directory, or mix businesses with cl
 section: listings
 order: 1100
 permalink: /directory-mode/
-keywords: directory, business directory, directory mode, site type, local businesses, yellow pages, listing a business, business listing, claim, claim this business, claim listing, claim by phone, claim by sms, paid claim, charge to claim, claim fee, pay to claim, claim and upgrade, quote, request a quote, get a quote, leads, lead generation, pay per lead, sell leads, lead matching, nearest businesses, response time, reply time, usually responds, opening hours, open now, special hours, holiday hours, closed today, past midnight, attributes, wheelchair accessible, parking, wifi, accepts cards, women-owned, veteran-owned, family-owned, several locations, branches, multiple locations, services, price list, social links, events, venue, localbusiness
-updated: 2026-11-21
+keywords: directory, business directory, directory mode, site type, local businesses, yellow pages, listing a business, business listing, claim, claim this business, claim listing, claim by phone, claim by sms, paid claim, charge to claim, claim fee, pay to claim, claim and upgrade, quote, request a quote, get a quote, leads, lead generation, pay per lead, sell leads, lead matching, nearest businesses, response time, reply time, usually responds, opening hours, open now, special hours, holiday hours, closed today, past midnight, attributes, wheelchair accessible, parking, wifi, accepts cards, women-owned, veteran-owned, family-owned, several locations, branches, multiple locations, services, price list, social links, events, venue, localbusiness, show business phone number to visitors
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
 <div class="summary" markdown="1">
 - Directory mode turns listings into business pages with opening hours, services and prices, social links and a **Request a quote** button.
 - Switch it on in **Settings › General**: set **Site type** to **Directory (businesses)** or **Both**.
-- Businesses can claim listings you added, verified by an email code or reviewed by you in **Listings › Claims**.
+- Businesses can claim listings you added, verified by an email code or reviewed by you in **Trust & safety › Claims**.
 - Quote requests are free by default; you can charge per lead in **Make money › Charge sellers**.
 </div>
 
@@ -65,7 +65,7 @@ To switch it off again, choose **Classifieds** and save. Business listings stay 
 ## The business fields
 
 Directory mode adds these [custom fields](/how-to-create-custom-fields/) to the posting form. You can also add them
-yourself with the **Directory** template under **Start from a template** in **Listings › Custom Fields**.
+yourself with the **Directory** template under **Start from a template** in **Listings › Custom fields**.
 
 | Field | What it does |
 | --- | --- |
@@ -79,13 +79,13 @@ yourself with the **Directory** template under **Start from a template** in **Li
 | **Venue** and **Event end date** | For events: where it takes place and when it finishes, next to the [event date](/special-custom-fields/). |
 | **Repeats** and **Repeats until** | For events: repeat every week, month or year, until a date or with no end. See [Repeating events](/sell-event-tickets-online/#repeating-events). |
 
-The fields apply to every category. Open each one in **Listings › Custom Fields** to limit it to your business
+The fields apply to every category. Open each one in **Listings › Custom fields** to limit it to your business
 categories. The business's website comes from the listing's own **Website** field.
 
 Special hours, the seven attribute tick boxes and the two repeat fields (on sites with an event date field) come
 with new directory sites. If your site was a directory before
 they existed, they aren't added on their own (they would appear on your forms unasked): to add them, use the
-**Directory** template under **Start from a template** in **Listings › Custom Fields**. Fields you already have are
+**Directory** template under **Start from a template** in **Listings › Custom fields**. Fields you already have are
 left as they are. Delete any attribute you don't want.
 
 Sellers get a simple editor for services, social links and special hours in the post form of every theme.
@@ -133,12 +133,22 @@ To let businesses claim by text message:
 The switch only shows on a directory site. If it says *Set by Yclas support for your site.*, ask us through
 [Support](/use-yclas-support-system/) to change it.
 
-Review claims in **Listings › Claims** in the sidebar, which shows how many are waiting. Click **Approve** to give the
-listing to the member, or **Reject**. Under **Latest decisions** you see who decided each claim, how and when.
+Review claims in **Trust & safety › Claims** in the sidebar, which shows how many are waiting. Click **Approve** to
+give the listing to the member, or **Reject**. Under **Latest decisions** you see who decided each claim, how and when.
 
 The listing's current owner is always emailed when someone claims it and when it changes hands. A listing that belongs
 to an approved [business seller account](/business-sellers/) can't be claimed: that business already manages it. Each
 member can make up to 5 claims a day.
+
+### Before a business claims its listing
+
+Two more switches, in **Settings › General** under **Access & privacy**, decide what visitors see on business
+listings. Both are off until you switch them on, and only show on a directory site.
+
+| Setting | What it does |
+| --- | --- |
+| **No messages until a business is claimed** | Listings that still belong to your admin account show no message, quote and offer buttons, which would only reach you. They show **Claim this business** instead (Nova only). Once claimed, everything works as usual. |
+| **Business phone numbers for everyone** | Business listings show their phone number to visitors who aren't signed in, even when phone numbers are for signed-in visitors only (Nova only). Other listings keep that rule. |
 
 ### Paid claims {#paid-claims}
 
@@ -160,7 +170,7 @@ sell [membership plans](/membership-plans/), you can ask for one when a business
 
 **Claims and plans** only shows on a directory site with memberships on. With memberships off, claiming is free.
 
-With a paid claim, a business already on a running plan takes the listing over straight away. In **Listings ›
+With a paid claim, a business already on a running plan takes the listing over straight away. In **Trust & safety ›
 Claims**, waiting claims show under **Latest decisions** as *Approved, waiting for the claimant's plan*. If the
 listing changes hands before their plan starts, that claim is rejected and the listing stays with its new owner.
 {: .note}
@@ -180,8 +190,9 @@ Turnstile when your site uses it, and a daily limit per visitor.
 
 ### Send requests to the nearest businesses
 
-The **Request quotes** section you can add to your home page (see [With the AI page builder](#with-the-ai-page-builder))
-sends one request to up to 5 businesses in a category. Normally those are the newest business listings in it. With
+The **Request quotes** section you can add to your home page (see [With AI Studio](#with-ai-studio))
+sends one request to up to 5 businesses in a category. A business with several listings there gets it once. Normally
+those are the newest business listings in the category. With
 **Send quote requests to the nearest businesses** on, the request goes to the businesses nearest the area the
 visitor types in **Your area**, within 50 km. If the area can't be found on the map, or no business with a map point
 is that close, it goes to the newest ones as before. Businesses are placed on the map from their listing's address.
@@ -221,8 +232,8 @@ can instead charge businesses for them, which is a common way for a directory to
 Businesses pay through the payment methods you've set up, like any other order. Requests to a listing that still
 belongs to you are never charged: you get them in full.
 
-**Listings › Leads** lists every request with the listing, the sender, the message and how it was billed: **Free**,
-**Awaiting payment**, **Paid**, **Plan credit** or **Refunded**.
+**Solutions › Business directory › Leads** lists every request with the listing, the sender, the message and how it
+was billed: **Free**, **Awaiting payment**, **Paid**, **Plan credit** or **Refunded**.
 
 ## Several locations per business
 
@@ -240,6 +251,9 @@ them under **Locations**, each with a **Directions** link, and they appear as ma
 Like lead matching, the switch only shows on a directory site.
 
 ## Fill your directory and earn from it
+
+Your [launch checklist](/solution-launch-checklists/#business-directory), on the dashboard and in **Solutions**, lists
+the directory tools you haven't switched on yet, each with a **Turn on** button.
 
 An empty directory is hard to sell to visitors or to businesses. These guides help you get started and make money:
 
@@ -296,16 +310,17 @@ Reword them in [Email templates](/automatic-emails-sent-to-users/):
 | *directory-new-lead* | The business | A quote request, with the visitor's contact details (free, or once paid for). |
 | *directory-new-lead-paid* | The business | A request it must pay for, with a link to pay. |
 
-## With the AI page builder
+## With AI Studio
 
-If your plan includes the [AI page builder](/ai-page-builder/), ask it for directory sections on your home page:
-featured businesses, a "claim your business" call to action, upcoming events, or a quote form that sends one request
-to up to 5 matching businesses in a category.
+Ask [AI Studio](/ai-page-builder/), included in the All-in plan and the free trial, for directory sections on your
+home page: featured businesses, a "claim your business" call to action, upcoming events, or a quote form that sends
+one request to up to 5 matching businesses in a category.
 
 ## Good to know
 
 - Only listings with **This is a business** ticked get the business details. Ordinary listings look as they did.
-- The **Claims** and **Leads** pages are for administrators. Once directory mode is on, **Claims** is under **Trust & safety** in the sidebar, and both are on the **Solutions** page in the **Business directory** group.
+- The **Claims** and **Leads** pages are for administrators. Once directory mode is on, **Claims** is
+  under **Trust & safety** in the sidebar, and both are on the **Solutions** page in the **Business directory** group.
 - A visitor's contact details are sent by email; the business doesn't see them in its account. You see them all in
   **Leads**.
 - For dealers and agencies who post many listings, also look at [business seller accounts](/business-sellers/).

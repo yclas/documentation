@@ -7,8 +7,8 @@ permalink: /push-notifications/
 redirect_from:
   - /native-apps/
 keywords: notifications, push, push notifications, web push, browser notifications, phone notifications, notify, alert, new message, search alert, pusher, real time, live, popup, firebase, fcm, google cloud messaging, gcm, native app, mobile app, android, ios, iphone
-updated: 2026-10-20
-plans: Available on all plans (iPhone app on Marketplace)
+updated: 2026-12-26
+plans: Available on all plans (your own app is in the All-in plan)
 ---
 
 With **web push notifications**, members get a notification on their computer or phone the moment something happens
@@ -53,7 +53,7 @@ Members can switch notifications on or off at any time, and choose what they get
 | Notify me about | When it is sent |
 | --- | --- |
 | **Messages** | Someone sends them a message or replies to them. See [Messaging](/how-to-use-messaging-system/). |
-| **Search alerts** | A new listing matches one of their [listing alerts](/notification-system/) or [saved searches](/saved-searches/). |
+| **Search alerts** | A new listing matches one of their [listing alerts](/notification-system/) or [saved searches](/saved-searches/). Each listing is only sent once, the first time it goes live. |
 | **Listing updates** | Their listing is approved in [Moderation](/how-ads-moderation-works/), or is about to expire. |
 
 Tapping a notification opens the message or listing. Emails are sent as usual: notifications come on top.
@@ -97,7 +97,7 @@ To set it up:
 | Setting | What it does |
 | --- | --- |
 | **Enable Pusher** | Turns pop-ups on or off. When it's ticked, the other fields are required. |
-| **App ID**, **Key**, **Secret** | Connect your site to your Pusher app. Keep the secret private. |
+| **App ID**, **Key**, **Secret** | Connect your site to your Pusher app. Keep the secret private: once saved, it isn't shown again. |
 | **Cluster** | The region of your Pusher app, for example **eu** or **mt1** (US East). It must match the app, or nothing arrives. |
 
 To test it, sign in to your site as a member in one browser, and from another account send that member a message.
@@ -108,13 +108,13 @@ which is plenty for most marketplaces. Pusher's dashboard shows your usage.
 
 ## Your own iPhone app
 
-The **Marketplace** plan includes your own branded iPhone app on the App Store, published under your own Apple
-account. We build it, prepare the App Store listing and submit each version for review; you do a few one-time steps
-with Apple. An Android app comes later. To get started, ask us through [Support](/use-yclas-support-system/). See
+The **All-in** plan includes your own branded iPhone and Android apps, published under your own Apple and Google
+accounts. We build them, prepare the store listings and submit each version for review; you do a few one-time steps
+with Apple and Google. To get started, ask us through [Support](/use-yclas-support-system/). See
 [Your own iOS and Android apps](/mobile-apps/) for the details.
 
-In **Settings › General**, Nova has a **Mobile apps** section with the **iOS and Android apps** switch. On other plans,
-and during the Marketplace trial, it's locked with *Your own iOS and Android app is included in the Marketplace plan.*
+In **Settings › General**, Nova has a **Mobile apps** section with the **iOS and Android apps** switch. During the
+free trial it's locked with *Your own iOS and Android app is included in the All-in plan.*
 
 The **Firebase Cloud Messaging** card under **Add-ons** is for sending notifications to an app. Leave it empty unless
 we ask you to set it up for your app.

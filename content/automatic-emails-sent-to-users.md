@@ -4,13 +4,14 @@ description: Every automatic email your marketplace sends, how to reword it, the
 section: content
 order: 60
 permalink: /automatic-emails-sent-to-users/
-keywords: email, emails, email templates, transactional email, automatic email, notification, welcome email, password reset, placeholders, en_US, en_UK, translate emails, from email, reply-to, alert confirmation, alert-confirm, fixed text emails, email preferences, email notifications, unsubscribe, opt out, choose emails, stop emails, price drop email, question email, cart reminder, report email, reported conversation email, listing reported email
-updated: 2026-10-28
+keywords: test email template, send me a test, listing details in email, photos in moderation email, email, emails, email templates, transactional email, automatic email, notification, welcome email, password reset, placeholders, en_US, en_UK, translate emails, from email, reply-to, alert confirmation, alert-confirm, fixed text emails, email preferences, email notifications, unsubscribe, opt out, choose emails, stop emails, price drop email, question email, cart reminder, report email, reported conversation email, listing reported email
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
 <div class="summary" markdown="1">
-- Every automatic email, like the welcome email or a password reset, comes from a template you can reword, switch off or translate.
+- Every automatic email, like the welcome email or a password reset, comes from a template you can reword, switch
+  off or translate.
 - Open them from **Email** in the sidebar, then **Open templates**.
 - Use only placeholders the template has or lists; others are sent as typed, brackets and all.
 - On a US English site the list looks empty, but emails still go out: click **Copy templates from en_UK** to edit them.
@@ -58,8 +59,13 @@ are still being sent.
 | **From email** | The address replies go to when a member answers the email. Empty means your **Sender email** from [Email settings](/general-email-configuration/). |
 | **Key** | The name the site uses to find the template, such as *auth-register*. It can't be changed. |
 
+**Save and send me a test** saves the template and emails it to you, with `[Test]` before the subject, even if the
+template is switched off. Links in the test open your home page, and placeholders the site can't fill in for a test
+stay as they are. For the digest, you get a real digest of its period. You can send up to 10 tests an hour.
+{: .tip}
+
 Every email is wrapped in the same simple layout: your logo (from your theme), the subject as a heading, your text,
-and a footer with your site name and an **Unsubscribe** link. On some plans the footer also says "Powered by
+and a footer with your site name and an **Unsubscribe** link. On some older plans the footer also says "Powered by
 Yclas"; see [Remove the Yclas branding](/can-i-remove-license/).
 
 ### Buttons and links
@@ -109,6 +115,9 @@ New sites get these templates in British English. Older sites may have different
 | *auth-magiclink* | The member | They ask for an [email sign-in link](/registration-and-login/#email-sign-in-links). `[URL.MAGICLINK]` signs them in. |
 | *trust-verification-approved* | The seller | You approve their [verification request](/review-system-works/#verification-requests). |
 | *trust-verification-rejected* | The seller | You reject their verification request, with your reason in `[REASON]`. |
+| *member-approval-new* | You | New accounts wait for your approval. `[MEMBER.NAME]`, `[MEMBER.EMAIL]`, `[URL.PENDING]`. See [Joining and approval](/joining-and-approval/). |
+| *member-approval-received*, *member-approval-approved*, *member-approval-rejected* | The new member | Their account waits for you, and you approve or reject it. |
+| *member-invite* | The person you invite | You [invite someone](/joining-and-approval/) to your site. |
 
 ### Listings
 
@@ -120,14 +129,20 @@ New sites get these templates in British English. Older sites may have different
 | *ads-user-check* | The poster | Their listing goes live without moderation (straight away, or after they confirm it by email). It asks them to tell you, through `[URL.CONTACT]`, if they didn't post it. |
 | *ad-to-expire* | The poster | Their listing expires soon. |
 | *ad-expired* | The poster | Their listing has expired. `[URL.EDITAD]` opens the listing for editing. |
-| *ads-subscribers* | Members with a matching alert | A new listing matches their [listing alert](/notification-system/). |
-| *ads-to-admin* | Administrators and moderators | A new listing is posted, if **New listing alerts** is on in **Email** settings. |
+| *ads-subscribers* | Members with a matching alert | A new listing matches their [listing alert](/notification-system/). Sent only the first time the listing goes live. |
+| *ads-to-admin* | Administrators and moderators | A new listing is posted, if **New listing alerts** is on in **Email** settings. Add `[AD.FIELDS]` to include the listing's custom fields. |
 | *awaiting-moderation* | Your **Moderation email** | A listing waits for your approval, if that address is filled in. |
+| *listing-draft-reminder* | The seller | They left a listing half finished for a day, with **Remind sellers about unfinished listings** on in **Settings › General › Sign-in and contact**. |
+| *ad-field-ticked* | The team addresses you choose | A seller ticks a checkbox [custom field](/how-to-create-custom-fields/#get-an-email-when-a-seller-ticks-a-box) that has **Email my team when this is ticked** on. `[FIELD.NAME]`, `[AD.NAME]`. |
 | *ad-review* | The seller | Someone reviews their listing: `[RATE]`, `[DESCRIPTION]`. See [Reviews](/review-system-works/). |
 | *ad-price-drop* | Members who saved the listing | The seller lowered the price of a listing they saved as a favourite (subject *Price dropped on [AD.TITLE]*), with **Price drop emails** on. `[PRICE.WAS]`, `[PRICE.NOW]`. See [Price drop emails](/vehicles-pack/#price-drop-emails). Older sites get the template the first time it's needed. |
 
 Listing templates use `[AD.NAME]` or `[AD.TITLE]` for the title (both are the listing title; keep whichever the
 template already uses) and `[URL.AD]` for its address.
+
+*awaiting-moderation* and *ads-subscribers* can also show the listing itself: add `[AD.DESCRIPTION]` for its text,
+`[AD.IMAGE]` for its first photo or `[AD.IMAGES]` for all its photos. That way you can judge a listing from the
+email. If listings go live as soon as they're posted, the photos can be missing from *ads-subscribers*.
 
 With [Paid renewal](/make-money/#paid-renewal) on, *ad-to-expire* and *ad-expired* also receive `[URL.RENEW]` (the
 renewal link), `[RENEW.DAYS]` and `[RENEW.PRICE]`. The renewal offer is added at the end of these emails, unless the
@@ -154,6 +169,7 @@ The contact emails use `[EMAIL.SENDER]`, `[EMAIL.FROM]` (the sender's address), 
 | --- | --- | --- |
 | *listing-report-new* | Your **Sender email** | Visitors [report listings](/flag-ad-inappropriate/), at most once an hour while new reports come in. `[REPORTS.COUNT]`, `[URL.REPORTS]`. |
 | *listing-report-decision* | The seller | You remove or restrict their listing after a report: `[DECISION]`, `[REASON]` (the report's reason), `[DECISION_NOTE]` (your note). |
+| *member-report-new* | You | Members [report another member](/member-safety-privacy/), at most once an hour. `[REPORTS.COUNT]`, `[URL.REPORTS]`. |
 | *conversation-report-new* | Your **Sender email** | A member [reports a conversation](/admin-support-tools/#reported-conversations) or opens a dispute from it, one email per report (at most 10 an hour). `[REASON]` is the member's reason, `[URL.CONVERSATION]` opens that conversation, `[FLAGS.COUNT]` and `[URL.CONVERSATIONS]` are for all reported conversations. |
 
 Older sites get these templates the first time they're needed. If your site already had *conversation-report-new*
@@ -165,13 +181,15 @@ link.
 | Key | Sent to | When |
 | --- | --- | --- |
 | *new-order* | The member who ordered | Two days after an order about a listing was left unpaid, as a reminder. `[URL.CHECKOUT]` opens the payment page. |
-| *ads-purchased* | The buyer | They bought an item. Includes `[ORDER.ID]`, `[ORDER.AMOUNT]` and the seller's `[BUYER.INSTRUCTIONS]`, which also holds the **Download** link of a [digital download](/sell-digital-goods/). |
-| *ads-sold* | The seller | Their item was sold. |
+| *ads-purchased* | The buyer | They bought an item. Includes `[ORDER.ID]`, `[ORDER.AMOUNT]` and the seller's `[BUYER.INSTRUCTIONS]`, which also holds the **Download** link of a [digital download](/sell-digital-goods/). With messaging on, `[URL.MESSAGE]` opens the conversation with the seller. |
+| *ads-sold* | The seller | Their item was sold. `[URL.MESSAGE]` opens the conversation with the buyer. |
 | *out-of-stock* | The seller | An item ran out of stock and is hidden. |
 | *order-shipped* | The buyer | The seller marked the order as shipped: `[ORDER.SHIPPING_PROVIDER_NAME]`, `[ORDER.SHIPPING_TRACKING_CODE]`. |
 | *mark-as-received* | The buyer | A reminder to confirm the order arrived. |
 | *order-cancelled* | The buyer | An order was cancelled. |
 | *safe-payment-requested* | The seller | A buyer wants to pay with safe payment and the seller must set up how they get paid. |
+| *withdrawal-requested* | You | A seller asks to [withdraw their earnings](/transactions-and-withdrawals/). |
+| *withdrawal-paid*, *withdrawal-rejected* | The seller | You pay or reject their withdrawal. `[WITHDRAWAL.AMOUNT]`, `[WITHDRAWAL.REFERENCE]`. |
 | *plan-expired* | The member | Their [membership plan](/membership-plans/) ended and needs paying again. `[PLAN.NAME]`. |
 
 ### Auctions, bookings and saved searches
@@ -199,6 +217,7 @@ These come with the features themselves. See [Auctions](/auctions/), [Bookings](
 | *booking-refund* | The buyer | Money refunded after a cancellation. |
 | *booking-reminder* | Buyer and seller | About a day before a paid booking starts. |
 | *booking-payout* | The seller | Their payout for a booking was sent. |
+| *booking-credited* | The seller | The money of a [paid booking](/paid-bookings/) was added to their balance. |
 | *saved-search-alert* | Members with a saved search | A new listing matches their search (instant alerts). |
 | *saved-search-digest* | Members with a saved search | Once a day, with all the new matches. |
 | *alert-confirm* | Someone who signed up for alerts | They used the Subscribe widget without being signed in to that address. The `[URL.CONFIRM]` button opens the page where they confirm; `[ALERT.EXPIRES]` is how long the link works. If this template is missing or switched off, a built-in text is sent instead. |
@@ -284,19 +303,20 @@ themes; in other themes it is at `/oc-panel/emailprefs`), where they tick the ki
 | **Offers and quotes** | Offers, counter-offers and quotes on listings, and being outbid. |
 | **Reviews** | Reminders to review a purchase or booking, and reviews they get. |
 | **Saved searches** | New listings matching their saved searches. |
-| **Listing reminders** | Their listings are about to expire or have expired. |
+| **Listing reminders** | Their listings are about to expire or have expired, or we ask if they are still for sale. |
 | **Stores you follow and questions** | New listings from stores they follow, and questions and answers on listings. |
 | **Cart reminders** | Things left in their cart. |
 | **Price drops** | A listing they saved as a favourite got cheaper. |
 | **Tips and news from the site** | Short emails with tips after they join or post, and news from your team. |
+| **Announcements and newsletters** | News the site team sends to all members. |
 | **Monthly performance report** | Once a month, views, contacts and clicks on their listings. See [Listing performance](/listing-performance/). |
 
 Every email of one of these kinds ends with a line saying why the member got it and a **Choose which emails you get**
 link.
 
 Some emails always go, whatever the member chooses: orders, payments and bookings, security and account emails, and
-the contact form's messages. Emails to your own team always go too. The [newsletter](/how-to-send-the-newsletter/)
-and the [email digest](/email-digest/) have their own unsubscribe.
+the contact form's messages. Emails to your own team always go too. The
+[email digest](/email-digest/) has its own unsubscribe.
 {: .note}
 
 ## Templates in each language
@@ -332,8 +352,7 @@ a template an older site is missing. The **Key** must match exactly the key of t
 
 ## Tips
 
-- Send yourself the emails: sign up with a second address, post a listing, reset your password. Read them on your
-  phone.
+- Send yourself each email you change with **Save and send me a test**, and read it on your phone.
 - Keep the sentence that tells people why they got the email, and keep the button.
 - If members say they don't get emails, the wording is rarely the cause. See
   [Emails aren't arriving](/troubleshooting-email-errors/) and [Make sure your emails arrive](/emails-go-to-spam/).

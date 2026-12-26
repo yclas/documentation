@@ -5,19 +5,23 @@ section: getting-started
 order: 40
 permalink: /launch-checklist/
 keywords: launch, checklist, go live, before launch, setup, ready, first members, open site, to do, invite members, share your site, qr code, poster, set up your site, guided setup, recruit sellers
-updated: 2026-10-28
+updated: 2026-12-26
 ---
 
 A marketplace only gets one first impression. Before you tell people about your site, run through this list. Most
 steps take a few minutes, and together they make the difference between a site that looks like a test and one that
 people trust with their listings.
 
+Running a job board, a directory, rentals, a community or a marketplace where buyers pay on your site? Your kind
+of site also has its own checklist of tools to switch on: see
+[Launch checklists for your kind of site](/solution-launch-checklists/).
+
 You can work through the list with your site hidden: switch on [maintenance mode](/how-to-activate-maintenance-mode/)
 and only you and your team can see it. Switch it off when you've ticked everything.
 {: .tip}
 
 On a new site, **Set up your site** in the admin panel asks how your site works and then takes you through the launch
-steps for it one at a time: categories, logo, your first listings, sharing your site and, depending on your answers,
+steps for it one at a time: your homepage, categories, logo, your first listings, sharing your site and, depending on your answers,
 payments, bookings or business accounts. See [Set up your site](/admin-panel-tour/#set-up-your-site). This checklist
 covers the rest.
 
@@ -57,9 +61,12 @@ See [Moderation](/how-ads-moderation-works/) and [Fight spam](/how-to-avoid-spam
 
 ## 5. Look and feel
 
-Pick a theme, add your logo and favicon, set your colours and check the home page on a phone as well as a computer.
+Add your logo and favicon, set your colours and make the home page your own, then check it on a phone as well as a
+computer. If your site has the **AI Studio** in the sidebar, do all of this there: ask for the change in your own words
+or edit it by hand, then publish. Otherwise use **Design**.
 
-See [Themes](/how-to-change-theme/), [Theme options](/theme-options/) and [Logo and favicon](/add-logo-classifieds-website/).
+See [AI Studio](/ai-page-builder/), [Themes](/how-to-change-theme/), [Theme options](/theme-options/) and
+[Logo and favicon](/add-logo-classifieds-website/).
 
 ## 6. Pages: About, Terms and Privacy
 
@@ -72,7 +79,8 @@ See [Pages](/how_to_add_pages/), [Contact page](/how-to-add-text-contact-page/) 
 ## 7. Emails
 
 Your site emails members when they sign up, post, get a message or pay. Check the sender name and address in
-**Email**, send yourself a test (sign up with a second email address) and read the main templates in your language.
+**Email** and read the main templates in your language. **Save and send me a test**, on a template's page, emails it to
+you so you see it as your members will.
 
 See [Email settings](/general-email-configuration/), [Email templates](/automatic-emails-sent-to-users/) and
 [Make sure your emails arrive](/emails-go-to-spam/).
@@ -103,6 +111,8 @@ Once you have listings, [AI search](/ai-search/) (Nova theme) lets visitors sear
 200".
 
 ## 10. Your address and search engines
+
+During the free trial your site isn't shown on Google; it can be once you choose a plan.
 
 Connect your own domain if you have one (it's worth doing before you promote the site, so links and search results
 use the final address). Then generate your sitemap and add your site to Google Search Console.

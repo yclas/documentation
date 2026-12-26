@@ -4,8 +4,8 @@ description: What Yclas already does to help search engines understand your mark
 section: growth
 order: 10
 permalink: /seo-classifieds-website/
-keywords: seo, search engine optimisation, google, ranking, meta title, meta description, keywords, structured data, rich results, category description, title pattern, canonical, landing pages, sold listings, schema, social image, seo settings, seo health, not on google, localbusiness, local business, opening hours schema, google business
-updated: 2026-10-27
+keywords: seo check, seo audit, alt text, missing meta description, seo, search engine optimisation, google, ranking, meta title, meta description, keywords, structured data, rich results, category description, title pattern, canonical, landing pages, sold listings, schema, social image, seo settings, seo health, not on google, localbusiness, local business, opening hours schema, google business
+updated: 2026-12-26
 ---
 
 SEO (search engine optimisation) is everything that helps your marketplace show up when people search Google or Bing
@@ -35,7 +35,7 @@ You don't need to set any of this up:
 | Mobile-friendly themes | Search engines rank mobile-friendly sites higher, and the current Yclas themes adapt to any screen. |
 
 For your busiest landing pages you can write your own search title, search description and intro in **Settings ›
-SEO › Category and city pages**, with a **Write with AI** draft on paid plans. See
+SEO › Category and city pages**, with a **Write with AI** draft in the All-in plan. See
 [Your own text for category-in-location pages](/how-to-add-locations/#your-own-text-for-category-in-location-pages).
 
 If your admin dashboard says **Not on Google yet**, your site is on a free trial or the free plan: search engines are
@@ -126,6 +126,20 @@ type)** button when they edit a listing. It opens:
 
 Leave a field empty to use the default. Sellers don't see these fields.
 
+### Check your SEO
+
+**Settings › SEO check** goes through your site and lists what to improve. It's free on every plan. Results are
+sorted into **Fix first**, **Improve**, **Good to know** and **Passed**, each with an explanation and a link to the
+page where you fix it. Click **Check again** after you've made changes.
+
+With the All-in plan, AI can do two of the slower jobs for you:
+
+- **Write missing meta descriptions** drafts a search description for each page that has none.
+- **Write missing alt text** describes your pictures, for search engines and for visitors who use a screen reader.
+
+Read the drafts, change what you like and click **Save selected**. Alt texts for pictures on pages made in
+[AI Studio](/ai-page-builder/) go into your draft there: publish to make them live.
+
 ### SEO health
 
 Your **Analytics** page has an **SEO health** card with a few quick checks: categories, locations and blog posts with
@@ -138,7 +152,7 @@ logged, and when your **Sitemap** was last built.
   **Settings › General › Access & privacy**, and that the site isn't in maintenance mode or private.
 - **Keyword stuffing.** Repeating the same words in titles and descriptions makes your pages look like spam to both
   people and Google.
-- **Changing addresses often.** A category's or location's **Seoname** is part of the address of every page in it.
+- **Changing addresses often.** A category's or location's **SEO name** is part of the address of every page in it.
   With **Redirects** on, old addresses send visitors to the new ones, but search engines still take a while to catch
   up. Pick good names early.
 - **Copied descriptions.** Listings copied word for word from other websites rarely rank.

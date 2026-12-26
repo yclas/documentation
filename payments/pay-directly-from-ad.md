@@ -5,14 +5,14 @@ section: payments
 order: 130
 permalink: /pay-directly-from-ad/
 keywords: buy now, buy button, checkout, sell online, marketplace payments, direct payment, stock, stock control, quantity, sold out, in stock, guest checkout, request safe payment, custom order, seller payments, cart, shopping cart, service fee, sale price, digital downloads
-updated: 2026-10-27
+updated: 2026-12-26
 ---
 
 By default, a classifieds site puts buyers and sellers in touch and they settle the deal themselves. With
 **Buy Now**, buyers can pay for an item right on the listing, and the money goes to the seller. Your marketplace
 becomes a shop where every member can sell.
 
-Selling items with Buy Now, checkout and stock is part of the **Professional** and **Marketplace** plans.
+Selling items with Buy Now, checkout and stock is included in the All-in plan.
 {: .note}
 
 ## Choose how sellers get paid
@@ -23,16 +23,17 @@ Buy Now needs a payment method that can pay each seller individually:
 | --- | --- | --- | --- |
 | [Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connect) | The seller's Stripe account | Yes, a percentage and optionally a fixed fee (see [Commission and service fees](/commission-and-service-fees/)) | Most marketplaces. Card payments, sellers onboard in minutes. |
 | [PayPal](/paypal/#let-sellers-get-paid-through-paypal) | The seller's PayPal account | No | Communities where everyone has PayPal. |
-| [Escrow.com](/escrow-pay/) (Marketplace plan) | Held by Escrow.com until the buyer accepts the item | No | Expensive items such as vehicles and machinery. |
+| [Escrow.com](/escrow-pay/) | Held by Escrow.com until the buyer accepts the item | No | Expensive items such as vehicles and machinery. |
 
-You can switch on more than one. With the [eWallet](/ewallet/) on, buyers pay sellers in wallet credit instead.
+You can switch on more than one. If Stripe Connect isn't available in your country, you can also
+[collect the payments yourself](/transactions-and-withdrawals/#when-you-use-it) and pay your sellers. With the [eWallet](/ewallet/) on, buyers pay sellers in wallet credit instead.
 
 ## Switch on Buy Now
 
 1. Set up one of the methods above: tick **Activate Stripe Connect** in **Add-ons › Stripe**, tick
    **Buy Now button** in **Add-ons › PayPal**, or switch on **Add-ons › Escrow**.
-2. Make sure the **Price** field is on in **Listings › Settings › Form fields**.
-3. Optionally switch on **Stock Control** in **Settings › Payments › Pay to post** (see [Stock control](#stock-control)).
+2. Make sure the **Price** field is on in **Listings › Listing settings › Form fields**.
+3. Optionally switch on **Stock control** in **Settings › Payments › Pay to post** (see [Stock control](#stock-control)).
 {: .steps}
 
 Every published listing with a price above zero now shows a **Buy Now** button with its price. Listings without a
@@ -60,6 +61,8 @@ After payment:
 - the buyer gets the *ads-purchased* email with the order details, any buyer instructions and, for digital products,
   the download link;
 - the seller gets the *ads-sold* email and sees the sale in **My Sales**;
+- with messaging on, their [conversation](/member-payments/#the-buyer-and-seller-conversation) opens so they can agree on
+  pick-up or delivery;
 - the purchase appears in the buyer's **My Payments**, and in your [Orders](/how-to-manage-orders/) as **Buy product**.
 
 ## Stock control
@@ -76,7 +79,7 @@ option leaves it on sale, until the seller marks it as sold.
 
 ## Shopping cart
 
-On the **Marketplace plan**, with Stripe Connect and the Nova theme, you can add a shopping cart: buyers click
+With Stripe Connect and the Nova theme, you can add a shopping cart: buyers click
 **Add to cart** under **Buy Now**, collect items from several sellers and pay for everything in one card payment,
 which Stripe splits between the sellers. Buy Now keeps working for buyers who want a single item. See
 [Shopping cart and one-payment checkout](/shopping-cart/).
@@ -86,13 +89,13 @@ which Stripe splits between the sellers. Buy Now keeps working for buyers who wa
 | To… | Use |
 | --- | --- |
 | Charge for delivery or offer pickup | The `shipping` and `shipping_pickup` fields. See [Shipping costs](/use-shipping-custom-field/). |
-| Let buyers pay several sellers at once | The [shopping cart](/shopping-cart/) (Marketplace plan). |
+| Let buyers pay several sellers at once | The [shopping cart](/shopping-cart/). |
 | Sell sizes, colours or other options | [Product options](/product-variants/), bought through the cart. |
 | Ship a seller's items together, with free shipping over an amount | [Shipping profiles](/shipping-profiles/), in the cart. |
 | Let sellers run discount codes | [Coupons on sales](/coupons-on-sales/), in the cart. |
 | Put a listing on sale, give quantity discounts or sell bundles | [Sale prices, quantity discounts and bundles](/sale-prices/). Buy Now charges the sale price. |
-| Show carriers' live shipping rates | [Live shipping rates with Shippo](/shippo/), in the cart (Marketplace plan). |
-| Add a service fee paid by the buyer | [Commission and service fees](/commission-and-service-fees/#buyers-service-fee) (Marketplace plan). |
+| Show carriers' live shipping rates | [Live shipping rates with Shippo](/shippo/), in the cart. |
+| Add a service fee paid by the buyer | [Commission and service fees](/commission-and-service-fees/#buyers-service-fee). |
 | Tell buyers what happens next (delivery times, how to collect) | The `buyer_instructions` field, sent in the purchase email. See [Special-purpose fields](/special-custom-fields/). |
 | Sell files | [Sell digital downloads](/sell-digital-goods/): switch on **Digital downloads** on the **Commission on sales** page. It shows with Buy Now through Stripe Connect, PayPal or Escrow.com. |
 | Sell tickets | [Sell event tickets](/sell-event-tickets-online/). |
@@ -106,10 +109,6 @@ When **Custom orders** is ticked in **Add-ons › Messaging**, sellers can send 
 price and description from a message thread about their listing (**Create custom order**). The buyer gets a
 **Pay order** link in the conversation. It's handy when a price is negotiated. Custom orders are paid like Buy Now
 purchases and appear as **Custom** in Orders.
-
-Custom orders work in the Mercury theme and older themes. The Nova theme's Messages page doesn't offer
-**Create custom order**.
-{: .note}
 
 ## Related guides
 

@@ -6,7 +6,7 @@ section: integrations
 order: 50
 permalink: /cloudinary/
 keywords: cloudinary, video, upload video, video field, custom field, upload preset, cloud name, api key, api secret, mp4
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -33,10 +33,10 @@ covers a modest number of videos. Check Cloudinary's pricing as your marketplace
 
 | Setting | What it does |
 | --- | --- |
-| **Cloudinary API Key** | With the secret, lets your site delete a listing's video from Cloudinary when the listing is deleted. |
-| **Cloudinary API Secret** | The secret that goes with the API key. Keep it private. |
-| **Cloudinary Cloud Name** | Your Cloudinary account's name. Needed for uploads. |
-| **Cloudinary Cloud Preset** | The name of your unsigned upload preset. Needed for uploads. |
+| **API key** | With the secret, lets your site delete a listing's video from Cloudinary when the listing is deleted. |
+| **API secret** | The secret that goes with the API key. Keep it private: once saved, it isn't shown again. |
+| **Cloud name** | Your Cloudinary account's name. Needed for uploads. |
+| **Upload preset** | The name of your unsigned upload preset. Needed for uploads. |
 
 The cloud name and preset are enough for uploads. Add the API key and secret too, otherwise videos stay in your
 Cloudinary account (and count towards your storage) after their listings are deleted.
@@ -44,7 +44,7 @@ Cloudinary account (and count towards your storage) after their listings are del
 
 ## Add a video field to the posting form
 
-1. Go to **Listings › Custom Fields** and click **New field**.
+1. Go to **Listings › Custom fields** and click **New field**.
 2. Choose the type **Video**, give it a name and a label such as "Video", and choose the categories it applies to.
 3. Click **Create field**.
 {: .steps}
@@ -67,7 +67,7 @@ converts uploads to MP4.
 ## Good to know
 
 - To check the set-up, open the posting form of a category that has your Video field and try an upload. The
-  Add-ons page doesn't mark Cloudinary as **On**.
+  Add-ons page shows Cloudinary as **On** once the cloud name and the upload preset are saved.
 - Videos are public: anyone with the link can watch them, like the photos of a listing.
 - If you remove the keys, existing videos keep playing (they are still on Cloudinary), but members can't upload new
   ones.

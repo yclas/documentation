@@ -5,7 +5,7 @@ section: content
 order: 85
 permalink: /announcements/
 keywords: announcements, announcement, news, notice, pinned message, pin on home page, banner message, members only, notify members, email all members, push notification, community updates, digest, blog posts, forum topics, unsubscribe, club news, meeting, closure, rule change
-updated: 2026-11-16
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -21,7 +21,7 @@ theme.
 
 ## Write an announcement
 
-1. In the admin panel, go to **Email**. In the **Newsletters** card, click **Announcements →**.
+1. In the admin panel, go to **Marketing › Announcements**. (**Email** has a link to it too.)
 2. Click **New announcement**.
 3. Fill in the **Title** and the **Text**.
 4. To pin it on the home page, choose a date in **Pin on the home page until**. Leave it empty to not pin it.

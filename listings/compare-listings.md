@@ -6,7 +6,7 @@ section: listings
 order: 1150
 permalink: /compare-listings/
 keywords: compare, compare listings, comparison, comparison table, side by side, add to compare, compare button, compare products, compare cars, compare properties, compare businesses, compare page, /compare
-updated: 2026-10-23
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -36,9 +36,13 @@ If the switch says *Set by Yclas support for your site*, ask us through **Suppor
 Up to 4 listings can be compared at a time. When a visitor adds a fifth, the oldest one drops off the list.
 Clicking **Added to compare** again takes a listing off the list.
 
+With the [vehicles pack](/vehicles-pack/) and the Nova theme, vehicle cards in lists and search results have a
+**Compare** button too, and a **Compare (n)** bar at the bottom of the page opens the comparison.
+
 The list is kept in the visitor's own browser, so nobody needs an account or has to sign in. It stays there when
 they come back later on the same device. Only published listings have the button, and only listings a visitor can
-see anywhere else on your site show on the comparison page.
+see anywhere else on your site show on the comparison page. If your site only shows listings to signed-in members,
+visitors are asked to sign in first.
 
 ## What the comparison shows
 

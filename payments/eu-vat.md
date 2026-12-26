@@ -5,7 +5,7 @@ section: payments
 order: 160
 permalink: /eu-vat/
 keywords: vat, tax, taxes, eu vat, vat number, vat rate, vies, sales tax, gst, invoice, checkout, vatcountry, vatnumber, vatnoneu, non-eu, stripe tax, automatic tax, tax id, dac7, seller tax details, pdf invoice
-updated: 2026-10-22
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -25,18 +25,19 @@ Running a marketplace in the EU? The DAC7 rules also ask you to report once a ye
 This covers featured listings, bring to top, pay to post, membership plans and eWallet top-ups.
 
 1. Go to **Settings › Payments** and scroll to **VAT**.
-2. Choose your **VAT Country**.
-3. Enter your **VAT Number** without the two-letter country code (for example `B12345678`, not `ESB12345678`).
-4. If your country isn't in the EU, enter your rate in **VAT Rate Only for Non-EU Countries**, for example `20` or
-   `7.5`.
+2. Choose your **VAT country**.
+3. Enter your **VAT number** without the two-letter country code (for example `B12345678`, not `ESB12345678`).
+4. If your country isn't in the EU, enter your rate in **VAT rate outside the EU**, for example `20` or `7.5`.
 5. Click **Save changes**.
 {: .steps}
 
 | Setting | What it does |
 | --- | --- |
-| **VAT Country** | The country you're registered in. **None** turns VAT off. |
-| **VAT Number** | Your VAT number, shown on checkouts and invoices. |
-| **VAT Rate Only for Non-EU Countries** | The percentage to add when your country isn't an EU member. Ignored for EU countries. |
+| **VAT country** | The country you're registered in. **None** turns VAT off. |
+| **VAT number** | Your VAT number, shown on checkouts and invoices. |
+| **VAT rate outside the EU** | The percentage to add when your country isn't an EU member. Ignored for EU countries. |
+
+VAT applies once you've entered both a country and a VAT number.
 
 For EU countries, Yclas checks your number with the EU's VIES service when you save, and uses your country's standard
 VAT rate, which it keeps up to date. If the check fails you see *Invalid EU Vat Number, please verify number and
@@ -86,13 +87,13 @@ settings.
 
 VAT-registered sellers can add VAT to the items they sell with Buy Now. You enable it with
 [custom fields](/how-to-create-custom-fields/) that have reserved names. Create them either on listings
-(**Listings › Custom Fields**) or on user profiles (**Settings › User Custom Fields**, see
+(**Listings › Custom fields**) or on user profiles (**Settings › User fields**, see
 [User custom fields](/users-custom-fields/)), or both:
 
 | Field **Name** | **Type** | Purpose |
 | --- | --- | --- |
 | `vatcountry` | **Country** | The country the seller is registered in. |
-| `vatnumber` | **Short text (256 characters)** | The seller's VAT number. |
+| `vatnumber` | **Short text** | The seller's VAT number. |
 | `vatnoneu` | **Decimal number** | The seller's VAT rate, needed only for sellers outside the EU. |
 
 At checkout, Yclas uses the listing's VAT details if both `vatcountry` and `vatnumber` are filled in, otherwise the

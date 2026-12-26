@@ -6,7 +6,7 @@ section: integrations
 order: 905
 permalink: /crm-email-marketing/
 keywords: activecampaign, active campaign, constant contact, zoho, zoho crm, crm, email marketing, mailing list, email list, list, tags, contacts, leads, deals, won deal, closed won, pipeline, deal stage, oauth, redirect uri, client id, client secret, api url, api key, data centre, data center, enterprise, business integrations, salesforce, klaviyo, subscribed to emails, subscriber, leads inbox, buyer enquiries, new lead
-updated: 2026-11-17
+updated: 2026-12-26
 plans: Enterprise (ask Yclas to switch it on)
 ---
 
@@ -56,7 +56,7 @@ Lead.
 
 A lead is sent once it has an email address or phone number. A paid quote request is sent once it is paid. Phone and
 WhatsApp taps, which have no contact details, are never sent. Leads come from the sellers' [Leads inbox](/leads/), so
-Leads must be on (Professional and Marketplace plans).
+Leads must be on (included in the All-in plan).
 
 ### Who goes on an email list
 

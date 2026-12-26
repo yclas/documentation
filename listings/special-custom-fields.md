@@ -12,7 +12,7 @@ redirect_from:
   - /choose-currency/
   - /publisher-enables-disables-comments/
 keywords: contactemail, paypalaccount, bitcoinaddress, buyer_instructions, currency, commentsdisabled, expiresat, eventdate, openinghours, shipping, file_download, reserved names, special fields, tricks
-updated: 2026-10-27
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -21,7 +21,7 @@ when a field has one of these names, Yclas uses its value to change how the list
 
 To create one:
 
-1. Go to **Listings › Custom Fields** and click **New field**.
+1. Go to **Listings › Custom fields** and click **New field**.
 2. Enter the **Name** exactly as shown below (all lower case, no spaces).
 3. Choose the **Type** given for that field, write a friendly **Label** and fill in the rest.
 4. Click **Create field**.
@@ -37,11 +37,11 @@ and create it again — names can't be edited.
 | --- | --- | --- |
 | `contactemail` | Email | Contact form messages go to this address instead of the seller's account email. |
 | `paypalaccount` | Email | The PayPal address the seller is paid at for **Buy Now** purchases. |
-| `currency` | Select | The currency of this listing's price. |
+| `currency` | Drop-down list | The currency of this listing's price. |
 | `commentsdisabled` | Checkbox | Lets the seller switch comments off on their listing. |
 | `buyer_instructions` | Long text | Text sent to the buyer after a purchase. |
-| `bitcoinaddress` | Short text (256 characters) | Shows a Bitcoin address and QR code (some themes only). |
-| `openinghours` | JSON | Opening hours per day, with an "open at" search filter. |
+| `bitcoinaddress` | Short text | Shows a Bitcoin address and QR code (some themes only). |
+| `openinghours` | Structured data (JSON, advanced) | Opening hours per day, with an "open at" search filter. |
 | `expiresat` | Date | The date the listing expires. |
 | `eventdate` | Date | The date of an event; past events are hidden. |
 | `shipping`, `shipping_pickup` | See the guide | Shipping cost and a pick-up option for **Buy Now**. |
@@ -62,7 +62,8 @@ When buyers pay sellers directly with PayPal ([Let members sell with Buy Now](/p
 goes to:
 
 1. the `paypalaccount` field of the listing, if it holds a valid email address; otherwise
-2. a `paypalaccount` field on the seller's profile, if you created one as a [user custom field](/users-custom-fields/); otherwise
+2. a `paypalaccount` field on the seller's profile, if you created one as a [user custom
+   field](/users-custom-fields/); otherwise
 3. the seller's account email.
 {: .steps}
 
@@ -71,10 +72,10 @@ The value is never shown to visitors.
 
 ## A currency per listing — `currency`
 
-For international marketplaces. Create a **Select** field and, in **Values**, list the currency codes sellers may
-choose, for example `EUR, GBP, USD`. The listing's price is then shown in that currency, and **Buy Now** payments are
-taken in it. Listings without a choice use your site currency
-(see [Currency and price format](/how-to-currency-format/)).
+For international marketplaces. Create a **Drop-down list** field and, in **Values**, list the currency codes sellers
+may choose, for example `EUR, GBP, USD`. The listing's price is then shown in that currency, and **Buy Now** payments
+are taken in it. Listings without a choice use your site currency (see [Currency and price
+format](/how-to-currency-format/)).
 
 Use three-letter ISO codes (EUR, USD, GBP…) and check that your payment gateway accepts each currency you offer.
 {: .tip}
@@ -98,8 +99,9 @@ themes (Splash, Basecamp) show the address with a QR code; other themes, includi
 
 ## Opening hours — `openinghours`
 
-For shops, restaurants and services. Create a field named `openinghours` with type **JSON**. On the posting form,
-sellers set each day as open or closed and pick opening and closing times. The listing page shows the hours.
+For shops, restaurants and services. Create a field named `openinghours` with type **Structured data (JSON,
+advanced)**. On the posting form, sellers set each day as open or closed and pick opening and closing times. The
+listing page shows the hours.
 
 If you make the field **Searchable**, the search filters get a time picker that finds listings open today at the
 chosen time.
@@ -110,7 +112,7 @@ dates such as holidays; see [Opening hours and Open now](/directory-mode/#openin
 
 ## Expiry date — `expiresat`
 
-Sellers choose when their listing expires. This replaces the global **Listing Expiration Date** completely, so read
+Sellers choose when their listing expires. This replaces the **Listings expire after** setting completely, so read
 [Listing expiry and renewal](/ad-expiration/#let-sellers-choose-the-expiry-date) before creating it.
 
 ## Event date — `eventdate`

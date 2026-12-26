@@ -6,8 +6,8 @@ order: 40
 permalink: /listings-disappeared/
 redirect_from:
   - /how-to-fix-classifieds-listings-page-issue/
-keywords: listings missing, ads disappeared, listings gone, not showing, hidden listings, expired, language, multilingual, locale, moderation, category deleted, empty site, page 2
-updated: 2026-10-07
+keywords: listings missing, ads disappeared, listings gone, not showing, hidden listings, expired, language, multilingual, locale, moderation, category deleted, empty site, page 2, reactivate listing, activate, waiting for review
+updated: 2026-12-26
 ---
 
 When listings vanish from the front of your site, they are very rarely gone. Listings are only removed when someone
@@ -21,8 +21,8 @@ In **Listings › All listings**, look at the status tabs and filters:
 | What you see | Go to |
 | --- | --- |
 | The listings are **Published**, but not on the site | [Language](#your-site-language-changed), [expiry](#they-expired) |
-| They're under **Needs review** or **Not published** | [Moderation](#they-are-waiting-for-approval) |
-| They're **Expired** | [Expiry](#they-expired) |
+| They're under **Waiting for review**, **Not published** or **Unconfirmed** | [Moderation](#they-are-waiting-for-approval) |
+| They show when you filter by **Expired** | [Expiry](#they-expired) |
 | They're **Unavailable**, **Sold** or **Spam** | [Status changes](#someone-changed-their-status) |
 | They're not in the list at all | [Deleted](#they-were-deleted) |
 
@@ -32,12 +32,12 @@ This is the most surprising cause, and the most common one after a settings chan
 
 When your site is **multilingual** (**Settings › General › Languages › Multilingual**), every listing remembers the
 language it was posted in, and visitors only see listings in the language they're browsing. If you then change the
-site's main language under **Settings › Translations**, all the listings posted in the old language are hidden,
-because they no longer match. The Translations page warns about this before you switch.
+site's main language under **Settings › Languages**, all the listings posted in the old language are hidden,
+because they no longer match. The page warns about this before you switch.
 
 **To fix it**, do one of these:
 
-- Switch the site language back to the one the listings were posted in: **Settings › Translations**, then **Use**
+- Switch the site language back to the one the listings were posted in: **Settings › Languages**, then **Use**
   next to that language.
 - Or, if you don't need several languages, switch **Multilingual** off under **Settings › General** and click
   **Save changes**. All listings show again, whatever language they were posted in.
@@ -46,9 +46,9 @@ See [Multilingual sites](/how-to-activate-multilingual-mode/) before changing ei
 
 ## They expired
 
-If **Listing Expiration Date** is set under **Listings › Settings › Posting**, a listing disappears from the site the
-given number of days after it was published. The seller is emailed and can renew it if **Allow Listing Reactivation**
-is on.
+If **Listings expire after** is set under **Listings › Listing settings › Posting**, a listing disappears from the site
+the given number of days after it was published. The seller is emailed and can put it back online if **Allow
+reactivation** is on. On a site where you approve listings, a reactivated listing waits for your approval first.
 
 Lowering this number hides older listings **immediately**: change it from 90 to 30 days and every listing older than
 30 days disappears at once. Raising it brings them back. Set it to `0` to never expire listings.
@@ -61,14 +61,18 @@ renewal](/ad-expiration/).
 
 If moderation is on, new and sometimes edited listings wait in **Listings › Moderation** until you approve them. With
 the email-confirmation modes, they wait until the seller clicks the link in their email; with the payment modes,
-until they pay. See [Moderation](/how-ads-moderation-works/).
+until they pay. With [AI pre-screening](/how-ads-moderation-works/) on, listings the AI flags wait there too.
+
+While moderation is on, a listing also goes back to **Moderation** when its seller activates it again after it was
+sold, deactivated or expired. Approve it and it's back on the site.
 
 ## Someone changed their status
 
 - **Sellers** can deactivate their own listings or mark them as sold from their account.
 - **You or a moderator** may have deactivated them, marked them as spam, or used a bulk action.
 
-Select the listings in **Listings › All listings** and use **Activate** to put them back.
+Select the listings in **Listings › All listings** and use **Activate** to put them back. When you activate them
+yourself, they go live straight away, even with moderation on.
 
 ## A category or location was deleted
 
@@ -81,8 +85,8 @@ listings back by editing them. See [Categories](/how-to-add-categories/).
 | Symptom | Likely cause |
 | --- | --- |
 | A category page is empty but the listings exist | They're filed in a subcategory, in another location, or in another language. |
-| Search finds nothing | Check the filters in the search form, and whether search covers descriptions (**Settings › General › Search**). |
-| The home page shows no listings | Check the home page settings of your theme under **Design › Theme Options**. |
+| Search finds nothing | Check the filters in the search form, and whether search covers descriptions (**Search descriptions** in **Settings › General › Search**). |
+| The home page shows no listings | Open the home page in the **AI Studio** and check it has a listings section. Without the AI Studio, check **Design › Theme options**. |
 
 ## They were deleted
 

@@ -6,7 +6,7 @@ section: growth
 order: 72
 permalink: /recruit-sellers/
 keywords: recruit sellers, find sellers, invite sellers, get sellers, first sellers, prospects, prospect list, pipeline, outreach, cold message, whatsapp, follow up, personal link, invite link, welcome page, write it with ai, monday email, searches with no results, what buyers are looking for, chicken and egg, what buyers are searching for, searches we dont have
-updated: 2026-11-21
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -19,9 +19,9 @@ so every invitation comes from you, one person at a time.
 
 ## Where to find it
 
-In the admin panel, go to **Marketing** in the sidebar (under **Grow**) and open **Recruit sellers**. Only administrators see it. It's
-on for every site; to switch it off, untick **Recruit sellers is on** at the bottom of the page. You can also reach it
-from **Share your site** (*Inviting sellers one by one? Recruit sellers*).
+In the admin panel, go to **Marketing** in the sidebar (under **Grow**) and open **Recruit sellers**. Only
+administrators see it. It's on for every site; to switch it off, untick **Recruit sellers is on** at the bottom of
+the page. You can also reach it from **Share your site** (*Inviting sellers one by one? Recruit sellers*).
 
 ## Add people to your list
 
@@ -53,8 +53,9 @@ are in it.
 Change a person's stage with the menu on their row. **Joined** and **First listing** are set for you (see
 [Personal links](#personal-links-and-the-welcome-page)).
 
-Using the **WhatsApp**, **Email**, **Call** or **Copy message** button moves someone from **To contact** to **Contacted**. Three days after you
-contact someone, or move them to **Contacted** or **Replied**, they show up in **Follow up today**.
+Using the **WhatsApp**, **Email**, **Call** or **Copy message** button moves someone from **To contact** to
+**Contacted**. Three days after you contact someone, or move them to **Contacted** or **Replied**, they show up in
+**Follow up today**.
 {: .tip}
 
 ## Send your message
@@ -81,13 +82,13 @@ a business; when your site's language is German, Spanish or UK English, the page
 
 ### Write it with AI
 
-On the Starter, Professional and Marketplace plans, each row also has **Write it with
-AI**. It drafts a personal message for that person in your site's language, using only what your list says about
-them (their name, kind of business and your notes), with their link and your site's numbers filled in. Choose a
-**Friendly**, **Formal** or **Short** tone under **Your message**.
+With the All-in plan (not during the free trial), each row also has **Write it with AI**. It drafts a personal
+message for that person in your site's language, using only what your list says about them (their name, kind of
+business and your notes), with their link and your site's numbers filled in. Choose a **Friendly**, **Formal** or
+**Short** tone under **Your message**.
 
 The draft appears in a box under the row: change anything you like, and the WhatsApp, email and copy buttons send
-your edited text. A site gets 200 drafts a month, and up to 40 a day; past that, write the message yourself.
+your edited text. There is a monthly and a daily limit on drafts; past that, write the message yourself.
 
 ## Personal links and the welcome page
 
@@ -134,7 +135,8 @@ are waiting for** card in [saved searches](/saved-searches/#see-what-buyers-are-
 ## Related guides
 
 - [Promote your marketplace](/promote-classifieds-website-free/) — more ways to get your first sellers and buyers.
-- [Share your site](/promote-classifieds-website-free/#share-your-site) — your link, a message for your groups and a poster.
+- [Share your site](/promote-classifieds-website-free/#share-your-site) — your link, a message for your groups and
+  a poster.
 - [Reward members who invite friends](/referrals/) — let your members bring in more.
 - [Launch checklist](/launch-checklist/) — what to set up before you invite people.
 {: .cards}

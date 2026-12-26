@@ -6,7 +6,7 @@ section: payments
 order: 56
 permalink: /eway-braintree/
 keywords: eway, e-way, myeway, braintree, paypal braintree, drop-in, australia, new zealand, aud, nzd, australian dollar, new zealand dollar, card payments, credit card, api key, api password, public key, private key, merchant account id, merchant account currency, sandbox, test environment
-updated: 2026-11-02
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -66,7 +66,7 @@ on eWay's secure payment page, and come back to your site.
 | Setting | What it does |
 | --- | --- |
 | **API Key** | Identifies your eWay account. |
-| **API Password** | The password that goes with the API key. Keep it secret. |
+| **API Password** | The password that goes with the API key. Keep it secret. Once saved it isn't shown again: leave the field blank to keep it, or tick **Remove the saved key** to delete it. |
 | **Sandbox** | Uses the test environment, so no real money is charged. It needs the API Key and Password of an eWay sandbox account. Turn it off to accept real payments. |
 
 There is no webhook address to paste: each payment tells eWay where to send the buyer back.
@@ -115,7 +115,7 @@ form on that page and click **Pay Now**. Card details go straight to Braintree, 
 | Setting | What it does |
 | --- | --- |
 | **Public Key** | Identifies your Braintree account. |
-| **Private Key** | Lets your site take payments. Keep it secret. |
+| **Private Key** | Lets your site take payments. Keep it secret. Once saved it isn't shown again: leave the field blank to keep it, or tick **Remove the saved key** to delete it. |
 | **Merchant Account ID** | Optional. The merchant account to charge. Leave empty to use your default merchant account. |
 | **Currency** | The currency of that merchant account. Braintree charges every payment in it, so the Braintree button only shows for orders in this currency. |
 | **Sandbox** | Uses the test environment, so no real money is charged. It needs the keys of a Braintree sandbox account. Turn it off to accept real payments. |
@@ -155,7 +155,7 @@ Neither gateway refunds from your admin panel. To give money back:
 See [Refunds and cancellations](/how-to-manage-orders/#refunds-and-cancellations).
 
 If a buyer pays an order with eWay after it was already paid another way, the eWay payment doesn't apply the order
-again. Your site emails the address in **Sender email** (**Settings › Email**) with the subject *eWAY: an extra
+again. Your site emails the address in **Sender email** (**Email**) with the subject *eWAY: an extra
 payment for order #…*, so you can refund it.
 
 ## Before you go live

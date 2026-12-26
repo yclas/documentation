@@ -1,11 +1,11 @@
 ---
 title: Analytics
-description: See how your marketplace is doing - listing views, contacts, new listings and members, paid orders and sales - and compare any period with the one before.
+description: See how your marketplace is doing - listing views, contacts, new listings and members, active members, paid orders and sales - and compare any period with the one before.
 section: getting-started
 order: 50
 permalink: /useful-statistics-about-your-advertisements/
-keywords: analytics, stats, statistics, visits, views, contacts, sales, revenue, report, dashboard, listing stats, count visits, marketplace sales, gmv
-updated: 2026-10-22
+keywords: analytics, stats, statistics, visits, views, contacts, sales, revenue, report, dashboard, listing stats, count visits, active members, active users, logged in, how many users, last 24 hours, seo health, marketplace sales, gmv
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -18,7 +18,7 @@ Open it from **Analytics** in the admin panel sidebar.
 ## What you see
 
 Each card shows a total for the period, a small chart by day and the change against the previous period of the same
-length (for example *Increased by 12%*).
+length (for example *↑ 12%*).
 
 | Card | What it counts |
 | --- | --- |
@@ -26,10 +26,10 @@ length (for example *Increased by 12%*).
 | **Contacts** | Messages sent to sellers through the contact form on a listing. |
 | **Listings** | Listings published in the period that are still published today (not sold, deactivated or waiting for review). |
 | **Users** | Members who signed up and whose account is active. |
-| **Paid Orders** | Orders paid to you: featured listings, bumps to the top, posting fees, memberships and so on. |
+| **Paid orders** | Orders paid to you: featured listings, bumps to the top, posting fees, memberships and so on. |
 | **Sales** | The money from those paid orders. |
 
-**Paid Orders** and **Sales** count what members pay *you*. When members sell to each other through checkout or
+**Paid orders** and **Sales** count what members pay *you*. When members sell to each other through checkout or
 escrow, those sales aren't included here; you'll find them under [Orders](/how-to-manage-orders/), and in the
 [Marketplace sales report](/marketplace-sales-report/), which the **Sales between your users and your commission**
 link under the page title opens once a sale exists.
@@ -44,6 +44,25 @@ change one.
 The line under the title says which dates you're looking at, for example *1 Sep 2026 to 30 Sep 2026, compared with
 the 30 days before*.
 
+## Active members
+
+Under the cards, **Active members** shows how many members signed in during the **Last 24 hours**, the **Last 7 days**
+and the **Last 30 days**. Each member is counted once, and you and your team are included. These numbers always count
+up to now, whatever dates you choose at the top.
+
+Signing in is what counts, not each visit: someone who stays signed in on their phone may use your site without
+showing up here.
+{: .note}
+
+## SEO health and what buyers want
+
+Further down, administrators also see:
+
+- **SEO health**: quick checks for missing titles, categories with few listings, broken links and your sitemap, with
+  links to fix them. See [SEO for your marketplace](/seo-classifieds-website/).
+- **What buyers are waiting for**: [saved searches](/saved-searches/) in each category, once members have saved some.
+  It shows you where to look for new sellers.
+
 ## See one number in detail
 
 Click **Details** on a card to open that number on its own, with a larger chart and the same period controls. Below
@@ -55,8 +74,8 @@ spot longer trends.
 Listing views and contacts are only recorded while view counting is switched on. If it's off, the page tells you:
 *Listing views are only counted while view counting is on.*
 
-1. Go to **Listings › Settings**.
-2. Switch on **Count Visits Listings**.
+1. Go to **Listings › Listing settings**.
+2. Under **Listing details**, switch on **Count listing views**.
 3. Click **Save changes**.
 {: .steps}
 
@@ -74,7 +93,7 @@ This option is only there while view counting is on.
 ## The Home dashboard
 
 The admin panel's **Home** page shows a shorter version of the same numbers (listing views, new users, new listings
-and revenue) for the last 7, 30 or 90 days. Click any card there to go to the page behind it. See
+and revenue) for the last 7, 30 or 90 days, or 12 months. Click any card there to go to the page behind it. See
 [A tour of the admin panel](/admin-panel-tour/).
 
 ## Want more detail?

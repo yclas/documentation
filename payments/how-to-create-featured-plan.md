@@ -5,7 +5,7 @@ section: payments
 order: 70
 permalink: /how-to-create-featured-plan/
 keywords: featured, feature, featured plan, highlight, promote, promotion, bump, to top, go top, bring to top, refresh listing, featured slider, featured widget, sort by featured, upsell, earn money
-updated: 2026-10-16
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -22,7 +22,7 @@ combines featured days with several moves to the top, see [Boosts](/boosts/).
 
 1. Go to **Settings › Payments**.
 2. In **Featured listings**, switch on **Sell featured listings**.
-3. Click **+ Add a plan**, enter the number of **Days** and the **Price**, and click **Save**. Add as many plans as
+3. Click **Add a plan**, enter the number of **Days** and the **Price**, and click **Save**. Add as many plans as
    you like, for example 7 days, 30 days and 90 days.
 4. Click **Save changes** in the bar at the bottom of the page.
 {: .steps}
@@ -58,13 +58,13 @@ can use a credit instead of paying.
 
 ### Feature a listing yourself
 
-1. Go to **Listings › All listings** and find the listing.
-2. Open its menu and click **Featured**. You go to the checkout page for that listing's owner.
+1. Go to **Listings › All listings** and open the listing.
+2. Under **Listing actions**, click **Make featured**. You go to the checkout page for that listing's owner.
 3. Choose the plan and click **Mark as paid** to feature it without charging anyone.
 {: .steps}
 
-To stop featuring a listing early, open the same menu and click **Remove Featured**. You can also filter
-**All listings** to show only featured listings.
+While you sell [boosts](/boosts/), **Listing actions** shows **Boost** instead of **Make featured** on listings that can be
+boosted. To stop featuring a listing early, open it and click **Remove featured** in the same place.
 
 If a seller asks for their money back, refund the order from [Orders](/how-to-manage-orders/#refunds-and-cancellations):
 the listing stops being featured at the same time.
@@ -75,8 +75,8 @@ Featured listings always carry a **Featured** badge in lists. To give them more 
 
 | Where | How to set it up |
 | --- | --- |
-| Home page | **Listings › Settings › Listing pages › Listings on the Home Page**: choose **Featured Listings**, or **Features Listings Randomly** to rotate them. |
-| Top of search results and categories | **Listings › Settings › Listing pages › Sort Listings**: choose **Featured**. Featured listings come first, then the newest. |
+| Home page | **Listings › Listing settings › Listing pages › Home page listings**: choose **Featured listings**, or **Featured listings, random order** to rotate them. |
+| Top of search results and categories | **Listings › Listing settings › Listing pages › Default sort order**: choose **Featured**. Featured listings come first, then the newest. |
 | A box on any page | Add the **Featured Ads** widget in **Design › Widgets**. See [Widgets](/overview-of-widgets/). |
 | A slider on listing pages | Some themes have a slider option in **Design › Theme Options**. See [Theme options](/theme-options/). |
 
@@ -88,8 +88,8 @@ Bring to top moves a listing back to the first position, by resetting its publis
 and doesn't change when the listing expires.
 
 1. Go to **Settings › Payments**.
-2. In **Bring to top**, switch on **Bring To Top Listing**.
-3. Enter the **To Top Price**.
+2. In **Bring to top**, switch on **Bring to top**.
+3. Enter the **Price**.
 4. Click **Save changes**.
 {: .steps}
 
@@ -100,8 +100,8 @@ With a price of 0, sellers can bump their listings for free as often as they lik
 lists, so keep a small price if you want to discourage it.
 {: .warning}
 
-Bring to top is only useful when listings are sorted by date. If **Sort Listings** is set to **Featured** or
-**Price**, a bumped listing won't move to first place.
+Bring to top is only useful when listings are sorted by date. If **Default sort order** is set to **Featured** or to
+a price, a bumped listing won't move to first place.
 {: .note}
 
 ## Tips for pricing

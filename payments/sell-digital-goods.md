@@ -5,7 +5,7 @@ section: payments
 order: 170
 permalink: /sell-digital-goods/
 keywords: digital goods, digital products, digital downloads, download, downloads, digital file, file, ebook, e-book, pdf, templates, patterns, music, sell files, download limit, downloads per purchase, private file, protected download, dropbox, google drive, google picker, file_download, buyer instructions
-updated: 2026-10-22
+updated: 2026-12-26
 ---
 
 Sellers can sell files on your marketplace: e-books, sewing patterns, music, photos, templates, plans. The seller
@@ -65,7 +65,8 @@ expires after a few minutes, so a copied link soon stops working.
 
 ## Good to know
 
-- **Refunds and cancellations.** A refunded or cancelled order can't download the file any more.
+- **Refunds and cancellations.** A buyer can't cancel an order for a file, because they can download it as soon as they
+  pay. The seller or an administrator still can. A refunded or cancelled order can't download the file any more.
 - **Deleted listings.** Buyers who paid keep their download if the seller later deletes the listing.
 - **Removing the file.** If a seller removes the file, buyers who already paid can no longer download it. Ask sellers
   to replace a file rather than remove it.
@@ -85,7 +86,7 @@ This still works, with these limits:
 - Google Drive files must be shared as *anyone with the link can view*, and Dropbox may expire its links after a few
   hours.
 - Without [stock control](/stock-control/), the listing is marked as sold after its first sale. Switch on **Stock
-  Control** in **Settings › Payments** and ask sellers to set **In Stock** to the number of copies they want to sell.
+  control** in **Settings › Payments** and ask sellers to set **In Stock** to the number of copies they want to sell.
 
 When a listing with a `file_download` link has a price, the link is never shown on the listing page: only the seller
 and buyers who paid (in their purchase email) get it. A listing without a price shows a free **Download** button

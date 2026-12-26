@@ -6,7 +6,7 @@ section: integrations
 order: 145
 permalink: /import-listing-feed/
 keywords: import feed, feed import, xml feed, json feed, xml import, json import, rss, product feed, google merchant feed, facebook catalogue feed, catalog feed, dealer feed, stock feed, inventory feed, car feed, job feed, supplier feed, api feed, feed url, import from url, map fields, feed reference, re-import, update listings, sync, sold, out of stock
-updated: 2026-11-02
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -22,7 +22,7 @@ Merchant or Facebook catalogue feed, or a supplier's JSON export. **Import from 
 each entry into a listing on your site. It works for every kind of marketplace, not only property.
 
 This is the opposite of [listing feeds](/listing-feeds/), which send your listings out to Google, job boards and Meta.
-For estate agents' Kyero and XML property feeds, with automatic updates, see the
+For estate agents' Kyero, BLM and XML property feeds, with automatic updates, see the
 [property pack](/property-pack/#import-from-a-property-feed).
 {: .note}
 
@@ -33,7 +33,7 @@ For estate agents' Kyero and XML property feeds, with automatic updates, see the
 - **One entry per listing.** In XML, a repeated element such as `<item>`, `<entry>`, `<product>`, `<vehicle>` or
   `<job>`. In JSON, a list of objects. Your site finds it by itself.
 - **Your custom fields set up first.** To import values such as mileage or salary, the fields must already exist under
-  **Listings › Custom Fields**.
+  **Listings › Custom fields**.
 - **Your categories, ideally.** Category names are matched as in a [CSV import](/how-to-import-ads/#what-to-know-about-imported-listings).
 
 ## Import a feed

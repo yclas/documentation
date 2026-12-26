@@ -6,7 +6,7 @@ section: users
 order: 710
 permalink: /listing-performance/
 keywords: listing performance, performance page, listing stats, listing statistics, seller report, monthly report, monthly email, button clicks, call clicks, whatsapp clicks, website clicks, directions, search terms, searches that found it, views, leads, renew, business directory
-updated: 2026-10-27
+updated: 2026-12-26
 ---
 
 Sellers renew when they can see what your site brings them. Two switches help with that:
@@ -31,7 +31,7 @@ site start with **Listing performance for sellers** on.
 
 If a switch says *Set by Yclas support for your site*, ask us through **Support** to change it.
 
-Views and messages are only recorded while **Count Visits Listings** is on in **Listings › Settings**. Without it the
+Views and messages are only recorded while **Count listing views** is on in **Listings › Listing settings**. Without it the
 Performance page and the report show clicks and searches, but no views or messages. See
 [Analytics](/useful-statistics-about-your-advertisements/#turn-view-counting-on).
 {: .note}

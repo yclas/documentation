@@ -264,7 +264,7 @@ qr code poster for my site|/promote-classifieds-website-free/
 invite people to my marketplace whatsapp|/promote-classifieds-website-free/
 take the tour again|/admin-panel-tour/
 made for your site design|/ai-page-builder/
-show blog posts on home page|/ai-page-builder/
+show blog posts on home page|/how-to-create-a-blog/
 can't find text in translations|/how-to-change-language/
 change my card|/plans-and-billing/
 update payment card|/plans-and-billing/
@@ -418,3 +418,191 @@ manage my site from my phone|/owner-app/
 add a form to a page builder page|/page-builder-forms/
 record a cash payment|/how-to-manage-orders/
 new lead webhook|/webhooks/
+how much does yclas cost|/compare-plans/
+all-in plan|/compare-plans/
+done for you|/compare-plans/
+have your team build and set up my site|/compare-plans/
+can I move from starter to all-in|/compare-plans/
+not on your plan|/compare-plans/
+how many listings can I have|/compare-plans/
+price goes from 19 to 69|/plans-and-billing/
+payment failed|/plans-and-billing/
+my card was declined at checkout|/plans-and-billing/
+update card pay now|/plans-and-billing/
+download all my photos|/export-site/
+one export a month|/export-site/
+export messages and reviews|/export-site/
+try again creating site|/my-sites/
+get your site ready|/my-sites/
+yclas recovery codes lost phone|/yclas-account-settings/
+build my own front end|/your-own-front-end/
+use lovable with my marketplace|/your-own-front-end/
+bolt or v0 front end|/your-own-front-end/
+headless marketplace|/your-own-front-end/
+download starter template|/your-own-front-end/
+allow my website to call the api|/your-own-front-end/
+checkout api|/api-documentation/
+create listings with the api|/api-documentation/
+refresh token|/api-documentation/
+sales api for sellers|/api-documentation/
+sellers connect stock software|/business-sellers/
+seller api key|/api-keys/
+api key permissions|/api-keys/
+auction webhook|/webhooks/
+webhook for new bid|/webhooks/
+do imports send webhooks|/webhooks/
+add a listing with chatgpt|/mcp-server/
+dns record not found yet|/custom-domain/
+which cname record do i add|/custom-domain/
+domain without www not working|/custom-domain/
+stop connecting domain|/custom-domain/
+godaddy cname www|/custom-domain-godaddy/
+namecheap domain|/custom-domain-namecheap/
+hostinger domain|/custom-domain-hostinger/
+support asks me to sign in again|/use-yclas-support-system/
+where is the design menu|/admin-panel-tour/
+ask ai button|/ai-settings-assistant/
+jobs launch checklist|/solution-launch-checklists/
+not a robot sign up|/how-to-get-a-free-classifieds-site/
+used my 3 free sites|/my-sites/
+what is in the free trial|/how-to-get-a-free-classifieds-site/
+change my admin password|/how-to-edit-your-profile/
+member locked out 24 hours|/accidentally-changed-admin-privilege-can-fix/
+the page expired please try again|/error-troubleshooting-wow-seems-error/
+seller activated listing not showing|/listings-disappeared/
+send me a test email|/general-email-configuration/
+android app for my marketplace|/mobile-apps/
+publish my app on google play|/mobile-apps/
+12 testers closed test|/mobile-apps/
+keep old links after moving|/how-to-migrate-osclass-to-yclas/
+redirect old listing urls|/redirects/
+import from classipress|/how-to-migrate-osclass-to-yclas/
+csv semicolon import|/how-to-import-ads/
+old url column csv|/how-to-import-ads/
+export inactive users|/how-to-export-users/
+where is google picker|/cloud-photo-uploads/
+algolia nova theme|/algolia-search/
+auto locate not working google maps key|/auto-locate-visitors/
+flutterwave|/other-payment-gateways/
+all-in plan label on add-on|/compare-plans/
+where is the design link|/how-to-change-theme/
+I can't find Design in my sidebar|/how-to-change-theme/
+where did the page builder go|/ai-page-builder/
+how do I open AI Studio|/ai-page-builder/
+how do I add a page|/how_to_add_pages/
+where is Pages in the menu|/how_to_add_pages/
+hide a page from visitors|/how_to_add_pages/
+share a preview of my design|/ai-page-builder/
+go back to an earlier version of my design|/ai-page-builder/
+schedule when my design goes live|/ai-page-builder/
+how many AI edits in the free trial|/compare-plans/
+upload my logo|/add-logo-classifieds-website/
+add a drop-down menu|/modify-top-menu/
+where is custom code|/how-to-use-custom-css/
+change a setting by asking|/ai-settings-assistant/
+what does Ask AI do|/ai-settings-assistant/
+undo a change made by the AI assistant|/ai-settings-assistant/
+brand kit|/ai-features/
+AI logo ideas|/ai-features/
+AI team moderator|/ai-features/
+translate my whole site|/how-to-activate-multilingual-mode/
+show listing photos in the moderation email|/automatic-emails-sent-to-users/
+test a newsletter before sending|/how-to-send-the-newsletter/
+import blog posts from RSS|/how-to-create-a-blog/
+read my members' messages|/how-to-use-messaging-system/
+hide phone numbers in messages|/how-to-use-messaging-system/
+search translations|/how-to-change-language/
+SEO check|/seo-classifieds-website/
+empty the 404 log|/redirects/
+start a property portal|/run-a-property-portal/
+real estate portal for agencies|/run-a-property-portal/
+verify estate agent licence|/run-a-property-portal/
+agency directory|/run-a-property-portal/
+charge estate agents to list|/run-a-property-portal/
+what is my home worth page|/run-a-property-portal/
+rental scam|/run-a-property-portal/
+new development project page|/run-a-property-portal/
+tourist licence number|/run-a-property-portal/
+import blm file|/how-to-import-ads/
+sync agency feed every day|/property-pack/
+print property brochure|/property-pack/
+viewing hours|/property-pack/
+nearby schools on property listing|/property-pack/
+service history on a car listing|/vehicles-pack/
+previous owners accident history field|/vehicles-pack/
+hide contact buttons until business claims listing|/directory-mode/
+show business phone number to visitors|/directory-mode/
+who sells on your site question|/solution-launch-checklists/
+prepare a dealer page|/run-a-vehicle-marketplace/
+paid bookings without stripe connect|/paid-bookings/
+take booking payments with paypal|/paid-bookings/
+which plan includes bookings|/bookings/
+hide phone number on reserved listing|/embed-and-community-board/
+who can leave a review|/review-system-works/
+review after winning an auction|/review-system-works/
+rotate a photo|/how-to-configure-image-settings/
+how many photos can a listing have|/how-to-configure-image-settings/
+export my listings to csv|/export-site/
+auction ending soon reminder|/auctions/
+when does buy it now end|/auctions/
+seller reactivate listing moderation|/how-ads-moderation-works/
+find duplicate listings|/how-ads-moderation-works/
+do my own listings need approval|/how-ads-moderation-works/
+email my team when a box is ticked|/how-to-create-custom-fields/
+ask sellers if still for sale|/how-to-configure-publish-options/
+members only category|/members-groups-documents/
+connect stripe without api keys|/stripe/
+open a stripe account from yclas|/stripe/
+waiting for stripe|/stripe/
+sellers can't set up payouts|/stripe/
+cancel order refund buyer|/stripe/
+release held money automatically|/stripe/
+days to ship|/stripe/
+mobile money ussd|/other-payment-gateways/
+paguelofacil|/other-payment-gateways/
+accept bitcoin payments|/coingate/
+bitpay|/coingate/
+escrow.com currency|/escrow-pay/
+mark as accepted escrow|/escrow-pay/
+vat rate outside the eu|/eu-vat/
+launch commission rate|/commission-and-service-fees/
+lower commission for a launch|/commission-and-service-fees/
+send with paypal withdrawals|/transactions-and-withdrawals/
+pay sellers automatically with paypal|/transactions-and-withdrawals/
+refund wallet order|/ewallet/
+edit order amount|/how-to-manage-orders/
+payment arrived after auction closed|/how-to-manage-orders/
+refund a sale between members|/how-to-manage-orders/
+plan expired member still posting|/membership-plans/
+hide listings when plan expires|/membership-plans/
+arrange pick-up after purchase|/member-payments/
+bulk create coupons|/how-to-use-coupon-system/
+single-use coupon codes|/how-to-use-coupon-system/
+buyer cancel digital download|/sell-digital-goods/
+refund buyer dispute stripe refused|/disputes/
+return paid with wallet|/ewallet/
+admins read all messages|/admin-support-tools/
+contact details in messages|/admin-support-tools/
+phone number hidden in chat|/how-to-use-messaging-system/
+locked out after 5 wrong passwords|/registration-and-login/
+try again in 24 hours login|/registration-and-login/
+remind sellers unfinished listing|/how-members-post-listings/
+captcha listing settings|/set-recaptcha-website/
+reset 2fa lost phone|/2-step-authentication/
+google sign up asked to confirm email|/registration-and-login/
+social login no enable button|/how-to-login-using-social-auth-facebook-google-twitter/
+terms pop-up|/activate-access-terms-alert/
+private site page|/private-site/
+invite members private site|/joining-and-approval/
+sso plan|/joining-and-approval/
+role editor everything in this section|/roles-work-classified-ads-script/
+moderator edit where does it go back|/roles-work-classified-ads-script/
+admin listing skips moderation|/roles-work-classified-ads-script/
+business import 10000 rows|/business-sellers/
+seller api keys|/api-keys/
+lead details unlocked webhook|/webhooks/
+own account types plan|/account-types/
+member timeline where|/member-timeline/
+banned words replace with|/activate-blacklist-works/
+add money to member wallet|/ewallet/
+waiting for approval tab|/joining-and-approval/

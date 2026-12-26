@@ -5,12 +5,12 @@ section: users
 order: 700
 permalink: /account-types/
 keywords: account type, account types, private, business, private seller, business account, buyer, seller, sign up as business, register as business, business only, only businesses can post, dealers only, who can post, category for businesses, private sellers only, business price, different price for businesses, dealer price, trade price, fields per account type, only dealers able to post listings, own account types, custom account types, user types, member types, buyer and seller accounts, service provider, agency account, account rights, who can sell, who can buy, accounts to approve, approve accounts, delete account type, rename private, rename business, only dealers can post on the site, dealers only, buyer and seller accounts, buyers and sellers
-updated: 2026-11-21
-plans: Professional and Marketplace plans
+updated: 2026-12-26
+plans: Available on all plans
 ---
 
 <div class="summary" markdown="1">
-- Ask new members if they're private or a business at sign-up, and add your own account types (Professional and Marketplace plans).
+- Ask new members if they're private or a business at sign-up, and add your own account types (All-in plan).
 - Switch on **Ask the account type at sign-up** in **Settings › General › Business sellers**, with **Business accounts** on first.
 - You can let only businesses post, choose who posts in each category, and charge businesses a different price.
 - Turn on **Approve business accounts** too, or anyone can switch to Business and post.
@@ -28,15 +28,16 @@ shops and agencies. These options let you treat them differently from the moment
 - businesses can pay a different price to post than private sellers.
 
 They build on [business accounts](/business-sellers/), so switch those on first: everything on this page does nothing
-while **Business accounts** is off. All of it is part of the **Professional** and **Marketplace** plans and is off
-until you switch it on.
+while **Business accounts** is off. Account types of your own and business prices are included in the **All-in** plan;
+the rest is on every plan. All of it is off until you switch it on.
 
 ## Ask the account type at sign-up
 
 1. Go to **Settings › General**.
 2. In **Business sellers**, make sure **Business accounts** is on.
 3. Switch on **Ask the account type at sign-up**.
-4. If you like, give the two types your own names (see the table).
+4. If you like, give the two types your own names (see the table). These boxes, and **Approve business accounts**,
+   appear once **Business accounts** or **Ask the account type at sign-up** is on.
 5. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
@@ -45,7 +46,7 @@ until you switch it on.
 | **Ask the account type at sign-up** | New members choose between the two types when they sign up. |
 | **Name of the private type** | What the private type is called on the sign-up form. Empty means *Private*. Up to 40 characters. |
 | **Name of the business type** | What the business type is called. Empty means *Business*. Up to 40 characters. |
-| **Approve business accounts** | Off by default. When on, a new business account can't post until you approve it under **Users** › **Business** in the sidebar. See [Business sellers](/business-sellers/#approve-business-accounts). |
+| **Approve business accounts** | Off by default. When on, a new business account can't post until you approve it under **Users › Business** in the sidebar. See [Business sellers](/business-sellers/#approve-business-accounts). |
 
 The choice is on the sign-up form of the **Nova**, **Default**, **Mercury** and **Atlantic Lite** themes, and of the
 themes based on Atlantic Lite. With any other theme, members sign up as usual and are then asked once, on the
@@ -142,11 +143,12 @@ members can't post anywhere, whatever the category says.
 
 If you [charge for posting](/pay-to-post/), each category has a **Business price** next to its **Price**. Business
 accounts pay the business price; everyone else pays the price. A second category price for business accounts is part
-of the **Professional** and **Marketplace** plans.
+of the **All-in** plan and of the free trial. Without it, the category page says so and business accounts pay the
+normal price.
 
 1. Go to **Listings › Categories** and open the category.
 2. Enter the **Business price**. Leave it at 0 to charge businesses the normal price.
-3. Click **Submit**.
+3. Click **Save**.
 {: .steps}
 
 How the price is found, from the listing's category upwards:
@@ -170,7 +172,7 @@ Private and business may not describe your members. A services marketplace might
 providers*; a property site *Buyers*, *Landlords* and *Agencies*. You can add up to 20 account types of your own, each
 with a name, its own sign-up questions and its own rights.
 
-Your own account types are part of the **Professional** and **Marketplace** plans and are off until you switch them
+Your own account types are included in the **All-in** plan, not in the free trial, and are off until you switch them
 on. They work on top of **Ask the account type at sign-up**, which must be on too.
 {: .note}
 
@@ -178,7 +180,7 @@ on. They work on top of **Ask the account type at sign-up**, which must be on to
 2. In **Business sellers**, make sure **Business accounts** and **Ask the account type at sign-up** are on.
 3. Switch on **Your own account types**.
 4. Click **Save changes** in the bar at the bottom.
-5. Click **Users** › **Account types** in the sidebar, then **Add account type**.
+5. Click **Users › Account types** in the sidebar, then **Add account type**.
 {: .steps}
 
 The **Account types** page lists every type with how many members have it, whether it is offered at sign-up, and

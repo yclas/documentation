@@ -5,7 +5,7 @@ section: listings
 order: 200
 permalink: /saved-searches/
 keywords: saved search, saved searches, save search, search alert, listing alert, email alert, notify me, new listings email, daily digest, instant alert, pause alert, subscribe, subscriptions, wanted, confirm alerts, double opt-in, alert confirmation email
-updated: 2026-10-27
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -60,8 +60,8 @@ buyer to confirm first.
 
 ## How buyers manage their saved searches
 
-In Nova, signed-in members find **Saved searches** in the menu of their account pages, in place of
-**Subscriptions**. For each search they can **Rename**, **Pause** and **Resume**, change the **Alert frequency**, or **Delete** it.
+In Nova, signed-in members find **Saved searches** in the menu of their account pages, in place of **Subscriptions**.
+For each search they can **Rename**, **Pause** and **Resume**, change the **Alert frequency**, or **Delete** it.
 
 ## See what buyers are waiting for
 
@@ -78,6 +78,8 @@ an alert goes out, so you can translate it.
 
 ## Good to know
 
+- Alerts go out only the **first** time a listing goes live. A listing that is edited, approved again after an edit, or
+  put back online later doesn't alert anyone again.
 - Listings added through a [business seller's](/business-sellers/) bulk import or stock feed don't send alerts.
 - Visitors can still sign up for alerts with the Subscribe widget, by email address and without an account. Their
   alerts only start once they confirm: they get one email (*alert-confirm*) with a link, and on the page it opens

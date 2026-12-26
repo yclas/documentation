@@ -8,7 +8,7 @@ redirect_from:
   - /allowed-email-domains/
   - /login-attempts-to-zero/
 keywords: register, registration, account type, private or business, sign up as business, magic link, email sign-in link, sign in without password, passwordless, sign in with apple, apple login, whatsapp button, telegram button, listing drafts, hide phone number, sign up, signup, login, sign in, verify email, confirm email, email domains, allowed domains, blocked emails, disposable email, failed login attempts, locked out, forgot password, reset password, can't log in, cannot login, can't sign in, login not working, users can't log in, members can't log in, new member, new members can't sign up, sign up not working, confirmation email not received, sign-in link not showing
-updated: 2026-10-28
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -16,7 +16,8 @@ plans: Available on all plans
 - These settings decide who can sign up, whether members confirm their email address, and what happens after wrong passwords.
 - Most are in **Settings › General**, in the **Sign-ups** section.
 - **Allowed email domains** is checked at sign-in too, so earlier members on other domains are locked out.
-- Five wrong passwords in a row block sign-in for 24 hours; **Forgot password?** gets members back in.
+- Five wrong passwords in a day block sign-in from that connection for 24 hours; **Forgot password?** gets members
+  back in.
 </div>
 
 Members sign up on your site's **Register** page and sign in on the **Login** page. People who post a listing without
@@ -53,6 +54,9 @@ Switch on **Verify email addresses** when fake or mistyped addresses are a probl
 3. When they click the link, the account becomes **Active** and they're signed in.
 {: .steps}
 
+Members who sign up with [Google, Facebook or Apple](/how-to-login-using-social-auth-facebook-google-twitter/) don't
+need this step when the provider has already verified their address: their account is **Active** straight away.
+
 Until then, trying to sign in shows "Please verify your email before log in." Unconfirmed members are counted on the
 [Users](/manage-users/) page. If someone never receives the email, set their **Status** to **Active** yourself, and
 check [Emails aren't arriving](/troubleshooting-email-errors/).
@@ -84,8 +88,8 @@ from known disposable-email services.
 | Name, email, password and password confirmation | Always shown. |
 | Your own extra questions | [User custom fields](/users-custom-fields/) with **Show on sign-up**. |
 | *I am signing up as*: private, business or [your own account types](/account-types/#your-own-account-types) | **Ask the account type at sign-up** in **Settings › General › Business sellers**. See [Private and business accounts](/account-types/). |
-| A captcha | **Captcha** in **Listings › Settings**. See [reCAPTCHA](/set-recaptcha-website/). |
-| An "I agree to the Terms of service" box | **Terms of service** in **Listings › Settings**: choose the page members must accept. |
+| A captcha | Always shown, with nothing to set up. See [Captcha](/set-recaptcha-website/). |
+| An "I agree to the Terms of service" box | **Terms of service** in **Listings › Listing settings**: choose the page members must accept. |
 | Buttons to sign up with Facebook, Google or another provider | [Social login](/how-to-login-using-social-auth-facebook-google-twitter/). |
 | A **Sign in with Apple** button | **Add-ons › Apple**, with an Apple Developer account. Shown in Nova and Atlantic Lite. |
 | Sign-up with a phone number | [Two-step login by SMS](/2-step-sms-authentication/). |
@@ -123,18 +127,22 @@ It's on for new sites and off on older ones until you switch it on. The email is
 
 ### Too many wrong passwords
 
-To slow down people guessing passwords, Yclas blocks sign-in for a while after repeated failures on the same account:
+To slow down people guessing passwords, Yclas makes them wait after repeated failures on the same account:
 
-| Failed attempts in a row | What happens |
+| Wrong passwords for one account | What happens |
 | --- | --- |
-| 3 or 4 | The member must wait a minute before trying again: "Login has been temporarily disabled due to too many unsuccessful login attempts. Please try again in a minute." |
-| 5 or more | Sign-in is blocked for 24 hours after the last failed attempt: "…Please try again in 24 hours." |
+| 3 within a minute | A minute's wait: "Login has been temporarily disabled due to too many unsuccessful login attempts. Please try again in a minute." |
+| 5 within 24 hours, from the same internet connection | No more tries from that connection for 24 hours: "…Please try again in 24 hours." |
+| 30 within 24 hours, from all connections together | No more tries from anywhere until the 24 hours have passed. |
 
-A successful sign-in resets the count. To let a blocked member in straight away, either:
+The first two limits only hold back the connection the wrong passwords came from, so someone guessing a member's
+password elsewhere doesn't lock the member out at home. Trying again while blocked doesn't make the wait longer.
+
+A successful sign-in, or a new password, clears the count. To let a blocked member in straight away, either:
 
 - ask them to use **Forgot password?** on the login page: the email they get contains a link that signs them in
   directly, so they can set a new password; or
-- set a new password for them on the [Users](/manage-users/#change-a-members-password) page, which also clears the block.
+- set a new password for them on the [Users](/manage-users/#change-a-members-password) page, which also clears the block, on every connection.
 
 ### Forgotten passwords
 
@@ -144,7 +152,7 @@ A successful sign-in resets the count. To let a blocked member in straight away,
 ## Sign-in and contact options
 
 **Settings › General** has a **Sign-in and contact** section with these switches. With the Nova theme you see all
-five; with any other theme, only **Email sign-in links**. Change what you need and click **Save changes**.
+six; with any other theme, only **Email sign-in links**. Change what you need and click **Save changes**.
 
 {% include figure.html src="panel/signin-settings.webp" alt="Settings › General, Sign-in and contact section: email sign-in links, listing drafts, WhatsApp and Telegram buttons, phone numbers for signed-in visitors" %}
 
@@ -153,11 +161,12 @@ five; with any other theme, only **Email sign-in links**. Change what you need a
 | --- | --- | --- |
 | **Email sign-in links** | Members can ask for a one-time sign-in link by email instead of typing a password (see [above](#email-sign-in-links)). | On |
 | **Listing drafts** | The posting form is saved as a draft while a signed-in seller types. If they leave, they find it in **My Listings** with a **Finish listing** button. | On |
+| **Remind sellers about unfinished listings** | A signed-in seller who starts a listing and doesn't finish it gets one email a day later with a link to finish it. Works while **Listing drafts** is on. You can reword it in [Email templates](/automatic-emails-sent-to-users/). | Off |
 | **WhatsApp button on listings** | Sellers can tick a box on the posting and edit forms to add a WhatsApp button to their listing, which opens a chat with the listing's phone number. | Off |
 | **Telegram button on listings** | Sellers can add a Telegram button to their listing, using the Telegram username in their profile. | Off |
 | **Phone numbers for signed-in visitors only** | Visitors see "Login to see phone number" instead of the seller's number until they sign in. | Off |
 
-On a site created before these options arrived, all five start off.
+On a site created before these options arrived, they all start off.
 
 About listing drafts:
 
@@ -181,7 +190,7 @@ When a member tells you they can't sign in, ask what they see, then check the ta
 | "Wrong email or password" | Usually a mistyped or forgotten password: ask them to use **Forgot password?**. If the password is right, their account may be **Inactive**: set it to **Active** in [Users](/manage-users/). |
 | "Please verify your email before log in." | The account is **Unconfirmed** because they haven't clicked the link in the confirmation email. Ask them to check their spam folder, or set their **Status** to **Active** yourself. |
 | "Login has been temporarily disabled…" | Too many wrong passwords (see above). They can wait, use **Forgot password?**, or you can set a new password for them. |
-| "Email must contain a valid email domain" | Their domain isn't on your **Allowed email domains** list, is on the disallowed list, or is a disposable-email service. |
+| "Email must contain a valid email domain" | Their domain isn't on your **Allowed email domains** list, is on the blocked list, or is a disposable-email service. |
 | They're signed out again straight away | Their account is marked as **Spam**. Change it in [Users](/manage-users/) if that was a mistake. |
 | They joined with Facebook or Google and have no password | They sign in with the same button. To use an email and password instead, they set a password with **Forgot password?**. |
 | The password-reset or confirmation email never arrives | See [Emails aren't arriving](/troubleshooting-email-errors/). Meanwhile you can set their password or status yourself. |

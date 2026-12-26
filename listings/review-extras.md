@@ -6,14 +6,15 @@ section: listings
 order: 175
 permalink: /review-extras/
 keywords: reply to review, owner reply, respond to review, answer review, review criteria, rating criteria, quality service value, review photos, photos in reviews, review invitation, ask for reviews, invite customers, review link, qr code, qr poster, rating badge, review widget, stars on my website, best of, awards, yearly award, fake reviews, bought reviews, review fraud, review guard, not recommended, consumer alert, ai review summary, what people say, ask ai, ask about this listing, ai reply, draft with ai, ai review reply, respond to reviews with ai
-updated: 2026-11-21
+updated: 2026-12-26
+plans: Available on all plans (AI features on the All-in plan)
 ---
 
 <div class="summary" markdown="1">
 - Once reviews are on, ten extra switches let sellers answer and invite reviews, show a rating badge, earn yearly awards and catch fake reviews.
 - Switch them on in **Add-ons › Reviews**; each is off until you do.
 - Suspicious reviews wait in **Reviews to check**; a negative rating is never a reason to hold one.
-- The AI review summary, AI reply drafts and Ask AI are included in paid plans.
+- The AI review summary, AI reply drafts and Ask AI are included in the All-in plan, not in the free trial.
 </div>
 
 Once [reviews](/review-system-works/) are on, the **Reviews** add-on page has ten more switches. They help sellers
@@ -192,8 +193,8 @@ answers.
 Each visitor can ask 10 questions an hour and 30 a day. The same question on the same listing gets the same answer
 for a day, until the listing or its reviews change.
 
-The AI review summary, AI drafts of your replies and Ask AI are included in paid plans. On a trial or free site the switch keeps its place
-until you choose a plan.
+The AI review summary, AI drafts of your replies and Ask AI are included in the All-in plan. During the free trial
+the switch keeps its place, and they start working when you choose the plan.
 {: .note}
 
 ## Related guides

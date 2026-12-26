@@ -5,14 +5,14 @@ section: listings
 order: 230
 permalink: /bookings/
 keywords: bookings, booking, rentals, rental, rent, hire, reservation, reserve, calendar, availability, per day, per night, per hour, per session, time slots, slots, sessions, appointments, classes, opening hours, weekly hours, places, seats, capacity, instant booking, buffer, time between bookings, weekend price, seasonal price, high season, low season, weekly discount, monthly discount, long stay discount, price rules, time zone, week start, sunday, available on, check-in, check-out, holiday home, equipment rental, ical, google calendar, test drive, viewing, equipment hire, search by date, available dates, listings available on a date
-updated: 2026-10-22
-plans: Professional and Marketplace plans
+updated: 2026-12-26
+plans: All-in plan (and the older Professional and Marketplace plans), and the free trial
 ---
 
 <div class="summary" markdown="1">
 - Bookings let sellers rent listings by the day, night, hour or time slot; buyers request dates and the seller accepts or declines.
 - Switch them on in **Add-ons › Bookings** and tick the categories with bookable listings.
-- Bookings are on the Professional and Marketplace plans; payment is usually arranged between buyer and seller.
+- Bookings are included in the All-in plan and the free trial; payment is arranged between buyer and seller unless you switch on paid bookings.
 - The booking calendar shows on listings in the Nova and default themes.
 </div>
 
@@ -24,19 +24,16 @@ out, so the same item is never booked twice.
 It suits equipment and tool hire, vehicles, holiday homes, rooms, venues, classes, lessons and services booked by
 appointment.
 
-Bookings and rentals, with instant booking, time between bookings, time zones and price rules, are part of the **Professional**
-and **Marketplace** plans. Usually payment isn't taken through your site: buyer and seller arrange it between them
-once the booking is accepted. On the Marketplace plan you can also take payment online when buyers book: see
-[Paid bookings](/paid-bookings/).
+Bookings and rentals, with instant booking, time between bookings, time zones and price rules, are included in the
+**All-in** plan and work during the free trial. Payment isn't taken through your site unless you switch it on: buyer
+and seller arrange it between them once the booking is accepted. On the All-in plan you can also take payment online
+when buyers book: see [Paid bookings](/paid-bookings/).
 {: .note}
 
-Bookings also work during the free trial, and sites on an older plan that's no longer sold keep them. After the
-trial, on the Starter plan, **Add-ons ›
-Bookings** shows a **Professional plan** label and *Included in the Professional plan and up*, with a **See plans**
-link, and **Enable bookings** is off and greyed out. Listings then show no booking calendar, and no
+If your site is on an [older plan](/compare-plans/) without bookings, **Add-ons › Bookings** shows *Your plan doesn't
+include this*, and **Enable bookings** is off and greyed out. Listings then show no booking calendar, and no
 [test drive](/vehicles-pack/#book-a-test-drive) or [viewing](/property-pack/#book-a-viewing-and-open-houses) button
-either. Bookings already made stay in your members' accounts, where they can still be read, answered or cancelled,
-and your settings are kept for when you upgrade.
+either. Ask us in the chat if you need them.
 
 ## Switch bookings on
 
@@ -50,6 +47,10 @@ If you chose rentals when you created your site, bookings are already on for eve
 5. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
+The **Rentals and bookings** [launch checklist](/solution-launch-checklists/#rentals-and-bookings) walks you through
+the same choices, and links to the tools that go with them.
+{: .tip}
+
 Only listings in these categories can be made bookable. If the switch says *Set by Yclas support for your site*,
 ask us through **Support** to change it.
 
@@ -59,7 +60,7 @@ ask us through **Support** to change it.
 | **Categories with bookable listings** | The categories whose listings sellers can make bookable. |
 | **Advanced settings for sellers** | Off by default. Gives sellers instant booking, time between bookings, a time zone and price rules for each listing (see [Advanced settings](#advanced-settings-for-sellers)). |
 | **Calendars start on** | **Monday** (the default) or **Sunday**: the first day of the week in the calendars on listings. |
-| **Paid bookings** | Only on the Marketplace plan: buyers pay online when they book. See [Paid bookings](/paid-bookings/). |
+| **Paid bookings** | On the All-in plan: buyers pay online when they book. See [Paid bookings](/paid-bookings/). |
 
 The calendar shows on listings in the **Nova** and **default** themes. With other themes, members can still manage
 bookings from their account, but buyers can't request a booking from the listing page.
@@ -127,7 +128,7 @@ listing:
 
 | Setting | What it does |
 | --- | --- |
-| **Instant booking** | Requests are accepted straight away when the dates are free, without waiting for the seller. The buyer gets the acceptance email at once. With [paid bookings](/paid-bookings/), the booking is accepted, and the card charged, as soon as the card is held. |
+| **Instant booking** | Requests are accepted straight away when the dates are free, without waiting for the seller. The buyer sees *Booking confirmed* and gets the acceptance email at once. If the dates were taken in the meantime, it becomes a normal request that the seller answers. With [paid bookings](/paid-bookings/), the booking is accepted, and the card charged, as soon as the card is held. |
 | **Time between bookings** | For hourly bookings and sessions: minutes kept free before and after each booking, for cleaning or travel (0 to 1440). |
 | **Time zone** | Where the listing is. Its dates and times are shown and booked in that time zone instead of your site's. Useful when sellers are in different time zones. |
 | **Price rules** | For bookings by the day or night: a weekend price, seasonal prices and discounts for a week or a month (see [Price rules](#price-rules)). |
@@ -160,6 +161,9 @@ On the listing, the box says **Book this item**, **Book your stay** (for nights)
 the dates (**First day** and **Last day**, or **Check-in** and **Check-out** for nights), the hours, or a date and a
 session time. Booked, blocked and closed dates are crossed out or greyed out. The listing shows the number of days,
 nights or hours and the total. The buyer adds a message to the seller and clicks **Request to book**.
+
+With [instant booking](#advanced-settings-for-sellers) on the listing, the text under the button says the booking is
+confirmed right away.
 
 Visitors who aren't signed in see the calendar and a **Log in to book** link.
 
@@ -204,7 +208,7 @@ Both sides get an email at every step. You can reword them in [Email templates](
 | *booking-request-sent* | The buyer | Confirms the request was sent. |
 | *booking-accepted* | The buyer | The seller accepts the booking, or it is accepted instantly. |
 | *booking-declined* | The buyer | The seller declines the request. |
-| *booking-cancelled* | The other side | The buyer, the seller or you cancel a booking. |
+| *booking-cancelled* | The other side (both, when you cancel) | The buyer, the seller or you cancel a booking. |
 | *booking-update* | The member who acted | Confirms they accepted, declined or cancelled a booking. |
 
 Paid bookings send a few more emails: see [Paid bookings](/paid-bookings/#emails). Booking emails are sent even to
@@ -215,13 +219,15 @@ members who unsubscribed from emails, because they're about a booking they made.
 - Times are shown in your site's time zone (**Settings › General › Regional**), or in the listing's own time zone
   when the seller set one. Bookings are saved as a moment in time: if the time zone changes later, bookings already
   made keep their moment, so their clock times show differently. Set the time zone before taking bookings.
+- If you switch bookings off, nothing new can be booked, but members who already have bookings keep their **Bookings**
+  page, where they can still read, answer or cancel them.
 - Buyers can't request times outside the opening hours or on blocked dates.
 - A booking request is one booking: buyers can't book several sessions in one request.
 - A listing that takes bookings has no **Buy Now** button, even with [Buy Now](/pay-directly-from-ad/) on, because
   its price is per day, night, hour or session. Buyers book it instead.
 - A seller in [vacation mode](/storefronts/#vacation-mode) can't be booked until they're back.
 - Vehicle test drives and property viewings are booking requests too, and arrive under **Requests received**. They
-  need the same plans as bookings. With the [vehicles pack](/vehicles-pack/#book-a-test-drive) or the
+  are on the same plans as bookings. With the [vehicles pack](/vehicles-pack/#book-a-test-drive) or the
   [property pack](/property-pack/#book-a-viewing-and-open-houses) on, **Bookings** shows in the account menu even if
   bookings are off in **Add-ons**.
 - Equipment hire uses bookings: see [Equipment hire](/equipment-pack/#equipment-hire).

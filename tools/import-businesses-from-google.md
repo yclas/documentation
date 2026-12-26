@@ -5,7 +5,7 @@ section: tools
 order: 25
 permalink: /import-businesses-from-google/
 keywords: google places, google maps businesses, import businesses, seed directory, fill directory, empty directory, places api, google api key, scrape google maps, add businesses, local businesses, bulk add businesses, claim listing
-updated: 2026-10-22
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -73,7 +73,7 @@ invite the businesses to claim their listing and add their own.
 
 The listings belong to an administrator, so they count as unclaimed: each business sees **Claim this business** on its
 listing. A business with an email address at its website's domain confirms with a code and gets the listing straight
-away; other claims wait for you in **Listings › Claims**. Contact the businesses you imported to tell them they are
+away; other claims wait for you in **Trust & safety › Claims**. Contact the businesses you imported to tell them they are
 listed and invite them to claim it. See [Claims](/directory-mode/#claims-let-businesses-take-over-their-listing).
 
 To take an import back, use **Undo** as for any import: see [Undo an import](/how-to-import-ads/#undo-an-import).

@@ -1,71 +1,79 @@
 ---
 title: Connect a Namecheap domain
-description: Point a Namecheap domain to your Yclas site with one ALIAS record in Advanced DNS, step by step.
+description: Point a Namecheap domain to your Yclas site with one CNAME record for www in Advanced DNS, step by step.
 section: account
 order: 23
 permalink: /custom-domain-namecheap/
-keywords: namecheap, name cheap, namecheep, namecheap dns, advanced dns, alias record, namecheap alias, point domain, connect domain namecheap, url redirect record, parking page, basicdns
-updated: 2026-10-28
+keywords: namecheap, name cheap, namecheep, namecheap dns, advanced dns, alias record, namecheap alias, point domain, connect domain namecheap, url redirect record, parking page, basicdns, cname record, www
+updated: 2026-12-26
 ---
 
 This guide shows you exactly where to add the one record Yclas needs when your domain is at Namecheap.
 
 ## Before you start
 
-- Read [Connect your own domain](/custom-domain/) once, so you know the three steps.
+- Read [Connect your own domain](/custom-domain/) once, so you know the steps.
 - Your domain must use Namecheap's own DNS. In Namecheap, on your domain's **Domain** tab, **Nameservers** should say
   **Namecheap BasicDNS** (or PremiumDNS). If it shows other name servers, add the record where those are managed.
 
-Yclas asks for a CNAME record on your domain itself (`@`). Namecheap advises against a CNAME on `@` because it can
-stop your email working, and offers an **ALIAS** record for exactly this case. Use the ALIAS record below: it points
-your domain to the same target.
+Add a **CNAME** record for `www`, not an ALIAS record for `@`: an ALIAS can't be verified, so your site would never move.
+{: .important}
+
+Already connected your domain with a record on `@`? It keeps working: leave it as it is. See
+[Sites connected before](/custom-domain/#sites-connected-before).
 {: .note}
+
+## Start in Yclas
+
+Open **Settings › Domain & SSL** in your site's admin panel, type your domain and click **Connect my domain**. The page
+then shows the record to add, with copy buttons. Your site stays online at its current address the whole time. The
+full details are in [Connect your own domain](/custom-domain/#step-1-enter-your-domain).
 
 ## Add the record at Namecheap
 
 1. Sign in to Namecheap, open **Domain List** and click **Manage** next to your domain.
 2. Open the **Advanced DNS** tab and find **Host Records**.
-3. Delete any record whose **Host** is `@`, such as an **A Record**, a **CNAME Record** or a **URL Redirect Record**
-   (new domains often have one pointing to a parking page). Click the bin icon next to each one. Leave your mail
-   records alone.
+3. Delete any record whose **Host** is `www` (new domains often have a CNAME there, pointing to a parking page). Click
+   the bin icon next to it. Leave your mail records alone.
 4. Click **Add New Record** and fill in:
-   - **Type**: `ALIAS Record`
-   - **Host**: `@`
+   - **Type**: `CNAME Record`
+   - **Host**: `www`
    - **Value**: `transfer.yclas.com`
-   - **TTL**: `5 min`
+   - **TTL**: leave the default
 5. Click the tick next to the record, or **Save All Changes**.
 {: .steps}
 
-## Connect it in Yclas
+## Make the address without www work too
 
-Open **Domain & SSL** in your site's admin panel, type your domain without `www` and click **Connect my domain**. The
-full details are in [Step 3: Connect it in Yclas](/custom-domain/#step-3-connect-it-in-yclas).
+1. On the same **Advanced DNS** tab, delete any **A**, **ALIAS**, **CNAME** or **URL Redirect** record whose **Host** is
+   `@`.
+2. Click **Add New Record** and choose **URL Redirect Record**, with **Host** `@`, **Value**
+   `https://www.yourdomain.com` and **Permanent (301)**.
+3. Save it.
+{: .steps}
 
-## How long it takes
-
-Namecheap says DNS changes take up to 30 minutes to reach everyone, occasionally longer. Once we see the record, a
-free certificate is issued and your site switches to https on its own. See
-[SSL (https) turns on by itself](/custom-domain/#ssl-https-turns-on-by-itself).
-
-To send people who type `www.yourdomain.com` to your site, delete any record whose **Host** is `www` (often a CNAME
-to Namecheap's parking page), then add a **URL Redirect Record** with **Host** `www`, **Value**
-`https://yourdomain.com` and **Permanent (301)**. Namecheap's redirect doesn't come with its own certificate, so a
-visitor who types `https://www.yourdomain.com` may see a warning. If that matters to you,
-[open a ticket](/use-yclas-support-system/).
+Namecheap's redirect doesn't come with its own certificate, so a visitor who types `https://yourdomain.com` (with https
+and without `www`) may see a warning. Share the address with `www`.
 {: .note}
+
+## After you add the record
+
+Namecheap says DNS changes take up to 30 minutes to reach everyone, occasionally longer. Once we see the record, a free certificate is issued and your site moves to
+`https://www.yourdomain.com` by itself. We email you when it's done. **Check again** on the **Domain & SSL** page looks
+straight away. See [Step 3: Wait while we check](/custom-domain/#step-3-wait-while-we-check).
 
 ## Troubleshooting
 
 | Problem | What to check |
 | --- | --- |
-| Namecheap won't save the ALIAS record | Another record for `@` is still there (A, CNAME or URL Redirect). Delete it and try again. |
+| Namecheap won't save the CNAME record | Another record for `www` is still there. Delete it and try again. |
 | You can't edit Host Records | Your domain isn't on Namecheap BasicDNS. Switch it back on the **Domain** tab, or add the record where your DNS is managed. |
-| The SSL page keeps saying **Waiting for your DNS record** | Check the ALIAS record's **Host** is `@` and its **Value** is exactly `transfer.yclas.com`, with no old A record left. |
+| The **Domain & SSL** page says **Not found yet** | Check the record's **Host** is `www` and its **Value** is exactly `transfer.yclas.com`. |
 | Email stopped working | A mail record was deleted. Add your **MX** records back under **Mail Settings** on the same tab. |
 
 ## Related guides
 
-- [Connect your own domain](/custom-domain/) — the full setup, SSL and troubleshooting.
+- [Connect your own domain](/custom-domain/) — the full setup, what each message means and troubleshooting.
 - [Connect a Cloudflare domain](/custom-domain-cloudflare/) — if your Namecheap domain's DNS is on Cloudflare.
 - [Email addresses on your domain](/host-email-with-your-domain/) — keep your email working.
 - [Get help from Yclas support](/use-yclas-support-system/) — open a ticket if you're stuck.

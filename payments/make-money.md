@@ -6,15 +6,15 @@ section: payments
 order: 5
 permalink: /make-money/
 keywords: make money, earn money, monetise, monetize, wizard, set up payments, start earning, revenue, earnings, boosts, featured, bring to top, pay to post, seller plans, paid renewal, renew listing, checkout reminder, unpaid checkout, abandoned checkout, ad slots, urgent, highlight, spotlight, commission, commission on sales, sponsored, sponsored listings, sponsored in search, sell banners, banner ads, advertisers, quote requests, pay per lead
-updated: 2026-10-27
+updated: 2026-12-26
 ---
 
 **Make money** is the quickest way to start charging on your marketplace. In about two minutes it walks you through
 what sellers can pay for, with suggested prices, connects Stripe or PayPal, and switches everything on in one go.
 Once you charge for something, the same page shows what you have earned.
 
-You find it in the admin sidebar under **Manage**, just below **Orders**. Until your site charges for anything, your
-dashboard also shows a **Start earning from your marketplace** card that opens it.
+You find it in the admin sidebar under **Grow**. Until your site charges for anything, your dashboard also shows a
+**Start earning from your site** card that opens it.
 
 Make money saves the same settings as **Settings › Payments**, **Categories** and the Subscriptions and payment pages in
 **Add-ons**. You can use whichever you prefer: a change made on one page shows on the others.
@@ -26,7 +26,8 @@ Make money saves the same settings as **Settings › Payments**, **Categories** 
 2. **How you earn**: choose **Charge sellers**, or **Not yet** to keep everything free for now. Click **Continue**.
 3. **What sellers pay for**: switch on the options you want and adjust the suggested prices (see below). Click
    **Continue**.
-4. **Get paid**: paste your Stripe **Publishable key** and **Secret key**, or enter your **PayPal email**, or both.
+4. **Get paid**: under **Stripe (cards)**, click **Set up payments** to open a Stripe account, or **Connect with
+   Stripe** if you have one (see [Connect Stripe](/stripe/#connect-stripe)). Or enter your **PayPal email**, or do both.
    Choose the **Currency** sellers pay in and click **Continue**.
 5. **Review**: check the list and click **Save and switch on**.
 {: .steps}
@@ -44,13 +45,14 @@ Step 2 lists every paid option. Each one has its own guide with the details:
 | **Boosts** (recommended) | Up to three ready-made packages that mix featured days and moves back to the top. See [Boosts and promotions](/boosts/). |
 | **Featured listings** | A badge, first place in results and a spot on the home page, for a number of days. Enter up to four lengths with their prices. See [Featured listings](/how-to-create-featured-plan/). |
 | **Bring to top** | A one-off payment to move a listing back to first place. See [Bring to top](/how-to-create-featured-plan/#bring-to-top). |
-| **Pay to post** | A price to post in some categories; the others stay free. Enter the price next to each category. See [Pay to post](/pay-to-post/). Business prices (Professional and Marketplace plans) are set on each category's own page; see [Private and business accounts](/account-types/#charge-businesses-a-different-price). |
-| **Seller plans** | Monthly plans with a number of listings, for dealers and agents (Professional and Marketplace plans). See [Membership plans](/membership-plans/). |
+| **Pay to post** | A price to post in some categories; the others stay free. Enter the price next to each category. See [Pay to post](/pay-to-post/). Business prices are set on each category's own page; see [Private and business accounts](/account-types/#charge-businesses-a-different-price). |
+| **Seller plans** | Monthly plans with a number of listings, for dealers and agents. See [Membership plans](/membership-plans/). |
 | **Offer promotions while posting** | A **Make it stand out** step in the post form. On unless you switch it off. See [Promotions while posting](/boosts/#promotions-while-posting). |
 | **Urgent and Highlight** | A red *Urgent* label or a coloured card, for a number of days. See [Urgent and Highlight](/boosts/#urgent-and-highlight). |
 | **Home page spotlight** | One of a few paid places in a row at the top of your home page. See [Home page spotlight](/boosts/#home-page-spotlight). |
 | **Sponsored in search results** | One of a few places above the results of their listing's category, labelled *Sponsored*. See [Sponsored in search results](/boosts/#sponsored-in-search-results). |
 | **Sell banners** | Not only for sellers: anyone signed in buys a banner for your ad slots, for a number of weeks, and you approve it. See [Sell banners to advertisers](/how-to-add-banner/#sell-banners-to-advertisers). |
+| **Sponsored places on make pages** | Shown on sites with pages for each vehicle make: dealers and advertisers pay per week to appear at the top of a make's pages, and you approve each one. |
 | **Paid renewal** | Renewing a listing that is about to expire or has expired, for a small price. See [Paid renewal](#paid-renewal) below. |
 | **Unpaid checkout reminders** | Not something sellers buy: an email that brings back sellers who didn't finish paying. See [below](#unpaid-checkout-reminders). |
 | **Promotions included in plans** | Shown when **Seller plans** is on: featured listings and moves to the top included in each plan. See [Plan credits](/membership-plans/#promotions-included-in-a-plan). |
@@ -65,8 +67,10 @@ market.
 
 - **You need a way to get paid.** Without Stripe, PayPal or another [payment provider](/setup-payment-gateways/),
   **Save and switch on** stays greyed out while a paid option is on, and paid options are left off. Other providers
-  are set up in **Add-ons** (the **Other payment providers** link in step 3).
-- **Stripe keys are checked.** The Publishable key starts with `pk_` and the Secret key with `sk_` (or `rk_` for a
+  are set up in **Add-ons** (the **Other payment providers** link in step 3). If one is already connected, step 3 says
+  **Ready**, and Stripe and PayPal move under **Add Stripe or PayPal as well (optional)**.
+- **Your own Stripe keys are optional.** They're under **Advanced: use your own API keys**, and they are checked: the
+  Publishable key starts with `pk_` and the Secret key with `sk_` (or `rk_` for a
   restricted key). If a key is missing or the two are swapped, nothing is saved and a message tells you why.
 - **Seller plans need an active plan.** If your site has no plans yet, the wizard offers three to create (*Free*,
   *Pro seller* and *Dealer*), which you can rename and reprice. Seller plans stay off if there is no active plan, and
@@ -92,20 +96,21 @@ that money belongs to the sellers, and only payments in your site's currency are
 
 {% include figure.html src="panel/make-money.webp" alt="The Make money page with Your earnings: revenue in the last 30 days, share of listings promoted, paid seller plans, unpaid checkouts, and revenue by product" caption="Your earnings on the Make money page of a test site." %}
 
-For every single payment, use [Orders](/how-to-manage-orders/), opened by the **Orders** button at the top of the
-page.
+For every single payment, use [Orders](/how-to-manage-orders/), opened by the **View orders** button at the top
+of the page.
 
 ## Take a commission on sales
 
 Lower on the Make money page, the **Take a commission on sales** card is about the other way to earn: a share of
-what buyers pay your sellers with [Buy Now](/pay-directly-from-ad/). It appears on the Marketplace plan, or once Stripe
-Connect is switched on in **Add-ons › Stripe**, and shows whether it's on with your commission, and what you earned in the last 30 days.
+what buyers pay your sellers with [Buy Now](/pay-directly-from-ad/). It's included in the All-in plan, works in
+the free trial, and also appears on any site with Stripe Connect already on. It shows **On** with your commission,
+**Needs Stripe** or **Off**, and what you earned in the last 30 days.
 **Manage** (or **Set up**) opens the **Commission on sales** page. See
 [Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connect) and
 [Commission and service fees](/commission-and-service-fees/).
 
 In the wizard's **How you earn** step, **Commission on sales** shows **On** or **Set up →** and opens the same page.
-On other plans it shows a **Marketplace plan** label and links to your plan instead.
+On an older plan without it, it's marked as not on your plan: ask us in the chat if you need it.
 
 ## Paid renewal
 

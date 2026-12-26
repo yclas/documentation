@@ -5,7 +5,7 @@ section: users
 order: 80
 permalink: /2-step-sms-authentication/
 keywords: sms, text message, two-step, 2-step, two-factor, 2fa, one-time code, otp, phone login, phone register, mobile number, 2factor, twilio, clickatell, confirm phone number, verify phone number, phone not confirmed, send me a code
-updated: 2026-10-20
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -115,7 +115,7 @@ templates in your 2Factor account. Leave these fields empty if you don't need th
 - Each code costs you one SMS. Phone login and phone register send a code every time, so keep an eye on your SMS
   balance; when it runs out, members with a number on their profile can't finish signing in.
 - If a member changes phone number and can't receive codes, edit them in **Users**, correct or empty the **Phone**
-  field and click **Submit**.
+  field and click **Save**.
 - Older sites that were set up with Clickatell keep their existing configuration, but Clickatell can no longer be set
   up from the admin panel. Use 2Factor or Twilio for new set-ups.
 

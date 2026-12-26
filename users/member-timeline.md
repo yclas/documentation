@@ -5,25 +5,25 @@ section: users
 order: 12
 permalink: /member-timeline/
 keywords: member timeline, timeline, member history, user history, crm, customer history, tags, member tags, tag members, segments, newsletter segment, newsletter by tag, private notes, admin notes, notes on members, vip, dealer, leads received, enquiries made
-updated: 2026-11-17
-plans: Professional and Marketplace plans (and older plans)
+updated: 2026-12-26
+plans: All-in plan (and the older Professional and Marketplace plans), and the free trial
 ---
 
 The member timeline is your view of one member: when they joined, what they posted, paid, reported and reviewed, in
 date order, with a summary at the top. You can add private notes and tags. Tags also work as newsletter groups.
 
-The timeline is part of Leads & CRM, on the **Professional** and **Marketplace** plans. Older plans keep it too. Only
-administrators can open it, not moderators.
+The timeline is part of Leads & CRM, which is included in the **All-in** plan and in the free trial. Only administrators
+can open it, not moderators.
 {: .note}
 
 ## Open a member's timeline
 
 1. In the admin panel, go to **Users**.
-2. Click **Timeline** next to the member, or open the member and click **Timeline →** in the shortcuts on the right.
+2. Choose **Timeline** from the **⋯** menu on the member's row, or open the member and click **Timeline →** in the shortcuts on the right.
 {: .steps}
 
 If your plan doesn't include Leads & CRM, the page says so instead. Tags and notes you added earlier are kept and come
-back when you upgrade.
+back if your plan includes it again.
 
 ## The summary
 
@@ -76,7 +76,7 @@ When a member's account is deleted, their tags and notes are deleted with it.
 
 ## Good to know
 
-- The timeline works while your plan includes Leads & CRM, even if you unticked **Leads for every seller**.
+- The timeline works while your plan includes Leads & CRM, even if you switched off **Leads for every seller**.
 - The timeline shows up to 200 events and 50 listings.
 
 ## Related guides

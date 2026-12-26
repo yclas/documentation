@@ -5,7 +5,7 @@ section: growth
 order: 100
 permalink: /5-facts-get-scammed/
 keywords: scam, fraud, safety, trust, fake listings, phishing, overpayment, advance fee, fake payment, security tips, report listing, verified, escrow
-updated: 2026-10-07
+updated: 2026-12-26
 ---
 
 Every marketplace attracts scammers sooner or later. One bad experience can make a member leave for good and tell
@@ -28,13 +28,13 @@ hard target and teach your members the warning signs.
 | What | Why it helps | Where |
 | --- | --- | --- |
 | Moderation | Fake listings are caught before anyone sees them. Turn it on while your site is young, or whenever scams pick up. | [Moderation](/how-ads-moderation-works/) |
-| Email verification | Members must confirm their email, so throwaway accounts are harder. | **Settings › General › Sign-ups › User Must Verify Email** |
+| Email verification | Members must confirm their email, so throwaway accounts are harder. | **Settings › General › Sign-ups › Verify email addresses** |
 | Blocked email domains | Stop sign-ups from disposable email services. | [Sign-up and login settings](/registration-and-login/) |
 | reCAPTCHA | Stops bots from creating accounts and posting in bulk. | [reCAPTCHA](/set-recaptcha-website/) |
 | Banned words | Block or replace words often used by scammers (for example "Western Union", "deposit only"). | [Blacklist and banned words](/activate-blacklist-works/) |
 | Report button | Members flag suspicious listings for you to review. | [Reported listings](/flag-ad-inappropriate/) |
-| On-site messaging | Conversations stay on your site, where you can see reports. | [Messaging](/how-to-use-messaging-system/) |
-| Require login to contact | Only signed-in members can contact sellers. | **Listings › Settings › Listing details › Require Login to Contact** |
+| On-site messaging | Conversations stay on your site, where you can see reports. You can also hide or block phone numbers, emails and links in messages. | [Messaging](/how-to-use-messaging-system/#keep-conversations-safe) |
+| Require login to contact | Only signed-in members can contact sellers. | **Listings › Listing settings › Listing details › Require login to contact** |
 | Verified members | A badge for sellers you've checked. | [Verified members](/verified-user/) |
 | Reviews | Members see a seller's track record. | [Reviews and ratings](/review-system-works/) |
 | Escrow | The buyer's money is held until the item arrives. | [Escrow payments](/escrow-pay/) |

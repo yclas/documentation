@@ -5,7 +5,7 @@ section: settings
 order: 50
 permalink: /general-email-configuration/
 keywords: email, email settings, sender, sender name, sender email, from name, from address, notify email, notify name, no-reply classifieds, contact email, moderation email, new listing notification, email service, smtp, mailgun, elastic email, test email
-updated: 2026-10-20
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -19,13 +19,13 @@ Open it from **Email** in the admin panel sidebar.
 
 Under **Email service**, pick how emails leave your site:
 
-{% include figure.html src="panel/email-settings.webp" alt="Settings › Email, with the four sending services: Yclas (default), Elastic Email, Mailgun and SMTP" %}
+{% include figure.html src="panel/email-settings.webp" alt="The Email settings page, with the four sending services: Yclas (default), Elastic Email, Mailgun and SMTP" %}
 
 | Option | When to use it |
 | --- | --- |
 | **Yclas (default)** | Nothing to set up: Yclas sends your emails for you. Fine to start with. Test emails and [newsletters](/how-to-send-the-newsletter/) aren't available with it. |
 | **Elastic Email** | You have an [Elastic Email](/configure-elasticemail-yclas/) account. |
-| **Mailgun** | You have a [Mailgun](/mailgun/) account. |
+| **Mailgun** | You have a [Mailgun](/mailgun/) account. Newsletters can't be sent through it from the admin panel. |
 | **SMTP** | Any mail server: Google Workspace, Microsoft 365, Zoho, your domain host, or an email-sending service. See [Send email through SMTP](/smtp-configuration/). |
 
 With Elastic Email or Mailgun, add your key on the integration page first (**Open configuration** takes you there),
@@ -39,7 +39,8 @@ member replies, the reply goes to the "From" address of the email template, whic
 With your own service, emails are sent from your **Sender email** address. Members see your own address, and
 you can check what was delivered in your provider's logs. You also get:
 
-- the [newsletter](/how-to-send-the-newsletter/) tool,
+- the [newsletter](/how-to-send-the-newsletter/) tool and [automated
+  emails](/how-to-send-the-newsletter/#automated-emails) (not with Mailgun),
 - **Send a test email**, at the top of the page,
 - file attachments on the contact form.
 
@@ -48,8 +49,9 @@ until you do.
 
 ## Check that sending works
 
-When you save your own service, Yclas immediately sends a test email to your **Sender email** and tells you whether
-it was sent. You can send another at any time with **Send a test email** at the top of the page.
+When you choose your own service or change its details, Yclas immediately sends a test email to your **Sender
+email** and tells you whether it was sent. You can send another at any time with **Send a test email** at the top
+of the page.
 
 "Email succesfully sent." means your provider accepted the email. If it doesn't arrive, look in your spam folder and
 in your provider's activity log. With Elastic Email the message can appear even when Elastic Email later rejects the
@@ -64,7 +66,7 @@ email, so its log is the only place to see what happened.
 | **Sender email** | The address your emails come from when you use your own service, and where test emails and some notices for you are sent, such as new business accounts to approve. Use an address on your own domain, such as `hello@yourdomain.com`. |
 | **Contact form email** | Where messages from your contact page go. If it's empty, they go to the **Sender email**. |
 | **Moderation email** | Gets an email each time a listing is waiting for your approval. Leave it empty if you check the [Moderation](/how-ads-moderation-works/) page yourself. |
-| **New listing alerts** | Sends an email each time someone posts a listing. It goes to every active administrator and moderator who receives emails, not to the **Sender email**. |
+| **New listing alerts** | Sends an email each time someone posts a listing. It goes to every active administrator and moderator who receives emails, not to the **Sender email**. New forum replies do go to the **Sender email**. |
 
 New sites start with your site's name as the **Sender name**: the name you chose when you created the site, or one
 made from your web address, such as *Sunny Cars* for `sunny-cars.yclas.com`. Changing your **Site name** in
@@ -83,17 +85,19 @@ Email or Mailgun, or the mailbox you sign in to with SMTP. Otherwise emails are 
 ## Email digest
 
 The **Email digest** card sends your members a regular round-up of new listings. Switch on **Send the digest**,
-choose **All new listings** or **Featured listings only** and how many to include, and click **Save digest**. See
-[Email digest](/email-digest/).
+choose **All new listings** or **Featured listings only** and how many to include, add **Community updates** if you
+like, and click **Save digest**. See [Email digest](/email-digest/).
 
-## Templates and newsletters
+## Templates, newsletters and announcements
 
-The last two cards are shortcuts:
+The last cards are shortcuts:
 
 - **Email templates** shows how many templates your site's language has and opens them for editing. If a language has
-  none yet, **Copy templates to…** creates a copy you can translate. See [Email templates](/automatic-emails-sent-to-users/).
-- **Newsletters** shows how many members are subscribed and opens the newsletter tool, once you use your own sending
-  service. See [Newsletters and subscribers](/how-to-send-the-newsletter/).
+  none yet, **Copy templates to…** creates a copy you can translate. In a template, **Save and send me a test**
+  shows you how it looks in your inbox. See [Email templates](/automatic-emails-sent-to-users/).
+- **Newsletters** shows how many members are subscribed and opens the newsletter tool (**Write a newsletter**) and
+  **Automated emails**, once you use your own sending service. See [Newsletters and
+  subscribers](/how-to-send-the-newsletter/).
 
 ## Related guides
 

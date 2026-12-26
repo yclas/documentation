@@ -6,7 +6,7 @@ section: integrations
 order: 140
 permalink: /listing-feeds/
 keywords: listing feeds, product feed, feed, xml feed, google shopping, google merchant center, merchant center, shopping ads, free listings, scheduled fetch, data source, job feed, indeed, indeed feed, indeed xml, jooble, adzuna, talent.com, careerjet, jora, job boards, job aggregators, google for jobs, jobposting, google vehicle ads, vehicle listing ads, store code, google business profile, meta, facebook, instagram, automotive catalog, automotive inventory ads, commerce manager, catalog, catalogue, car ads, make new addresses, regenerate feed
-updated: 2026-11-02
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -62,7 +62,9 @@ pick its categories and save its settings. See [Troubleshooting](#troubleshootin
 | **Categories** | The categories the feed sends, with their subcategories. None selected: every category (for the job feed, every listing with a job field such as contract type or salary). |
 | **Condition when a listing doesn't say** | Google Merchant Center only. **Used** or **New**, for listings without a condition field. It starts as **Used**, because Google treats a product without a condition as new. |
 | **Google product category** | Google Merchant Center only, optional. The number or name from Google's product taxonomy that fits most of your listings, for example 916 for cars or 2271 for dresses. It applies to the whole feed. |
-| **Store code** | Google vehicle ads only. The store code of your dealership in Google Business Profile, linked to Merchant Center. Every vehicle in the feed is shown at this store. |
+| **Store code** | Google vehicle ads only. The store code of your dealership in Google Business Profile, linked to Merchant Center. Vehicles are shown at this store, unless their dealer has a code of their own. |
+| **Dealers' own store codes** | Google vehicle ads only. One line per dealer: their account email, a comma, then their store code. |
+| **Sellers without a code** | Google vehicle ads only. **Use the store code above** or **Leave their vehicles out**. |
 
 ## The feed address and its pages
 
@@ -146,7 +148,7 @@ the salary (only when the listing has a salary and your prices have a currency),
 hybrid, and the expiry date.
 
 The job feed needs job fields, such as contract type or salary, or the categories your jobs are in. Add the jobs field
-template in **Listings › Custom Fields** (see [Property and jobs packs](/property-and-jobs-packs/#the-job-fields)), or
+template in **Listings › Custom fields** (see [Property and jobs packs](/property-and-jobs-packs/#the-job-fields)), or
 pick your job categories on the card.
 
 ### Google for Jobs
@@ -169,13 +171,13 @@ to Google for the vehicle ads programme; it decides who gets in, and you pay Goo
 3. In Merchant Center, add the feed address as a vehicle feed with a scheduled fetch, one per page.
 {: .steps}
 
-The feed has one store code, so every vehicle is shown at that one dealership. It suits a site that is one dealer,
-not a marketplace with many dealers.
+One store code is enough for a site that is one dealer. On a marketplace with many dealers, give each dealer their own:
+see [Google vehicle ads for many dealers](/dealer-stock-import/#google-vehicle-ads-for-many-dealers).
 {: .note}
 
 The vehicle feeds read your own vehicle fields: make, model, year, mileage, VIN, body type, fuel, transmission,
 colour and condition, whatever you call them. They need a public make field: add the vehicle fields from
-**Listings › Custom Fields** › **Add vehicle catalogue** (see [Vehicle data](/vehicle-data/)). Body type, fuel and new
+**Listings › Custom fields** › **Add vehicle catalogue** (see [Vehicle data](/vehicle-data/)). Body type, fuel and new
 or used are matched to the services' fixed lists from your own words in the main languages; a body type it doesn't
 recognise goes out as "other".
 
@@ -200,7 +202,7 @@ and Facebook page for vehicle ads.
 
 | What you see | What to do |
 | --- | --- |
-| *Your site has no public make field.* | Add the vehicle fields (**Listings › Custom Fields** › **Add vehicle catalogue**), or make your make field public. |
+| *Your site has no public make field.* | Add the vehicle fields (**Listings › Custom fields** › **Add vehicle catalogue**), or make your make field public. |
 | *Your site has no job fields (such as contract type or salary).* | Add the jobs field template, or pick the categories your job offers are in and save. |
 | *Prices are turned off on your site…* | The product and vehicle feeds need prices. Turn prices on for listings, or use another feed. |
 | *Your prices have no currency code…* | Pick a number format with a currency in **Settings › General**. Until then these feeds leave out every listing. |

@@ -4,8 +4,8 @@ description: Follow your revenue, find any payment, confirm bank transfers, reco
 section: payments
 order: 110
 permalink: /how-to-manage-orders/
-keywords: orders, order, payments, revenue, invoice, pdf invoice, download invoice, transactions, mark as paid, unpaid, refund, refunded, cancel order, paid, status, sales, report, earnings, payment method, income, boost, renew listing, urgent, highlight, spotlight, included, cart, cart order, service fee, sponsored, banner order, record payment, manual payment, payment methods, bank transfer, cash, ccp, baridimob, mobile money, other payment, pending confirmation, add a payment by hand
-updated: 2026-11-21
+keywords: orders, order, payments, revenue, invoice, pdf invoice, download invoice, transactions, mark as paid, unpaid, refund, refunded, cancel order, paid, status, sales, report, earnings, payment method, income, boost, renew listing, urgent, highlight, spotlight, included, cart, cart order, service fee, sponsored, banner order, record payment, manual payment, payment methods, bank transfer, cash, ccp, baridimob, mobile money, other payment, pending confirmation, add a payment by hand, payment arrived after auction closed, late payment
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -17,14 +17,15 @@ offline payments and sort out problems.
 
 | Product | Created when |
 | --- | --- |
-| **Featured ad** | A member features a listing. See [Featured listings](/how-to-create-featured-plan/). |
-| **Top up ad** | A member brings a listing to the top. |
+| **Featured listing** | A member features a listing. See [Featured listings](/how-to-create-featured-plan/). |
+| **Bring to top** | A member brings a listing to the top. |
 | **Boost** | A member buys a boost package. See [Boosts](/boosts/). |
 | **Renew listing** | A member pays to renew a listing. See [Paid renewal](/make-money/#paid-renewal). |
 | **Urgent or Highlight** | A member buys the Urgent label or Highlight for a listing. See [Urgent and Highlight](/boosts/#urgent-and-highlight). |
 | **Home page spotlight** | A member buys a place in the home page spotlight. See [Home page spotlight](/boosts/#home-page-spotlight). |
 | **Sponsored in search results** | A member pays for a sponsored place at the top of a category. See [Sponsored in search results](/boosts/#sponsored-in-search-results). |
 | **Banner** | An advertiser buys a banner on your site. See [Sell banners to advertisers](/how-to-add-banner/#sell-banners-to-advertisers). |
+| **Quote request** | On a [business directory](/directory-mode/#free-or-paid), a business pays for a visitor's quote request. |
 | **Post in paid category** | A member posts in a category with a price. See [Pay to post](/pay-to-post/). |
 | A plan's name | A member buys a [membership plan](/membership-plans/), or a plan renews. |
 | **Add money** | A member tops up their [eWallet](/ewallet/). |
@@ -92,7 +93,7 @@ Persian, Urdu, Chinese, Japanese, Korean, Thai or Indian languages, which keep *
 | --- | --- |
 | **Unpaid** | The member reached the checkout but hasn't paid (yet). |
 | **Paid** | Payment received and the product applied. |
-| **Pending confirmation** | The member came back from Stripe and Yclas is waiting for Stripe's webhook to confirm the payment. A payment you [recorded](#record-a-payment-you-received) as **Pending** also shows here. |
+| **Pending confirmation** | The member came back from Stripe and Yclas is waiting for Stripe's webhook to confirm the payment. A payment you [recorded](#record-a-payment-you-received) as **Pending** also shows here, and so does a [late payment](#a-payment-that-arrives-too-late) for an offer or auction. |
 | **Refused** | The payment was declined. |
 | **Refunded** | The money was given back. |
 
@@ -110,6 +111,12 @@ For bank transfers, cash or any payment you received outside the site:
 The order becomes **Paid**, with the method you chose (or *Cash* when you have no payment methods set up), and the
 product is applied at once: the listing is featured, moved to the top or published, the plan starts or the wallet is
 topped up. See [Bank transfer and cash](/offline-payments/).
+
+### A payment that arrives too late
+
+If a buyer's payment arrives after its [offer](/make-an-offer/) or [auction](/auctions/) has closed, the order waits in
+**Pending confirmation** for you to decide. Click **Mark as paid** in its menu to complete the sale, or refund the buyer in
+your payment account.
 
 ## Record a payment you received
 
@@ -155,17 +162,17 @@ saved as *Cash*.
 
 ## Edit an order
 
-Click **Edit** in the order's menu to change its details, such as the amount, description, payment method, pay date
-or transaction ID. Use it to correct records, for example after a partial refund made in your payment provider.
+Click **Edit** in the order's menu to change its **Description** or its shipping details (the tracking code and the
+shipping company).
 
-Editing an order only changes the record. Setting the status to paid here doesn't feature, publish or activate
-anything; use **Mark as paid** for that.
-{: .warning}
+The amount, status, payment method and dates can't be edited, so your records always match what was paid. To change an
+order's status, use **Mark as paid** or refund it.
+{: .note}
 
 ## Refunds and cancellations
 
 You can refund what members paid you (featured listings, bring to top, pay to post, boosts, renewals, Urgent,
-Highlight, the spotlight and membership plans) from the order's menu:
+Highlight, the spotlight, sponsored places, banners and membership plans) from the order's menu:
 
 1. Find the order in the **Paid** tab.
 2. Open its menu (the three dots) and click **Refund order** or **Mark as refunded**, then confirm.
@@ -174,13 +181,14 @@ Highlight, the spotlight and membership plans) from the order's menu:
 | You see | When | What happens |
 | --- | --- | --- |
 | **Refund order** | The member paid by card through Stripe. | Stripe sends the money back to the member. |
+| **Refund order** | The member paid from their [eWallet](/ewallet/). | The credit goes back to their wallet. |
 | **Mark as refunded** | Any other payment method (PayPal, bank transfer, cash…). | The order is marked refunded. Send the money back yourself in your PayPal or other account. |
 
 Either way the order becomes **Refunded**, and what it gave is taken back:
 
 - a featured listing stops being featured;
 - a boost's remaining moves to the top stop, and the featured days it added are taken off;
-- an Urgent label, a Highlight or a spotlight place ends at once;
+- an Urgent label, a Highlight, a spotlight place or a sponsored place ends at once;
 - a membership plan ends.
 
 Each refund you make is recorded in the [Audit log](/admin-support-tools/#audit-log).
@@ -196,15 +204,35 @@ Sellers can also refund a sale themselves through a [return](/returns/), and you
 [dispute](/disputes/).
 
 eWallet top-ups (**Add money**) can't be refunded here, because the credit may already have been spent. For a
-partial refund, refund it in your payment provider's dashboard and use **Edit** to correct the amount.
+partial refund, refund it in your payment provider's dashboard and note it in the order's **Description** with **Edit**:
+the amount on the order stays what the member paid.
 
-Sales between members are refunded differently. With the
-[Stripe escrow flow](/stripe/#hold-the-money-until-the-buyer-has-the-item-stripe-escrow), sale orders get extra
-actions in their menu:
+### Sales between members
 
-- **Mark as received** pays the seller, as if the buyer had confirmed delivery.
-- **Cancel order** cancels an order that hasn't been paid out to the seller.
-- **Refund order** gives a cancelled order's money back to the buyer through Stripe.
+Sale orders get extra actions in their menu when you
+[hold payments until delivery](/stripe/#hold-the-money-until-the-buyer-has-the-item-stripe-escrow), or when
+[you collected the payment](/transactions-and-withdrawals/#when-you-use-it) for the seller:
+
+| Action | When you see it | What it does |
+| --- | --- | --- |
+| **Mark as received** | The sale is paid, and not yet received or cancelled. | Pays the seller, as if the buyer had confirmed delivery. |
+| **Cancel order** | A **Buy product** sale that isn't shipped, received or cancelled. | Cancels the sale, takes the money back from the seller and emails both. |
+| **Refund order** | The order is cancelled, or it's a paid sale you collected for a seller. | Gives the money back to the buyer. |
+
+**Cancel order** doesn't refund a buyer who paid by card. Click **Refund order** afterwards to send the money back. When the
+buyer or seller cancels, or an order is cancelled because it never shipped, you get an email asking you to refund the
+buyer.
+{: .important}
+
+- **Paid by card through Stripe**: **Refund order** sends the money back to the buyer's card.
+- **Paid from the eWallet**: cancelling the sale returns the credit to the buyer's wallet at once.
+- **A sale you collected another way** (PayPal, bank transfer…): the order is marked refunded and comes off the seller's
+  balance. You send the money back yourself.
+- **Offers and auctions** can't be cancelled here. If the seller was paid through Stripe Connect, refund the payment in
+  your Stripe Dashboard.
+
+If you do neither, the seller is paid at the moment of the sale and these actions don't show. Use a [return](/returns/), or
+refund the payment in the account it was paid to.
 
 A [shopping cart](/shopping-cart/) paid in one payment creates one **Buy product** order and one **Application Fee**
 order per item. These actions work item by item: refunding one item gives back only that item's share of the

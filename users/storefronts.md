@@ -6,8 +6,8 @@ section: users
 order: 640
 permalink: /storefronts/
 keywords: storefront, storefronts, store, stores, shop, seller shop, seller page, vendor, vendor page, vendor directory, seller directory, stores directory, list of stores, all stores, store logo, store banner, shipping policy, returns policy, multi-vendor, store rating, seller rating, vacation mode, holiday mode, away, pause store, close store temporarily, follow, follow store, followers, stores I follow, store team, staff, team members, editor, manager, invite helper
-updated: 2026-10-22
-plans: Marketplace plan
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan), and the free trial
 ---
 
 On a multi-seller marketplace, regular sellers want a place of their own: a page with their name and logo that they
@@ -15,7 +15,7 @@ can share, where buyers browse only their items. With storefronts, each seller c
 The **stores directory** at `/stores` then lists every store on your site, so buyers can find sellers as well as
 items.
 
-Storefronts are part of the **Marketplace** plan and work with the **Nova** theme.
+Storefronts are included in the **All-in** plan and in the free trial, and work with the **Nova** theme.
 {: .note}
 
 ## Switch storefronts on
@@ -27,7 +27,7 @@ Storefronts are off until you switch them on:
 3. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
-The switch only shows on the Marketplace plan with the Nova theme. If it says *Set by Yclas support for your site*,
+The switch only shows with the Nova theme, when your plan includes storefronts. If it says *Set by Yclas support for your site*,
 ask us through **Support** to change it.
 
 Three extras sit under it in **Business sellers**. Each is off until you switch it on, and works only while

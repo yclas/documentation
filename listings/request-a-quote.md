@@ -5,7 +5,7 @@ section: listings
 order: 620
 permalink: /request-a-quote/
 keywords: quote, quotes, request a quote, ask for a quote, get a quote, price on request, ask for a price, no price, POA, custom price, estimate, quotation, bulk order, quantity, budget, services, B2B, accept quote, pay quote, quote timer, quote expiry, vacation mode, ask for a price, listings with no price, buyers ask price
-updated: 2026-10-22
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -49,14 +49,14 @@ In the conversation, the seller sees the request and a form:
   buyer answers, they can change it with **Update the quote** or **Withdraw** it;
 - or **Decline** the request.
 
-## Accept and pay
+## Accept the price and pay
 
 The buyer sees **Quoted price** with the delivery time and note, and can **Accept** it, **Decline** it or
 **Withdraw** their request.
 
 | The listing can be paid online | The listing can't be paid online |
 | --- | --- |
-| After accepting, the buyer gets **Pay … now** and has 48 hours to pay the quoted price through your site's checkout. | The quote is accepted with no deadline, and they agree on payment in the conversation. |
+| After accepting, the buyer gets **Pay … now** and has 48 hours to pay the quoted price through your site's checkout. | The quote is accepted with no deadline, and they agree on payment in the conversation. If the deal falls through, they can click **Cancel quote**. |
 
 "Paid online" means your site has a way to pay sellers ([Buy Now](/pay-directly-from-ad/) with Stripe Connect, PayPal
 or Escrow.com, and the seller has set it up), the listing is published and, with [stock control](/stock-control/), in

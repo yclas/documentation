@@ -7,7 +7,7 @@ permalink: /configure-elasticemail-yclas/
 redirect_from:
   - /configure-elasticemail-open-classifieds/
 keywords: elastic email, elasticemail, api key, email service, contact list, newsletter list, send email
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -30,11 +30,11 @@ there.
 ## Connect Elastic Email
 
 1. In the admin panel, go to **Add-ons** and open **Elastic Email** (it's on the **Email** tab).
-2. Paste your key into **API Key**.
-3. Optional: in **List name to subscribe users after register**, type the name of an Elastic Email contact list,
+2. Paste your key into **API key**.
+3. Optional: in **Mailing list**, type the name of an Elastic Email contact list,
    exactly as it is in Elastic Email.
 4. Click **Save**.
-5. Open **Email** in the sidebar. Under **Email Service**, choose **Elastic Email**.
+5. Open **Email** in the sidebar. Under **Email service**, choose **Elastic Email**.
 6. Under **Addresses**, set **Sender email** to an address on the domain you verified in Elastic Email.
 7. Click **Save changes**.
 {: .steps}
@@ -44,8 +44,8 @@ Elastic Email's activity log.
 
 | Setting | What it does |
 | --- | --- |
-| **API Key** | Lets your site send through your Elastic Email account. |
-| **List name to subscribe users after register** | Each new member is added to this contact list when they register, and removed when they unsubscribe or stop receiving emails in their profile. Leave it empty to keep Elastic Email for sending only. |
+| **API key** | Lets your site send through your Elastic Email account. |
+| **Mailing list** | Each new member is added to this contact list when they register, and removed when they unsubscribe or stop receiving emails in their profile. Leave it empty to keep Elastic Email for sending only. |
 
 ## Check the activity log, not the panel
 
@@ -65,8 +65,8 @@ Common reasons emails are refused:
 
 ## Stop using Elastic Email
 
-Open **Email**, choose another **Email Service** and click **Save changes**. Your key stays on the integration page in case
-you switch back; clear the **API Key** field and save to remove it.
+Open **Email**, choose another **Email service** and click **Save changes**. Your key stays on the integration page
+in case you switch back; clear the **API key** field and save to remove it.
 
 ## Related guides
 

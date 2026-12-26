@@ -5,7 +5,7 @@ section: payments
 order: 180
 permalink: /sell-event-tickets-online/
 keywords: events, event, tickets, ticketing, sell tickets, event date, eventdate, calendar, concerts, workshops, classes, courses, sold out, stock, recurring event, repeating event, weekly event, monthly event, repeats, repeats until, add to calendar, ics, ical, google calendar, outlook calendar
-updated: 2026-10-27
+updated: 2026-12-26
 ---
 
 Your marketplace can work as a simple ticket shop for concerts, workshops, classes or tours. Organisers post a
@@ -15,11 +15,11 @@ category pages and search results by itself.
 
 ## Set it up
 
-1. Go to **Listings › Custom Fields** and create a field with the **Name** `eventdate` (exactly this, in lower case),
+1. Go to **Listings › Custom fields** and create a field with the **Name** `eventdate` (exactly this, in lower case),
    the **Type** **Date** and a **Label** such as *Event date*. Choose the categories it applies to, or none for all.
 2. Switch on Buy Now with a method that pays organisers: Stripe Connect, PayPal's **Buy Now button** or the eWallet.
    See [Let members sell with Buy Now](/pay-directly-from-ad/).
-3. Go to **Settings › Payments**, switch on **Stock Control** under **Pay to post** and click **Save changes**.
+3. Go to **Settings › Payments**, switch on **Stock control** under **Pay to post** and click **Save changes**.
    Organisers can then set the number of tickets in **In Stock**. See [Stock control](/stock-control/).
 {: .steps}
 
@@ -32,7 +32,7 @@ As soon as an `eventdate` field exists on your site:
 
 - **Past events are hidden.** Listings whose event date has passed no longer appear in category pages and search
   results. Listings with no event date aren't affected.
-- **Sort by date.** In **Listings › Settings › Listing pages**, set **Sort Listings** to **Event date** to list the
+- **Sort by date.** In **Listings › Listing settings › Listing pages**, set **Default sort order** to **Event date** to list the
   soonest events first. With this sort, only listings that have an event date are shown.
 - **Calendar.** A calendar of upcoming events is available at `/calendar.html` on your site. Add it to your
   [menu](/modify-top-menu/) so visitors can find it. [Repeating events](#repeating-events) show on each of their
@@ -53,7 +53,7 @@ Two fields make an event repeat:
 The fields are part of the [business directory](/directory-mode/) fields:
 
 - **New directory sites** that have the event date field get them.
-- **Other sites**: go to **Listings › Custom Fields** and use the **Directory** template under **Start from a template**. It
+- **Other sites**: go to **Listings › Custom fields** and use the **Directory** template under **Start from a template**. It
   adds the directory fields you don't have yet, including these two, and leaves the ones you have as they are.
   Delete any you don't want.
 

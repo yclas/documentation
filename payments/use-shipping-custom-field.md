@@ -5,7 +5,7 @@ section: payments
 order: 190
 permalink: /use-shipping-custom-field/
 keywords: shipping, shipping cost, delivery, postage, pickup, collection, customer pickup, local pickup, shipping_pickup, checkout total, combined shipping, shipping profile
-updated: 2026-10-22
+updated: 2026-12-26
 ---
 
 When members sell with [Buy Now](/pay-directly-from-ad/), sellers usually need to charge for delivery. Two
@@ -14,7 +14,7 @@ lets the buyer choose to collect the item for free instead.
 
 ## Add a shipping cost
 
-1. Go to **Listings › Custom Fields** and create a field.
+1. Go to **Listings › Custom fields** and create a field.
 2. Enter `shipping` as the **Name** (exactly this, in lower case) and choose **Money** or **Decimal number** as the
    **Type**.
 3. Give it a clear **Label**, such as *Shipping cost*, and choose the categories it applies to (or none for all).
@@ -30,7 +30,7 @@ Shipping is charged once per order, whatever the quantity. A buyer who orders th
 
 ## Offer pickup
 
-1. Create another field in **Listings › Custom Fields**.
+1. Create another field in **Listings › Custom fields**.
 2. Enter `shipping_pickup` as the **Name** and choose **Checkbox** as the **Type**, with a label such as
    *Pickup available*.
 3. Click **Create field**.

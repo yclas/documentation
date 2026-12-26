@@ -5,7 +5,7 @@ section: tools
 order: 10
 permalink: /tools-overview/
 keywords: tools, sitemap, cache, import, csv, move your site, migrate, export, export everything, backup, scheduled jobs, cron, crontab, maintenance, paste text, google places, property feed
-updated: 2026-10-22
+updated: 2026-12-26
 ---
 
 The **Tools** page collects the housekeeping jobs of your marketplace on one screen. Open it from the sidebar of the
@@ -35,8 +35,9 @@ Read more in [Cache](/modify-cache-time/) and [My changes don't show up](/change
 ## Move your site to Yclas
 
 Brings listings and members in from a CSV file, Osclass, Flynax, LaraClassifier, a WordPress classifieds plugin or
-another Yclas site. It can also turn pasted text (posts from a Facebook group or WhatsApp chat) into listings, add
-businesses from a Google Places search, and, with the property pack, import a property feed. Click **Start**, choose where you're moving from, upload the file, check a preview and run the
+another Yclas site. It can also turn pasted text (posts from a Facebook group or WhatsApp chat) into listings, import an
+XML or JSON feed, add businesses from open data or a Google Places search on a directory, and, with the property pack,
+import a property feed. Click **Start**, choose where you're moving from, upload the file, check a preview and run the
 import. The card shows your last import, and the page lets you undo it for a week.
 
 The **Import a country's locations** link under the card opens the import page for categories and locations; to load
@@ -45,13 +46,14 @@ a whole country's locations, use **Listings › Locations** instead. See
 
 Read more in [Move your site to Yclas](/how-to-migrate-osclass-to-yclas/), [Import listings from a CSV file](/how-to-import-ads/)
 and [Import users from a CSV file](/how-to-import-users/), [Add businesses from open data](/import-businesses-open-data/),
-[Import businesses from Google](/import-businesses-from-google/)
+[Import businesses from Google](/import-businesses-from-google/), [Import from a feed](/import-listing-feed/)
 and [Import from a property feed](/property-pack/#import-from-a-property-feed).
 
 ## Export everything
 
-**Build the export** makes one ZIP of your listings, users, categories, locations, custom fields, pages and blog
-posts, plus photos, to download. It never includes passwords or secrets.
+**Build the export** makes one ZIP of your listings, users, orders, categories, locations, custom fields, pages and
+blog posts, with a list of links to every photo. You can build one a month. It never includes passwords or secrets. The
+same page has **Download all photos**, which saves the photos themselves to a folder on your computer.
 
 Read more in [Back up, export or close your site](/export-site/#export-everything).
 
@@ -70,8 +72,8 @@ A few things people look for under Tools live elsewhere:
 | You want to… | Go to |
 | --- | --- |
 | Import categories or locations | **Listings › Categories** or **Listings › Locations** — see [Import categories and locations](/use-import-tool-categories-locations/). |
-| Export your users or listings to a spreadsheet | **Users › Export CSV** or **Listings › All listings › Export CSV** — see [Export users](/how-to-export-users/). |
-| Export your newsletter subscribers | **Subscribers › Export CSV**. |
+| Export your users or listings to a spreadsheet | **Users › Users › More › Export CSV** or **Listings › All listings › Export CSV** — see [Export users](/how-to-export-users/). |
+| Export your newsletter subscribers | **Users › Subscribers › Export CSV**. |
 | See your traffic | **Analytics** — see [Analytics](/useful-statistics-about-your-advertisements/). |
 
 ## Related guides

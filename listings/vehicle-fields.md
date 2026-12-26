@@ -6,7 +6,7 @@ section: listings
 order: 1121
 permalink: /vehicle-fields/
 keywords: vehicle fields, switch on the vehicle pack, vehicle pack fields, field map, which field, make field, model field, brand field, two make fields, not a vehicle field, vehicle types, motorcycles, motorbikes, boats, yachts, rv, caravan, motorhome, campervan, trucks, commercial vehicles, lorries, powersports, atv, utv, snowmobile, jet ski, pwc, engine hours, length, hull, sleeps, axles, gross vehicle weight, title status, salvage, rebuilt, rego, roadworthy, rwc, written off, number of keys, gcc specs, regional specs, export, steering side, left-hand drive, right-hand drive, warranty, seats, cylinders, drivetrain, electric vehicles, ev, range, battery, battery health, charging, plug-in hybrid
-updated: 2026-11-17
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -28,7 +28,7 @@ open it.
 
 1. Go to **Settings › General** and open **Listing types**.
 2. Under **Vehicles pack**, click **Check your fields first, then switch on →** (with the pack already on, the link is
-   **Your vehicle fields →**).
+   **Your vehicle fields →**). You can also open the page from the **Vehicles** group in **Solutions**.
 3. Check **Your fields** (see below), change what's wrong and click **Save choices and update the preview**.
 4. Under **Details your site has no field for**, tick the fields you want sellers to fill in, if any.
 5. Check **What your live listings get**, then click **Switch on the vehicle pack**.
@@ -36,7 +36,8 @@ open it.
 
 **Switch on the vehicle pack** saves your choices, adds only the fields you ticked, and switches the pack on. You can
 switch it off on the same page (**Switch off**) or in **Settings** at any time. Switching off hides the pack's
-features; your fields, listings and choices stay as they are.
+features; your fields, listings and choices stay as they are. With the pack already on, **Save and add the ticked
+fields** adds the fields you ticked.
 
 If the page says *The vehicle pack is set by Yclas support for your site.*, our support team has set the switch for
 you: write to us to change it. You can still save your field choices.
@@ -46,9 +47,9 @@ you: write to us to change it. You can still save your field choices.
 
 Every custom field of your site is listed with:
 
-- **Holds now**: the vehicle detail the pack reads from it today (for example *Make* or *Mileage*), or **Not used**.
-- A warning such as *Looks like a second Make field. The pack reads make.* when two fields seem to hold the same
-  thing.
+- **Used as**: the vehicle detail the pack reads from it today (for example *Make* or *Mileage*), or *Not a vehicle
+  field*. When two fields seem to hold the same thing, one says **Not used**, with a note such as *Looks like a second
+  make field. The pack reads Make.*
 - **Your choice**: **Automatic** (the pack decides from the field's name), **Not a vehicle field**, or the detail it
   holds (**Make**, **Model**, **Year**, **Mileage**, **Fuel**, **Engine hours**, **VIN**, **Title status** and so on).
 
@@ -136,6 +137,9 @@ start.
 The electric vehicle fields only appear on the posting form once the seller picks an electric or plug-in hybrid fuel,
 and only show in the key specs of electric and plug-in hybrid listings. A plain hybrid doesn't count. Range is in km,
 or miles on a site that uses imperial measurements. Battery health is what the seller states; Yclas doesn't check it.
+
+For service history, previous owners and accidents, add the optional
+[condition and history](/vehicles-pack/#condition-and-history) fields.
 
 ## Related guides
 

@@ -5,7 +5,7 @@ section: growth
 order: 30
 permalink: /google-search-console/
 keywords: google search console, webmaster tools, bing, verify, verification, meta tag, submit sitemap, indexing, not on google, request indexing
-updated: 2026-11-02
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -35,7 +35,7 @@ often people click, and any problems Google runs into. Every marketplace should 
 
 The same page shows your sitemap address under **2. Submit your sitemap**, ready to copy.
 
-Already pasted the tag into **Design › Custom code** before this page existed? That still works: you can leave it
+Already pasted the tag into the **Custom code** page before this page existed? That still works: you can leave it
 there.
 {: .note}
 
@@ -71,8 +71,9 @@ searches. That's normal.
 ## Bing and other search engines
 
 Bing also powers results in DuckDuckGo, Yahoo and others. In [Bing Webmaster Tools](https://www.bing.com/webmasters)
-you can import your site straight from Google Search Console, or verify it with its meta tag in **Design › Custom
-code** (**Code in the page head**), and submit the same sitemap.
+you can import your site straight from Google Search Console, or verify it with its meta tag on the **Custom code**
+page (**Code in the page head**, see [Add code to the head and footer](/html-in-head-element/)), and submit the
+same sitemap.
 
 ## Related guides
 

@@ -7,8 +7,8 @@ permalink: /export-site/
 redirect_from:
   - /backup-classifieds-site/
   - /automatic-daily-backups/
-keywords: export everything, zip, json, delete trial, backup, backups, restore, export, export listings, export ads, listing export, exportación de anuncios, download, data, csv, excel, move, migrate, leave, close, close account, close my account, delete site, delete my site, delete account, remove account, cancel, cancel account, stop paying
-updated: 2026-10-20
+keywords: export everything, zip, json, photos.csv, download all photos, download my photos, orders csv, reviews, messages, delete trial, backup, backups, restore, export, export listings, export ads, listing export, exportación de anuncios, download, data, csv, excel, move, migrate, leave, close, close account, close my account, delete site, delete my site, delete account, remove account, cancel, cancel account, stop paying
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -32,12 +32,12 @@ Hosted sites don't have FTP or database access, so you can't take or restore a b
 
 ## Export everything
 
-**Export everything** downloads your whole marketplace in one ZIP file: to keep your own archive, or to take your data
+**Export everything** puts your marketplace's data in one ZIP file: to keep your own archive, or to take your data
 to another platform.
 
 1. In the admin panel, go to **Tools** and click **Build the export** in the **Export everything** card.
-2. Click **Build the export**. Yclas collects your data in the background and shows what it is doing; keep the page
-   open until it says your export is ready.
+2. On the page that opens, click **Build the export**. Yclas collects your data in the background and shows what it is
+   doing; keep the page open until it says your export is ready.
 3. Click **Download ZIP**.
 {: .steps}
 
@@ -50,20 +50,30 @@ The ZIP holds:
 | `categories.json`, `locations.json` | Your category and location trees. |
 | `fields.json` | How your listing and user custom fields are set up. |
 | `pages.json`, `blog.json` | Your pages and blog posts. |
-| `photos/` | The listings' photos (in a folder per listing) and members' profile photos. |
+| `orders.csv`, `order_lines.csv` | Your orders, and the items sold through the shopping cart. |
+| `photos.csv` | A link to every listing photo and profile photo. The photos themselves aren't in the ZIP: see [Download all photos](#download-all-photos). |
+| `auctions.csv`, `auction_bids.csv`, `messages.csv`, `reviews.csv` | Your auctions, bids, messages and reviews, if your site has any. |
+| `README.txt` | What each file holds. |
 
 JSON is a plain-text format that developers and most migration tools can read. The export never includes passwords,
 sign-in tokens, two-step login secrets or the keys of your payment and other integrations.
 
 - Only administrators can build and download the export.
-- The download link works for a day. After that, build a new one with **Build a new export**.
-- Photos stop at 500 MB in total; the listings and other data are always complete. If the limit is reached, the page
-  says so.
+- The download link works for a day, so save the file straight away.
+- You can build one export a month: **Build a new export** works again 30 days after the last one finished.
 - The ZIP is an archive for you, not a file to upload back: [Move your site to Yclas](/how-to-migrate-osclass-to-yclas/)
   reads CSV files and database exports.
 
 The ZIP contains your members' personal data. Store it somewhere safe and delete copies you no longer need.
 {: .warning}
+
+### Download all photos
+
+On the same page, click **Download all photos** to save every listing and profile photo to a folder on your computer, in
+its original size. It works in Chrome or Edge on a computer.
+
+Choose your Downloads folder when you're asked, and keep the page open. If the download stops, click the button again and it
+carries on where it left off.
 
 ## Export a spreadsheet
 
@@ -73,19 +83,19 @@ have chosen.
 
 | What | Where |
 | --- | --- |
-| Members (name, email, status, custom fields…) | **Users › Export CSV**. See [Export users](/how-to-export-users/). |
+| Members (name, email, status, custom fields…) | **Users › Users › More › Export CSV**. See [Export users](/how-to-export-users/). |
 | Listings (title, price, category, location, status and dates, by number) | **Listings › All listings › Export CSV**. |
-| Orders | **Orders › Export CSV**. |
-| Email subscribers | **Subscribers › Export CSV**. |
+| Orders | **Orders › Orders › Export CSV**. |
+| Email subscribers | **Users › Subscribers › Export CSV**. |
 | Coupons | **Settings › Coupons › Export CSV**. |
 
-For listings with their full text, photos and custom fields, use **Export everything** above. A developer can also
+For listings with their full text, photo links and custom fields, use **Export everything** above. A developer can also
 read every published listing through your site's [REST API](/api-documentation/), and your [RSS feeds](/rss-feeds/)
 list the newest listings, per category and location.
 
-Every plan includes the REST API. The Professional and Marketplace plans add [webhooks](/webhooks/), which send new
-listings, members and orders to another app as they happen, and the Marketplace plan adds the Full API with
-[API keys](/api-keys/). See [Compare plans](/compare-plans/#apis-webhooks-and-ai-assistants).
+The All-in plan also includes [webhooks](/webhooks/), which send new listings, members and orders to another app as they
+happen, and [API keys](/api-keys/) with their own permissions. See
+[Compare plans](/compare-plans/#apis-webhooks-and-ai-assistants).
 
 ## Pause a site instead of closing it
 

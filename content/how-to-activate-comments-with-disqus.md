@@ -7,7 +7,7 @@ permalink: /how-to-activate-comments-with-disqus/
 redirect_from:
   - /add-facebook-comments/
 keywords: comments, disqus, facebook comments, discussion, questions, blog comments, faq comments, listing comments, social
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -29,8 +29,8 @@ star ratings, see [Reviews and ratings](/review-system-works/).
 1. Create a free account at disqus.com and add your site there. Choose a **shortname** (Disqus also calls it your
    website name or site ID), for example *mymarketplace*.
 2. In your admin panel, go to **Add-ons** and open **Disqus**.
-3. Enter the shortname in the places you want comments: **Disqus for advertisements**, **Disqus for blog** and
-   **Disqus for FAQ**. You can use the same shortname in all three.
+3. Enter the shortname in the places you want comments: **Listing comments**, **Blog comments** and
+   **FAQ comments**. You can use the same shortname in all three.
 4. Click **Save**.
 {: .steps}
 
@@ -56,9 +56,9 @@ in. Moderate them from your Facebook app's comment moderation tools.
 
 | Where | Disqus | Facebook |
 | --- | --- | --- |
-| Listings | With **Disqus for advertisements** | With **Facebook comments** |
-| Blog posts | With **Disqus for blog** | With **Facebook comments** |
-| FAQ page and each question | With **Disqus for FAQ** | No |
+| Listings | With **Listing comments** | With **Facebook comments** |
+| Blog posts | With **Blog comments** | With **Facebook comments** |
+| FAQ page and each question | With **FAQ comments** | No |
 
 Comments only show on published listings and posts. The [blog](/how-to-create-a-blog/) and
 [FAQ](/create-frequent-asked-questions-faq/) must be switched on in **Add-ons** for their comments to appear.

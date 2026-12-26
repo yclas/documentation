@@ -5,7 +5,7 @@ section: users
 order: 40
 permalink: /verified-user/
 keywords: verified, badge, tick, trusted seller, verification, verification levels, verification tiers, ID verified, verified business, KYC, identity check, verifiedbadge, trust, shop, business, licensed, insured, licence, license, insurance, insurance certificate, professional licence, tradespeople, contractor
-updated: 2026-10-22
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -21,7 +21,7 @@ verifies them for you, at a level that matches the document (see [Verification l
 
 The badge is a [user custom field](/users-custom-fields/) with a special name. You create it once:
 
-1. Go to **Users** and click **User fields**.
+1. Go to **Settings › User fields**.
 2. Click **New field**.
 3. Enter `verifiedbadge` as the **Name** (exactly like that) and choose **Checkbox** as the **Type**.
 4. Give it a **Label**, for example "Verified seller". The label is what you'll see when you edit a member.
@@ -34,10 +34,10 @@ The badge is a [user custom field](/users-custom-fields/) with a special name. Y
 
 1. Go to **Users** and click **Edit** next to the member.
 2. Tick the box with your badge's label.
-3. Click **Submit**.
+3. Click **Save**.
 {: .steps}
 
-To take the badge away, untick the box and click **Submit**.
+To take the badge away, untick the box and click **Save**.
 
 ## Where the badge appears
 
@@ -93,7 +93,8 @@ Insured badges** on, sellers can send a professional licence or an insurance cer
 
 Sellers then see two more choices under **Get verified** on their **Trust & verification** page: **Professional
 licence** and **Insurance certificate**. You review them with the other
-[verification requests](/review-system-works/#verification-requests), in **Add-ons › Trust & safety**, where each
+[verification requests](/review-system-works/#verification-requests), in **Trust & safety › Verification requests**
+in the sidebar (it shows while one is waiting) or in **Add-ons › Trust & safety**, where each
 request shows the badge approving it gives.
 
 | Rule | Detail |

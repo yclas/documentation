@@ -5,16 +5,17 @@ section: listings
 order: 1110
 permalink: /property-and-jobs-packs/
 keywords: property, real estate, estate agent, homes, houses, flats, apartments, rent, rentals, for sale, floor plan, floor plans, mortgage, mortgage calculator, bedrooms, energy rating, jobs, job board, jobs website, vacancies, recruitment, employer, candidate, apply, apply with cv, cv, resume, résumé, job applications, job seekers, salary, remote
-updated: 2026-10-22
-plans: Available on all plans (viewings on Professional and Marketplace)
+updated: 2026-12-26
+plans: Available on all plans (viewings on the All-in plan, the older Professional and Marketplace plans, and the free trial)
 ---
 
 The property and jobs packs add what a property site or a job board needs on top of ordinary listings. The
 **Property pack** gives listings a full set of property fields, floor plans, viewings, agency pages and much more. The
 **Jobs pack** lets candidates apply to a job with their CV and gives employers a list of everyone who applied.
 
-Both packs are available on every plan; only the property pack's viewings need the Professional or Marketplace plan,
-as [bookings](/bookings/) do. The property pack works on every theme; the jobs pack works with the **Nova** theme.
+Both packs are available on every plan. The property pack's viewings come with [bookings](/bookings/), which are
+included in the All-in plan and the free trial. The property pack works on every theme; the jobs pack works with the
+**Nova** theme.
 {: .note}
 
 This article covers switching the packs on, the property fields and the jobs pack. Everything the property pack does
@@ -28,7 +29,7 @@ with its pack on.
 
 The quickest way to start is the pack's field template, which adds the fields and switches the pack on in one click:
 
-1. Go to **Listings › Custom Fields**.
+1. Go to **Listings › Custom fields**.
 2. Under **Start from a template**, click **Property pack** or **Jobs pack** and confirm.
 3. The new fields apply to every category. Open each one and limit it to the right categories.
 {: .steps}
@@ -37,7 +38,7 @@ To switch a pack on or off without adding fields, go to **Settings › General**
 **Property pack** or **Jobs pack**, then click **Save changes**. If a switch is greyed out with *Set by Yclas support
 for your site.*, ask us through [Support](/use-yclas-support-system/).
 
-The older **Real Estate** and **Jobs** templates are still there and haven't changed. The packs are the newer, fuller
+The older **Real estate** and **Jobs** templates are still there and haven't changed. The packs are the newer, fuller
 templates.
 {: .tip}
 
@@ -57,7 +58,7 @@ The **Property pack** template adds these fields, none of them required:
 | **Agency name** | Text, for estate agents. |
 
 The pack doesn't need these exact fields: it also recognises fields you created yourself, such as *Bedrooms*,
-*Habitaciones* or *Square feet*, and the older **Real Estate** template's fields.
+*Habitaciones* or *Square feet*, and the older **Real estate** template's fields.
 
 ### What the property pack adds
 
@@ -66,7 +67,8 @@ With the pack on, property listings get [floor plans](/property-pack/#floor-plan
 [agency pages](/property-pack/#agency-pages), [price per m² and the area average](/property-pack/#price-per-m-and-the-area-average),
 a [map search](/property-pack/#search-on-a-map), [compare](/property-pack/#compare-and-similar-properties),
 [landing pages](/property-pack/#landing-pages), [feed import](/property-pack/#import-from-a-property-feed) and a
-mortgage calculator. See [the property pack](/property-pack/) for each one and its settings.
+mortgage calculator. See [the property pack](/property-pack/) for each one and its settings, and
+[Run a property portal](/run-a-property-portal/) for agencies, new developments and charging listers.
 
 ## Jobs pack
 
@@ -103,7 +105,7 @@ A job board often has two sides: employers posting vacancies and people posting 
 sign-up wizard gets two categories for this, **Job offers** and **Job seekers**, in your site's language. Listings in
 the job seekers category never show the apply form.
 
-With the [AI page builder](/ai-page-builder/), the pack also adds a **Job search** section (contract and remote
+In the [AI Studio](/ai-page-builder/), the pack also adds a **Job search** section (contract and remote
 filters) and a **Post your CV** section that invites job seekers to post their profile.
 
 ## Emails

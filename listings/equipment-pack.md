@@ -6,15 +6,15 @@ section: listings
 order: 1140
 permalink: /equipment-pack/
 keywords: equipment pack, equipment, machinery, machines, machinery marketplace, used machinery, construction equipment, construction machinery, earthmoving, excavator, digger, tractor, farm machinery, agricultural machinery, forklift, material handling, industrial equipment, lab equipment, medical equipment, catering equipment, salon equipment, plant hire, equipment hire, equipment rental, tool hire, hire, hours, hour meter, operating hours, serial number, serial checked, inspection report, spec sheet, flyer, brochure, manual, service history, documents, pdf, finance, price on request, or best offer, obo, excl vat, incl vat, vat, currency, dealer, dealer stock, landing pages, make and model pages, similar equipment, key specs
-updated: 2026-10-22
-plans: Available on all plans (hire on Professional and Marketplace)
+updated: 2026-12-26
+plans: Available on all plans
 ---
 
 <div class="summary" markdown="1">
 - The equipment pack adds key specs, spec sheets, finance estimates, dealer pages, hire and make and model landing pages to machinery listings.
-- It's off on existing sites: click **Add equipment fields** in **Listings › Custom Fields**, or switch on **Equipment pack** in **Settings › General › Listing types**.
+- It's off on existing sites: click **Add equipment fields** in **Listings › Custom fields**, or switch on **Equipment pack** in **Settings › General › Listing types**.
 - It only changes listings with a make, model or hour reading filled in.
-- Equipment hire uses bookings, on the Professional and Marketplace plans.
+- Equipment hire uses bookings, included in the All-in plan and the free trial.
 </div>
 
 The equipment pack turns an ordinary classifieds site into a marketplace for machinery: diggers and tractors,
@@ -31,7 +31,7 @@ The pack works on every theme. Nova shows the most; older themes show the main p
 The pack is **off on existing sites**. It is on for new sites created as an **Equipment and machinery** marketplace
 in the sign-up wizard. There are two ways to switch it on:
 
-- **With the equipment fields.** Go to **Listings › Custom Fields** and find **Equipment and machinery**. Choose the
+- **With the equipment fields.** Go to **Listings › Custom fields** and find **Equipment and machinery**. Choose the
   **Kind of equipment** and click **Add equipment fields**. This adds the standard fields for that kind and switches
   the pack on.
 - **With the fields you already have.** Go to **Settings › General**, open **Listing types**, switch on
@@ -95,11 +95,11 @@ similar equipment first. Older themes already list every custom field, so they h
 The finance calculator, the **Equipment search** section for your pages and listings from a photo are Nova only. The
 price types and the **For hire** badge show on Nova and on themes that use the standard listing pages; the **Dealer**
 badge shows on the listing pages of Nova and the older built-in themes. With **Related listings** set to 0 in
-**Listings › Settings**, the spec sheet, flyer and documents links still show, on their own.
+**Listings › Listing settings**, the spec sheet, flyer and documents links still show, on their own.
 
 ## Equipment settings
 
-Once the pack is on, **Listings › Settings** has an **Equipment** section. Click **Save** when you're done.
+Once the pack is on, **Listings › Listing settings** has an **Equipment** section. Click **Save** when you're done.
 
 | Setting | What it does |
 | --- | --- |
@@ -141,7 +141,7 @@ Expensive machines need trust. The pack adds:
 - **Partner links.** **Get finance** and **Get a transport quote** link to the partners you set.
 - **Pay safely.** Where [Stripe escrow](/stripe/) holds payments until the buyer confirms delivery and the listing has
   **Buy now**, it says *Pay safely: your payment is held until you confirm you have received the item.* Stripe escrow
-  is on the Marketplace plan.
+  is included in the All-in plan.
 
 ## Price on request, or best offer and VAT
 
@@ -157,8 +157,8 @@ compare the plain numbers.
 
 ## Search by hours and year
 
-Search results can be filtered by the machine's hours and year, whatever your fields are called. If your plan includes
-the [AI page builder](/ai-page-builder/), add the **Equipment search** section to your pages. It has a make list taken
+Search results can be filtered by the machine's hours and year, whatever your fields are called. In
+[AI Studio](/ai-page-builder/) you can add the **Equipment search** section to your pages. It has a make list taken
 from your live listings, a model box that suggests that make's models, the machine type, year from and to, maximum
 hours, price, location and *within X km* when your site uses maps.
 
@@ -179,17 +179,13 @@ A **dealer** is a seller with an approved [business account](/business-sellers/)
 - **Leads.** With **Listing performance for sellers** on in **Settings › General**, the listing's **Performance**
   page sums up its calls, WhatsApp and Telegram clicks, quote requests and messages (Nova).
 
-Business accounts are on the Professional and Marketplace plans.
-{: .note}
-
 ## Equipment hire
 
-Many equipment sites hire machines out as well as selling them. Hire uses [bookings](/bookings/), which are on the
-Professional and Marketplace plans (they also work during the free trial, and sites on an older plan that's no longer
-sold keep them). After the trial, on the Starter plan,
-listings show no booking calendar, so machines can't be booked for hire.
+Many equipment sites hire machines out as well as selling them. Hire uses [bookings](/bookings/), which are
+included in the All-in plan and the free trial. On an older plan without bookings, listings show no booking calendar,
+so machines can't be booked for hire.
 
-1. Go to **Listings › Custom Fields** and find **Equipment and machinery**.
+1. Go to **Listings › Custom fields** and find **Equipment and machinery**.
 2. Tick **Also for hire** and choose the categories machines can be hired in.
 3. Click **Add equipment fields**. This switches bookings on for those categories and adds the **Delivery available**
    and **Delivery note** fields.
@@ -199,8 +195,8 @@ Sellers then make a listing bookable as usual. A bookable equipment listing show
 and its card, its price as *from 50 € / day*, with the weekly price when the seller sets a weekly discount, and
 *Delivery available* with the seller's delivery note. Delivery is information only: it isn't charged in the booking.
 
-New sites created as an equipment marketplace are asked *Selling, hiring or both?* in the sign-up wizard, and get hire
-categories and bookings set up to match.
+New sites created as an equipment marketplace are asked *Will people sell, rent out or both?* in the sign-up wizard,
+and get hire categories and bookings set up to match.
 {: .tip}
 
 ## Make and model landing pages

@@ -5,7 +5,7 @@ section: growth
 order: 60
 permalink: /rss-feeds/
 keywords: rss, feed, atom, xml, new listings feed, ifttt, zapier, automation, syndication, partner sites
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -41,8 +41,11 @@ it.
 
 ## How many listings a feed shows
 
-Go to **Listings › Settings › Listing pages** and set **Listings in RSS**, then click **Save changes**. A small number (10–20)
-is plenty for automations, which check the feed often.
+Go to **Listings › Listing settings › Listing pages** and set **Listings in the RSS feed**, then click
+**Save changes**. A small number (10–20) is plenty for automations, which check the feed often.
+
+The other way round works too: your blog can [import articles from other sites'
+feeds](/how-to-create-a-blog/#import-articles-from-other-sites).
 
 ## Ideas for using your feeds
 

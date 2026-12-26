@@ -5,22 +5,22 @@ section: users
 order: 636
 permalink: /team-leads/
 keywords: team leads, shared inbox, team inbox, leads team, assign lead, assigned to me, assignee, dealer, dealership, sales team, agency, real estate agency, agents, store team, editor, manager, my leads, unassigned
-updated: 2026-11-17
-plans: Marketplace plan (Leads and store teams together)
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan), and the free trial
 ---
 
 A dealer or an agency rarely works alone. With store teams, the people in a store's team also work the store's
 [Leads inbox](/leads/): they see its buyers, move leads along, add notes and assign each lead to one person. Each
 reminder goes to the person the lead is assigned to.
 
-Team leads need [Leads](/leads/) (Professional and Marketplace plans) and
-[store teams](/storefronts/#store-teams), which come with storefronts (Marketplace plan, Nova theme).
+Team leads need [Leads](/leads/) and [store teams](/storefronts/#store-teams), which come with storefronts and the Nova
+theme. All are included in the **All-in** plan.
 {: .note}
 
 ## Set it up
 
-1. Make sure **Leads for every seller** is ticked on the admin's **Leads** page (see [Leads inbox](/leads/)).
-2. Switch on **Store teams** in **Settings › General › Business sellers**.
+1. Make sure **Leads for every seller** is on in **Marketing › Leads** (see [Leads inbox](/leads/)).
+2. Switch on **Seller storefronts** and **Store teams** in **Settings › General › Business sellers**.
 3. The store owner invites helpers from their **My store** page, under **Team** (see
    [Store teams](/storefronts/#store-teams)).
 {: .steps}

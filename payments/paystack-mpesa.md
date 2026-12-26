@@ -6,7 +6,7 @@ section: payments
 order: 52
 permalink: /paystack-mpesa/
 keywords: paystack, m-pesa, mpesa, lipa na m-pesa, m-pesa express, stk push, safaricom, daraja, paybill, till number, buy goods, shortcode, passkey, consumer key, consumer secret, nigeria, ghana, kenya, south africa, naira, ngn, cedi, ghs, kes, shilling, zar, rand, ussd, mobile money, bank transfer, africa, african payments, webhook, sandbox, test key
-updated: 2026-11-02
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -68,7 +68,7 @@ money. Then they come back to your site.
 
 | Setting | What it does |
 | --- | --- |
-| **Secret Key** | The key that lets your site create payments in your Paystack account and check them. A test key (`sk_test_…`) takes test payments; a live key takes real ones. |
+| **Secret Key** | The key that lets your site create payments in your Paystack account and check them. A test key (`sk_test_…`) takes test payments; a live key takes real ones. Once saved it isn't shown again: leave the field blank to keep it, or tick **Remove the saved key** to delete it. |
 | **Webhook URL** | Read only. The address Paystack tells when a payment completes. Paste it into your Paystack dashboard. |
 
 **Why the webhook matters.** Some payments, such as bank transfers, finish after the buyer has left Paystack's page.
@@ -138,6 +138,9 @@ result.
 The first four fields are all needed: until they are filled in, the M-Pesa button doesn't appear. With a Paybill,
 the account reference on the buyer's M-Pesa message is the order number, for example `Order 1234`.
 
+The **Consumer Secret** and **Passkey** aren't shown again once saved: leave a field blank to keep it, or tick **Remove
+the saved key** under it to delete it.
+
 If the page says *M-Pesa is not available on your site yet: it is being updated*, you can still save your keys.
 Buyers see M-Pesa as soon as the update is done.
 {: .note}
@@ -182,7 +185,7 @@ Neither gateway refunds from your admin panel. To give money back:
 See [Refunds and cancellations](/how-to-manage-orders/#refunds-and-cancellations).
 
 If a buyer pays the same order twice (say, with Paystack and then another method), the second payment doesn't apply
-the order again. Your site emails the address in **Sender email** (**Settings › Email**) with the subject
+the order again. Your site emails the address in **Sender email** (**Email**) with the subject
 *Paystack: an extra payment for order #…* (or *M-Pesa: …*), so you can check it in your dashboard and refund it.
 
 ## Before you go live

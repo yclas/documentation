@@ -6,8 +6,8 @@ section: payments
 order: 162
 permalink: /us-sales-tax/
 keywords: sales tax, us sales tax, american sales tax, avalara, avatax, taxjar, tax engine, tax calculation, nexus, state tax, zip code, ship-from address, ship from, buyer countries, product tax code, tax code, license key, account id, company code, api token, sandbox, test connection, remit, file sales tax, marketplace facilitator, sales tax refund, tax not calculated, cannot pay cart, checkout refused, sales tax error
-updated: 2026-11-02
-plans: Marketplace plan
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan), and the free trial
 ---
 
 <div class="summary" markdown="1">
@@ -23,8 +23,8 @@ service such as **Avalara AvaTax** or **TaxJar** keeps track of them. With this 
 TaxJar account for the exact tax of each cart, adds it at checkout, and records the sale in your account so it is
 ready when you file.
 
-It works with the [shopping cart](/shopping-cart/) paid in one payment, so it needs the **Marketplace** plan. Only
-admins can open its page.
+It works with the [shopping cart](/shopping-cart/) paid in one payment, so it is included in the All-in plan, like the
+cart. You can also set it up during your free trial. Only admins can open its page.
 
 ## What it does, and what it doesn't
 

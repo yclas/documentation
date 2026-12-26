@@ -5,8 +5,8 @@ section: payments
 order: 80
 permalink: /pay-to-post/
 keywords: pay to post, paid listing, paid category, category price, charge for posting, posting fee, listing fee, payment on, payment with moderation, paid ads, business price, dealer price, different price for businesses
-updated: 2026-10-20
-plans: Available on all plans (business price on Professional and Marketplace)
+updated: 2026-12-26
+plans: Available on all plans (business price on the All-in plan, the older Professional and Marketplace plans, and the free trial)
 ---
 
 With pay to post, members pay a fee before their listing goes live. You set the price per category, so you can
@@ -18,7 +18,7 @@ business listings. If you'd rather charge per month for unlimited or bundled lis
 
 ## Switch it on
 
-1. Go to **Listings › Categories**, open a category and enter a **Price**. Click **Submit**. Repeat for every category
+1. Go to **Listings › Categories**, open a category and enter a **Price**. Click **Save**. Repeat for every category
    that should cost something.
 2. Go to **Settings › Payments**.
 3. In **Pay to post**, set **Charge for posting** to **Pay to post** or **Pay to post, then you approve**.
@@ -40,7 +40,7 @@ never pay, and their listings stay unpublished.
 | --- | --- |
 | **No charge** | Posting is free. Listings follow your normal [moderation](/how-ads-moderation-works/) setting, shown in brackets. |
 | **Pay to post** | In a paid category the member pays straight after posting, and the listing is published as soon as the payment goes through. |
-| **Pay to post, then you approve** | The member pays straight after posting, then the listing waits in **Listings › Moderation** until you approve it. |
+| **Pay to post, then you approve** | The member pays straight after posting, then the listing waits in **Trust & safety › Moderation** until you approve it. |
 
 **Charge for posting** is the same choice as **How new listings go live** in **Settings › General**, where these
 options are called **Payment** and **Payment and moderation**, so changing one changes the other. **Pay to post**
@@ -54,8 +54,8 @@ listing. To go back to free posting, choose **No charge**: your previous moderat
   that has one.
 - A category with no price anywhere above it stays free. Listings there are published as if pay to post were off:
   directly with **Pay to post**, through moderation with **Pay to post, then you approve**.
-- To charge businesses a different amount, give the category a **Business price** too (Professional and
-  Marketplace plans). Business accounts pay it instead of the price. See
+- To charge businesses a different amount, give the category a **Business price** too (included in
+  the All-in plan and the free trial). Business accounts pay it instead of the price. See
   [Private and business accounts](/account-types/#charge-businesses-a-different-price).
 - Prices are in your **Currency** and include [VAT](/eu-vat/) at checkout if you have set it up.
 - Members can use a [coupon](/how-to-use-coupon-system/) for the *Post in paid category* product.

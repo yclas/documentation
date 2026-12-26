@@ -5,7 +5,7 @@ section: settings
 order: 120
 permalink: /cookie-consent/
 keywords: cookie, cookies, consent, banner, cookie categories, gdpr, eu, privacy, privacy policy, cookies policy, terms, eprivacy, analytics, tracking, delete account, delete my account, download my data, data export, right to be forgotten, digital services act
-updated: 2026-10-20
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -58,12 +58,12 @@ policy** page.
 
 ### Your own code waits too
 
-With **Ask for cookie consent** on, the code in **Design › Custom code** waits too: it loads only for visitors who
+With **Ask for cookie consent** on, the code on the **Custom code** page waits too: it loads only for visitors who
 accepted the category you pick there (**Analytics** by default, or **Marketing**). See
 [Add code to the head and footer](/html-in-head-element/#cookie-consent). Code in a text widget isn't held back.
 {: .important}
 
-To change the banner's wording, edit its texts in **Settings › Translations** (search for "This site uses cookies").
+To change the banner's wording, edit its texts in **Settings › Languages** (search for "This site uses cookies").
 See [Language and translations](/how-to-change-language/).
 
 ### The older Cookie notice
@@ -116,15 +116,16 @@ Most marketplaces need three pages:
 - **A cookies policy** listing the cookies your site sets, with the `#cookie-settings` link.
 - **Terms of service** members agree to.
 
-New sites start with all three in [Pages](/how_to_add_pages/) (*Terms of service*, *Privacy policy* and *Cookies
-policy*) with placeholder text. Replace it with your own before you rely on them. On an older site, create them in
-**Pages**.
+New sites start with all three (*Terms of service*, *Privacy policy* and *Cookies
+policy*) with placeholder text. Replace it with your own before you rely on them. On a new site, edit them in
+[AI Studio](/ai-page-builder/#pages), on the **Pages** tab. On an older site, create them in **Content › Pages**. See
+[Pages](/how_to_add_pages/).
 
-Then tell Yclas which page is which, in **Listings › Settings**, section **Posting**:
+Then tell Yclas which page is which, in **Listings › Listing settings**, section **Posting**:
 
 | Setting | What it does |
 | --- | --- |
-| **Terms of service** | Sellers must tick that they accept this page before posting. Leave it empty for no checkbox. |
+| **Terms of service** | Sellers must tick that they accept this page before posting. Choose **None** for no checkbox. |
 | **Privacy policy** | Stays readable even on a [private site](/private-site/), for visitors who aren't signed in. |
 | **Cookies policy** | Stays readable even on a private site. |
 

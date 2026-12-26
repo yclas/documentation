@@ -6,7 +6,7 @@ section: users
 order: 70
 permalink: /2-step-authentication/
 keywords: two-step, 2-step, two-factor, 2fa, mfa, authenticator, google authenticator, microsoft authenticator, authy, verification code, qr code, security, totp
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -29,16 +29,20 @@ On new sites it's already on. To check:
 3. Click **Save**.
 {: .steps}
 
-A **2 Step Authentication** section now appears on everyone's **Edit profile** page.
+**2 Step Authentication** now appears under everyone's **Edit profile**: as a page of its own in the Nova theme, as a
+section of the page in other themes.
 
 ## Set it up on an account
 
 Do this for your own administrator account first:
 
 1. Sign in on your site's front end and open **Edit profile** from your account menu.
-2. In the **2 Step Authentication** section, open your authenticator app, add an account and scan the QR code.
-3. Click **Enable**.
-4. Type the six-digit code your app shows into **Verification Code** and click **Verify**.
+2. In **2 Step Authentication**, open your authenticator app, add an account and scan the QR code. If you can't scan
+   it, type the key shown under the code (Nova and Atlantic Lite) into the app instead.
+3. If the key is shown, save it somewhere safe, such as your password manager: with it you can add the account to a
+   new phone.
+4. Click **Enable**.
+5. Type the six-digit code your app shows into **Verification Code** and click **Verify**.
 {: .steps}
 
 You'll see "2 Step Authentication Enabled". If the code is refused, check your phone's clock is set automatically and
@@ -57,18 +61,21 @@ The code is asked for again each time you sign in after signing out.
 
 ## Turn it off or recover an account
 
-- **On your own account:** open **Edit profile** and click **Disable** in the **2 Step Authentication** section.
-- **For a member who lost their phone:** go to **Users**, edit the member, open **Advanced**, empty the
-  **Google Authenticator** field and click **Submit**. They can sign in with their password and set up two-step login
+- **On your own account:** open **2 Step Authentication** under **Edit profile**, click **Disable** and type a current
+  code from your app. After 5 wrong codes you have to wait 15 minutes.
+- **For a member who lost their phone** (administrators only): go to **Users**, edit the member, open **Advanced**, empty the
+  **Google Authenticator** field and click **Save**. They can sign in with their password and set up two-step login
   again.
 
-Once two-step login is on, the profile section shows a text key under the QR code (**Google Authenticator Code**).
-Keep it somewhere safe, such as your password manager. With it you can add the account to a new phone without
-anyone's help.
+The QR code and the key are only shown while you set two-step login up, never again afterwards. If you didn't save the
+key, click **Disable** and set it up again while you still have your old phone.
 {: .tip}
 
+When an administrator or moderator switches two-step login on or off for their own account, it's recorded in the
+[Audit log](/admin-support-tools/#audit-log).
+
 <div class="warning" markdown="1">
-If you're the only administrator and lose your phone, nobody on your site can clear your code for you. Keep the text
+If you're the only administrator and lose your phone, nobody on your site can clear your code for you. Keep the
 key safe, or create a second administrator account. As a hosted customer you can also ask
 [Yclas support](/use-yclas-support-system/) to help.
 </div>

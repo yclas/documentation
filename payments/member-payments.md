@@ -5,8 +5,8 @@ description: What your members see when they pay, where they find their payments
 section: payments
 order: 120
 permalink: /member-payments/
-keywords: checkout, pay with card, card form, apple pay, google pay, payment complete, my payments, my orders, my sales, invoice, receipt, print invoice, save as pdf, invoice number, invoice details, pay later, unpaid, member orders, buyer, seller, mark as shipped, mark as received, pdf invoice, download pdf, digital download
-updated: 2026-10-22
+keywords: checkout, pay with card, card form, apple pay, google pay, payment complete, my payments, my orders, my sales, arrange pick-up, contact seller after buying, invoice, receipt, print invoice, save as pdf, invoice number, invoice details, pay later, unpaid, member orders, buyer, seller, mark as shipped, mark as received, pdf invoice, download pdf, digital download
+updated: 2026-12-26
 ---
 
 This guide walks through payments from your members' side, so you know what they see and can help when they ask
@@ -56,13 +56,24 @@ happens next. For example:
 - [pay to post](/pay-to-post/): whether the listing is live, waiting for your approval, or waiting for them to
   confirm their email;
 - a [membership plan](/membership-plans/): that the plan is active and until when;
-- an item bought with Buy Now: **Purchase complete**, with a link to the listing and to messages;
+- an item bought with Buy Now: **Purchase complete**, with **Open the conversation** to
+  [agree on pick-up or delivery](#the-buyer-and-seller-conversation) with the seller, and a link to the listing;
 - an eWallet top-up: their new balance.
 
 It also shows the amount, how they paid, the date and the payment number, with a **View receipt** button.
 
 Some payments take a moment to be confirmed, for example a bank payment or a PayPal payment still on its way. The page
 then shows **Payment received, confirming…** and updates by itself once it's confirmed.
+
+### The buyer and seller conversation
+
+With [messaging](/how-to-use-messaging-system/) on, a sale opens the conversation between the buyer and the seller, so they
+can agree on what happens next. It gets one automatic line: *Order #…: … bought "…". Use this conversation to agree on
+pick-up or delivery.* The seller is notified as for any message. If they had already written to each other about the
+listing, the line goes in that conversation.
+
+Both find it again from the order in **My Payments** or **My Sales**. There's nothing to switch on. A
+[digital download](/sell-digital-goods/) doesn't open one, because there is nothing to hand over.
 
 ## My Payments
 
@@ -73,6 +84,7 @@ one order). Each payment shows what it was for, the listing, the amount, the dat
 - **Pay now**, for an unpaid order, which takes them back to the checkout;
 - **Receipt**, which opens the invoice (below);
 - **Report a problem**, to open a [dispute](/disputes/) about an order they haven't received yet;
+- a link to the conversation with the seller;
 - **Return**, to [ask for a return](/returns/) when you allow returns;
 - **Download (n left)**, for a [digital download](/sell-digital-goods/) they bought, with the downloads they have left.
 
@@ -81,7 +93,8 @@ own receipt.
 
 Members who bought an item can also mark it as received here when the [eWallet](/ewallet/),
 [Escrow.com](/escrow-pay/) or the [Stripe escrow flow](/stripe/#hold-the-money-until-the-buyer-has-the-item-stripe-escrow)
-needs it, or cancel an order that hasn't shipped yet.
+needs it, or cancel an order that hasn't shipped yet. They can't cancel a digital download, and an accepted offer or a won
+auction can be marked as received but not cancelled.
 
 ## Invoices
 
@@ -111,7 +124,7 @@ name and address on every invoice, and the panel reminds you if you charge VAT b
 | **VAT number** | Comes from the VAT section of the same page; **Change** takes you there. See [VAT and taxes](/eu-vat/). |
 | **Note at the bottom** | Optional, up to 500 characters: bank details, payment terms or a thank-you. |
 | **Use the site logo on invoices** | Shows your logo at the top of each invoice, and of each PDF invoice. On unless you turn it off. PNG, JPEG or GIF logos only (for the PDF, up to 1 MB and 2000 px on each side). |
-| **PDF invoices** | Adds a **Download PDF** button to invoices, for you and your members. Off until you switch it on. The PDF leaves the logo out. |
+| **PDF invoices** | Adds a **Download PDF** button to invoices, for you and your members. Off until you switch it on. |
 
 When a member buys an item from a seller with Buy Now, the invoice shows the seller in **From**, and your note isn't
 printed on it.
@@ -126,7 +139,7 @@ receipt.
 Sellers see what they have sold in **My Sales** (shown when PayPal's **Buy Now button** or Stripe Connect is on),
 with the listing, buyer, amount, date and status. Depending on how you take payments, they can also:
 
-- **Mark as shipped**, adding the **Shipment provider name** and **Shipment tracking code**, which emails the buyer;
+- **Mark as shipped** (not for offers and auctions), adding the **Shipment provider name** and **Shipment tracking code**, which emails the buyer;
 - **Cancel order** before it ships;
 - answer [return requests](/returns/) with **Accept the return** or **Refuse**, and refund the buyer;
 - see whether the buyer has confirmed receipt;

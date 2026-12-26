@@ -5,8 +5,8 @@ description: Let members pay for featured listings, plans and other extras in Bi
 section: payments
 order: 58
 permalink: /coingate/
-keywords: coingate, crypto, cryptocurrency, bitcoin, btc, ethereum, eth, usdt, tether, stablecoin, litecoin, altcoins, crypto payments, accept bitcoin, pay with crypto, auth token, api token, api app, sandbox, invoice, network confirmation, payout currency, settlement
-updated: 2026-11-02
+keywords: coingate, crypto, cryptocurrency, bitcoin, btc, ethereum, eth, usdt, tether, stablecoin, litecoin, altcoins, crypto payments, accept bitcoin, pay with crypto, auth token, api token, api app, sandbox, invoice, network confirmation, payout currency, settlement, bitpay
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -23,8 +23,8 @@ currency you choose in your CoinGate account.
 
 You use your own CoinGate account. Yclas doesn't take a cut.
 
-The old BitPay connection no longer works for new sites. CoinGate is the crypto option to use now. To let sellers show
-their own Bitcoin address on listings instead, see [Other payment gateways](/other-payment-gateways/#bitpay-bitcoin).
+Want sellers to show their own Bitcoin address on their listings instead? Use the `bitcoinaddress`
+[special-purpose field](/special-custom-fields/).
 {: .note}
 
 ## What it can be used for
@@ -68,7 +68,7 @@ and where to send the buyer back.
 
 | Setting | What it does |
 | --- | --- |
-| **Auth Token** | The token of your CoinGate API app. It lets your site create invoices in your account and check them. Keep it secret. |
+| **Auth Token** | The token of your CoinGate API app. It lets your site create invoices in your account and check them. Keep it secret. Once saved it isn't shown again: leave the field blank to keep it, or tick **Remove the saved key** to delete it. |
 | **Sandbox** | Uses CoinGate's sandbox (sandbox.coingate.com) with a token from a sandbox account, so no real money is charged. Turn it off to accept real payments. |
 
 Once the token is saved, the **Pay with crypto (CoinGate)** button appears at checkout.
@@ -104,7 +104,7 @@ Refunds aren't made from your admin panel. To give money back:
 See [Refunds and cancellations](/how-to-manage-orders/#refunds-and-cancellations).
 
 If a buyer pays the same order twice, the second payment doesn't apply the order again. Your site emails the address
-in **Sender email** (**Settings › Email**) with the subject *CoinGate: an extra payment for order #…*, so you can
+in **Sender email** (**Email**) with the subject *CoinGate: an extra payment for order #…*, so you can
 check it in CoinGate and refund it.
 
 ## Before you go live
@@ -120,7 +120,7 @@ CoinGate is new on Yclas. Before you tell your members:
 ## Related guides
 
 - [Take payments on your marketplace](/setup-payment-gateways/) — what members can pay for and how to test.
-- [Other payment gateways](/other-payment-gateways/) — every other provider, and the Bitcoin address field for sellers.
+- [Other payment gateways](/other-payment-gateways/) — every other provider you can connect.
 - [Currency and price format](/how-to-currency-format/) — the currency your prices are in.
 - [Orders and refunds](/how-to-manage-orders/) — find a payment, mark it paid or refunded.
 {: .cards}

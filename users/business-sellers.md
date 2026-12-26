@@ -5,7 +5,7 @@ section: users
 order: 45
 permalink: /business-sellers/
 keywords: business, business account, account type, business only, business price, business seller, dealer, shop, store, trader, professional seller, company, VAT, DSA, trader details, bulk import, csv, stock feed, xml feed, inventory, sync, approve business, listing performance, contact clicks, calls, website clicks, search terms, statistics, stats per listing, car dealer, estate agency, agency page, dealer page, machinery dealer, own account types, accounts to approve
-updated: 2026-11-17
+updated: 2026-12-26
 ---
 
 Many marketplaces mix private sellers with businesses: car dealers, shops, agencies. Business accounts give those
@@ -33,9 +33,13 @@ Newer sites have business accounts on. To check, or to switch them on:
 | **Your own account types** | Off by default. Add account types of your own, such as *Service provider* or *Agency*, each with its own rights and sign-up fields. Works with **Ask the account type at sign-up**. See [Your own account types](/account-types/#your-own-account-types). |
 | **Only business accounts can post** | Off by default. Other members can browse and message sellers but not post. See [Private and business accounts](/account-types/#only-business-accounts-can-post). |
 | **Imports can add categories and locations** | Off by default: an imported row whose category or location isn't on your site is reported as a problem and skipped. When on, it is added to your site as a new top-level category or location. |
+| **Dealers can import from their website**, **Dealer directory** | Only on vehicle sites. See [Run a vehicle marketplace](/run-a-vehicle-marketplace/). |
+
+Most of these options appear once **Business accounts** or **Ask the account type at sign-up** is on. **Your own account
+types** is included in the All-in plan.
 
 The same section also has **Sales dashboard for every seller** (see [Sales dashboard for sellers](/sales-dashboard/))
-and, on the Marketplace plan, **Seller storefronts** (see [Seller storefronts](/storefronts/)).
+and, with the Nova theme and the All-in plan, **Seller storefronts** (see [Seller storefronts](/storefronts/)).
 
 ## How a seller becomes a business
 
@@ -50,7 +54,7 @@ waiting for the site owner's approval before you can post.*
 
 ## Approve business accounts
 
-Click **Business** in the sidebar (it appears once business accounts are on). The page lists the sellers who marked
+Go to **Users › Business** (it appears once business accounts are on). The page lists the sellers who marked
 their account as a business, in three tabs: **Pending**, **Approved** and **Rejected**. Click **Approve** or
 **Reject** next to each one.
 
@@ -86,7 +90,7 @@ favourites for each of their listings, and has two ways to add listings in bulk.
 ### Bulk import from a CSV file
 
 1. On the dashboard, the seller clicks **Bulk import**.
-2. They upload a CSV file (up to 1 MB and 1,000 rows, with column headers in the first row) and click **Upload**.
+2. They upload a CSV file (up to 5 MB and 10,000 rows, with column headers in the first row) and click **Upload**.
 3. Under **Match your columns**, they choose which listing field each column fills (see below) and check the
    preview.
 4. They click **Import**.
@@ -104,6 +108,9 @@ Include a **Reference / SKU** column (the seller's own stock number). A later im
 that listing instead of creating a new one.
 {: .tip}
 
+The import page also has a ready-made CSV template and a check of every row before anything is imported. See
+[Dealer stock import](/dealer-stock-import/).
+
 ### Stock feed
 
 A feed keeps a seller's listings in sync with their own stock software, with no uploads at all. Most dealer and shop
@@ -118,9 +125,15 @@ systems can publish their stock as a CSV or XML file at a web address.
 {: .steps}
 
 Each time the feed is read, new items become new listings (with their photos), changed items are updated, and
-listings for items the feed no longer carries are unpublished, never deleted. If the feed is empty or can't be
-read, nothing is removed. A listing that you or the seller deleted on your site is never created again by the feed.
+listings for items the feed no longer carries are unpublished, never deleted. If the feed is empty, can't be read or
+[looks incomplete](/dealer-stock-import/#stock-feed), nothing is taken down. A listing that you or the seller deleted on your site is never created again by the feed.
 The seller can click **Run now** to read it straight away (once every 10 minutes).
+
+### Sellers' own API keys
+
+Sellers can also connect their own stock or shipping software to their account, with API keys and webhooks they make
+themselves. A seller's key only reaches their own listings and sales. It is off until you switch it on: see
+[Sellers' own keys](/api-keys/#sellers-own-keys).
 
 ### Dealers and agencies on vehicle, property and machinery sites
 

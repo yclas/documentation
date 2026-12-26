@@ -5,7 +5,7 @@ section: listings
 order: 190
 permalink: /search-and-filters/
 keywords: search, find, filter, ai search, sentence, filters, advanced search, keyword, description, sort, order, distance, near me, my location, price range, multi select, searchable, custom field filter, results, no results, open now, open now filter, compare, compare listings, side by side, add to compare
-updated: 2026-10-27
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -54,12 +54,12 @@ On Nova sites, buyers can also search in a sentence, such as *red bike under 200
 | Location | Your [locations](/how-to-add-locations/), including everything inside the chosen one. |
 | Price | The **Price** field, as a from–to range. |
 | Available on | With [bookings](/bookings/#search-by-date) on: only bookable listings with free time on the chosen date (Nova, the default theme and some older themes). |
-| Your own fields | Every custom field with **Searchable** on: a list of choices for Select and Radio fields, tick boxes for Checkbox fields, a from–to range for **Number range** fields, and a time for opening hours. |
+| Your own fields | Every custom field with **Searchable** on: a list of choices for **Drop-down list** and **One choice (buttons)** fields, tick boxes for Checkbox fields, a from–to range for **Number range** fields, and a time for opening hours. |
 
 On a [business directory](/directory-mode/), the attribute tick boxes (**Wheelchair accessible**, **Parking**, **Free
 Wi-Fi**, **Accepts cards** and the others) are searchable, so they show as filters too. And whenever your site has the
-**Opening hours** field, Nova, the default theme and some other themes show an **Open now** button above the search results: it keeps only the businesses
-open at that moment, including hours that run past midnight.
+**Opening hours** field, Nova, the default theme and some other themes show an **Open now** button above the search
+results: it keeps only the businesses open at that moment, including hours that run past midnight.
 
 To let buyers pick several categories or locations at once, switch on **Pick several categories and locations**
 in **Settings › General › Search**.
@@ -70,7 +70,7 @@ garden* no. A short filter panel gets used; a long one gets ignored.
 
 ## Sorting
 
-The order results appear in by default is **Sort Listings** in
+The order results appear in by default is **Default sort order** in
 [Publishing options](/how-to-configure-publish-options/). Buyers can change it with **Sort**; in Nova they can choose
 **Newest**, **Oldest**, **Price (Low)** and **Price (High)** (when the Price field is on), **Featured**, **Favorited**,
 **Name (A-Z)**, **Name (Z-A)**, and **Distance** when Auto-locate is on. Orders such as **Rating** or **Event date**
@@ -96,7 +96,7 @@ With the [vehicles pack](/vehicles-pack/) on as well, its own compare button ope
 
 With the [Auto-locate](/auto-locate-visitors/) add-on on, a visitor can share where they are; results can then be
 limited to a distance around them and sorted by **Distance**. Distances are shown in kilometres or miles according
-to **Measurement Units** in **Settings › General › Regional**.
+to **Distance units** in **Settings › General › Regional**.
 
 Distance only works for listings that have map coordinates, which come from the **Address** field with
 [maps](/how-to-configure-Google-Map-Settings/) set up. Listings without an address aren't found by a distance search.

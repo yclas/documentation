@@ -8,7 +8,7 @@ redirect_from:
   - /how-to-view-and-edit-forum-topics/
   - /showcase-how-to-build-a-forum-with-oc/
 keywords: forum, forums, community, topic, topics, reply, replies, discussion, board, moderate, rss
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -67,7 +67,7 @@ is started. The emails use the *new-forum-answer* [email template](/automatic-em
 
 ## Moderate topics and replies
 
-While the forum is on, **Forum** appears in the sidebar under **Manage**. It lists every topic and reply, newest
+While the forum is on, **Forum** appears in the sidebar under **Content**. It lists every topic and reply, newest
 first, with search by title and filters by forum and status.
 
 1. Go to **Forum** in the sidebar.
@@ -99,7 +99,7 @@ custom menu, add a link to `/forum` yourself.
 ## Turn the whole site into a forum
 
 Some owners use Yclas mainly as a forum or a community board. If that's your plan, rename the words on your site
-with [Translations](/how-to-change-language/) (for example "listing" to "post" and "category" to "board"), and keep
+with [Languages](/how-to-change-language/) (for example "listing" to "post" and "category" to "board"), and keep
 the listing form short in [Publishing options](/how-to-configure-publish-options/).
 
 ## Related guides

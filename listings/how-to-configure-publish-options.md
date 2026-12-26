@@ -7,18 +7,18 @@ permalink: /how-to-configure-publish-options/
 redirect_from:
   - /force-registration-posting-new-ad/
   - /how-to-change-settings-for-ads/
-keywords: listing settings, publish options, login to post, register before posting, only admin, listings per day, limit, expiration, reactivation, delete, parent category, captcha, bbcode, terms of service, thank you page, listings per page, sort, home page, related, rss, map, business only, only businesses can post, who can post
-updated: 2026-10-20
+keywords: listing settings, publish options, login to post, register before posting, only admin, listings per day, limit, expiration, reactivation, delete, parent category, captcha, bbcode, terms of service, thank you page, listings per page, sort, home page, related, rss, map, business only, only businesses can post, who can post, still for sale, reminder to sellers, listing checks, quiet site
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
-**Listings › Settings** holds the rules for posting and for how listings are shown.
+**Listings › Listing settings** holds the rules for posting and for how listings are shown.
 This guide covers the **Listing pages** and **Posting** sections. The **Form fields** and **Listing details** sections
 have their own guide: [Listing page and form fields](/how-to-manage-advertisement-fields/).
 
 To change any of these settings:
 
-1. In the admin panel, go to **Listings › Settings**.
+1. In the admin panel, go to **Listings › Listing settings**.
 2. Change what you need. The section menu on the left jumps to each group.
 3. Click **Save changes** in the bar at the bottom.
 {: .steps}
@@ -28,8 +28,9 @@ To change any of these settings:
 | Setting | What it does |
 | --- | --- |
 | **Listings per page** | How many listings each page of results shows. |
-| **Default sort order** | The default order of listings: **Name (A-Z)**, **Name (Z-A)**, **Price (Low)**, **Price (High)**, **Featured**, **Rating**, **Favorited**, **Newest**, **Oldest**, **Distance** or **Event date**. Visitors can still choose another order. |
-| **Home page listings** | Which listings the home page shows: **Latest Listings**, **Random Listings**, **Featured Listings**, **Features Listings Randomly**, **Popular Listings Last Month** or **None**. *Popular* is only offered while **Count Visits Listings** is on. |
+| **Default sort order** | The default order of listings: **Name (A-Z)**, **Name (Z-A)**, **Price: low to high**, **Price: high to low**, **Featured**, **Rating**, **Most favorited**, **Newest**, **Oldest**, **Distance** or **Event date**. Visitors can still choose another order. |
+| **Home page listings** | Which listings the home page shows: **Latest listings**, **Random listings**, **Featured listings**, **Featured listings, random order**, **Most viewed last month** or **None**. *Most viewed* needs **Count listing views** to be on. |
+| **Quiet site** | While your marketplace is small, hides from visitors how many listings it has and when they were posted. You still see everything in the panel. |
 | **Related listings** | How many similar listings to show under each listing. Enter 0 to show none. |
 | **Listings on the map** | How many listings the map page shows. |
 | **Listings in the RSS feed** | How many listings your RSS feed contains. |
@@ -48,14 +49,33 @@ listings without an event date are left out.
 | **Only admins can post** | Only administrators and moderators can post. Other visitors can't open the posting form. Useful for a directory or a shop you fill yourself. |
 | **Listings expire after** | After how many days a listing expires. Enter 0 to never expire. See [Listing expiry and renewal](/ad-expiration/). |
 | **Allow reactivation** | Lets sellers put an expired listing back online. |
+| **Ask sellers if their listing is still for sale** | Emails sellers about older listings, with one-click answers. See [below](#ask-sellers-if-a-listing-is-still-for-sale). |
 | **Let users delete listings** | Lets sellers permanently delete their own listings. When it is off, they can only deactivate them. |
+| **Bulk actions for sellers** | Lets sellers change several of their own listings at once. See [Bulk actions for sellers](/how-to-manage-advertisements/#bulk-actions-for-sellers). |
+| **Reject with a reason** | Lets you send a listing back to its seller from the moderation queue, with a reason. See [Reject with a reason](/how-ads-moderation-works/#reject-with-a-reason). |
+| **Listing checks** | Spots duplicate listings, reused photos and suspicious prices for you to look at. See [Listing checks](/how-ads-moderation-works/#listing-checks). |
 | **Post in main categories** | Lets sellers post in a top-level category (for example *Vehicles*) instead of having to pick a subcategory (*Cars*). |
 | **Captcha** | Adds a captcha to the posting, contact, sign-up and review forms: Cloudflare Turnstile, which most visitors never notice, when it is available, otherwise [reCAPTCHA](/set-recaptcha-website/) or a picture to type. |
 | **Description editor** | Gives the description a small formatting toolbar (bold, lists, links, YouTube videos). When it is off, descriptions are plain text. See [Add YouTube videos to listings](/how-to-create-custom-fields/#add-youtube-videos-to-listings). |
 | **Warn before leaving** | Warns sellers who try to leave the form before publishing. |
-| **Terms of service** | Pick one of your [pages](/how_to_add_pages/). Sellers must tick *I agree to the Terms of service* to post. **Deactivated** turns it off. |
+| **Terms of service** | Pick one of your [pages](/how_to_add_pages/). Sellers must tick *I agree to the Terms of service* to post. **None** turns it off. |
 | **Privacy policy**, **Cookies policy** | Pick the pages with your policies. They stay readable even on a [private site](/private-site/). |
 | **Thank-you page** | Pick a page to show after someone posts. See [Thank-you page after posting](/thanks-page/). |
+
+### Ask sellers if a listing is still for sale
+
+Listings for things that sold weeks ago annoy buyers. With this on, sellers get an email when a listing has been live
+for a while, with one-click links to say it is still for sale, sold, or should be removed. They don't have to sign in.
+
+1. In **Posting**, switch on **Ask sellers if their listing is still for sale**.
+2. In **Ask after**, enter the number of days, from 7 to 365. It starts at 30.
+3. Under **If the seller doesn't answer**, choose **Never, keep it live**, or take the listing offline 7, 14 or 30 days
+   after the email.
+4. Click **Save changes** in the bar at the bottom.
+{: .steps}
+
+A listing that is still for sale stays where it is: it isn't moved to the top. A listing taken offline isn't deleted,
+and the seller is told how to put it back.
 
 ### Login is required anyway when…
 
@@ -87,12 +107,13 @@ explained, together with the black list, in [Black list and banned words](/activ
 
 ## Limits from your Yclas plan
 
-Your plan sets the most listings your marketplace can hold and the most photos per listing. You can lower the photo
-limit, but not raise it above your plan. See [Plans and billing](/plans-and-billing/).
+Your plan sets the most listings your marketplace can hold and the most photos per listing. The All-in plan allows
+100,000 listings and 30 photos per listing; for older plans see [Compare plans](/compare-plans/). You can lower the
+photo limit, but not raise it above your plan.
 
 ## Related guides
 
-- [Listing page and form fields](/how-to-manage-advertisement-fields/) — the rest of **Listings › Settings**.
+- [Listing page and form fields](/how-to-manage-advertisement-fields/) — the rest of **Listings › Listing settings**.
 - [Moderation](/how-ads-moderation-works/) — how new listings go live.
 - [How members post a listing](/how-members-post-listings/) — the form your sellers fill in.
 - [Listing expiry and renewal](/ad-expiration/) — expiry, reminders and renewing.

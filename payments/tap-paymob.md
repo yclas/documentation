@@ -5,8 +5,8 @@ description: Let members pay you with cards, mada, KNET, Benefit, Apple Pay or m
 section: payments
 order: 55
 permalink: /tap-paymob/
-keywords: tap, tap payments, gosell, paymob, unified checkout, mada, knet, benefit, apple pay, mobile wallet, saudi arabia, ksa, uae, emirates, dubai, kuwait, bahrain, qatar, oman, jordan, egypt, pakistan, riyal, sar, dirham, aed, dinar, kwd, bhd, jod, qar, omr, egyptian pound, egp, pkr, gulf, gcc, middle east, mena, arab payments, integration id, hmac, api key, secret key, public key, webhook, callback, test key
-updated: 2026-11-03
+keywords: tap, tap payments, gosell, paymob, unified checkout, mada, knet, benefit, apple pay, mobile wallet, saudi arabia, ksa, uae, emirates, dubai, kuwait, bahrain, qatar, oman, jordan, egypt, pakistan, riyal, sar, dirham, aed, dinar, kwd, bhd, jod, qar, omr, egyptian pound, egp, pkr, gulf, gcc, middle east, mena, arab payments, integration id, hmac, api key, secret key, public key, webhook, callback, test key, accept mada payments
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -67,7 +67,7 @@ That's all. There is nothing to set in your Tap dashboard.
 
 | Setting | What it does |
 | --- | --- |
-| **Secret Key** | The key that lets your site create payments in your Tap account and check them. A test key (`sk_test_…`) takes test payments; a live key takes real ones. Once saved it isn't shown again: leave the field blank to keep it, or tick **Remove the saved secret** to delete it. |
+| **Secret Key** | The key that lets your site create payments in your Tap account and check them. A test key (`sk_test_…`) takes test payments; a live key takes real ones. Once saved it isn't shown again: leave the field blank to keep it, or tick **Remove the saved key** to delete it. |
 | **Webhook URL** | Read only, for your information. Your site sends this address to Tap with every payment, and Tap uses it to confirm payments that complete after the buyer has left its page. |
 
 You can use the same Tap account on more than one site: each payment carries the site it was made on.
@@ -140,7 +140,8 @@ For any other currency the Paymob button doesn't appear.
 | **Transaction processed callback** | Read only. Your site sends this address to Paymob with every payment, so it confirms payments that complete after the buyer leaves. You can also paste it as the Transaction processed callback of your integrations. |
 
 All of these must be filled in: until they are, the Paymob button doesn't appear. The Secret Key, HMAC secret and API
-Key aren't shown again once saved: leave a field blank to keep it. **Remove the saved secrets** deletes all three.
+Key aren't shown again once saved: leave a field blank to keep it. Tick
+**Remove the saved keys (switches Paymob off)** and save to delete all three.
 
 You can use the same Paymob account on more than one site: each payment carries the site it was made on.
 
@@ -183,7 +184,7 @@ Neither gateway refunds from your admin panel. To give money back:
 See [Refunds and cancellations](/how-to-manage-orders/#refunds-and-cancellations).
 
 If a buyer pays the same order twice (say, with Tap and then another method), the second payment doesn't apply the
-order again. Your site emails the address in **Sender email** (**Settings › Email**) with the subject
+order again. Your site emails the address in **Sender email** (**Email**) with the subject
 *Tap: an extra payment for order #…* (or *Paymob: …*), so you can check it in your dashboard and refund it.
 
 ## Before you go live

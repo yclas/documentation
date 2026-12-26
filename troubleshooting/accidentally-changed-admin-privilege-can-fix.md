@@ -4,8 +4,8 @@ description: Get back into your marketplace's admin panel after a forgotten pass
 section: troubleshooting
 order: 50
 permalink: /accidentally-changed-admin-privilege-can-fix/
-keywords: locked out, can't log in, cannot login, forgot password, admin role, lost admin access, changed my role, two-step, 2fa, authenticator, too many login attempts, open admin
-updated: 2026-10-07
+keywords: locked out, can't log in, cannot login, forgot password, admin role, lost admin access, changed my role, two-step, 2fa, authenticator, too many login attempts, account locked, locked for 24 hours, member can't log in, open admin
+updated: 2026-12-26
 ---
 
 Whatever locked you out of your own marketplace, there is a way back in. The quickest one for site owners is your
@@ -20,7 +20,7 @@ Yclas account on yclas.com, which can open your admin panel without a password.
 {: .steps}
 
 You land in your site's admin panel, signed in as an administrator. From there you can fix whatever locked you out:
-set a new password on your profile, restore a role or switch off two-step login.
+set a new password on [your account page](/how-to-edit-your-profile/), restore a role or switch off two-step login.
 
 **Open admin** works for the owner of the Yclas account. If you are a member of someone else's team, ask the site
 owner or another administrator to help instead.
@@ -34,11 +34,15 @@ from [your profile](/how-to-edit-your-profile/).
 
 ## "Login has been temporarily disabled due to too many unsuccessful login attempts"
 
-After three wrong passwords in a row, the account is locked for a minute. After five, it is locked for 24 hours.
-This protects your account from people guessing passwords.
+After three wrong passwords, you have to wait a minute before you can try again. After five in a day, you have to wait
+24 hours. This protects your account from people guessing passwords.
 
-You don't have to wait: reset your password with **Forgot password?**, or use **Open admin**. Once you're signed
-in, the counter starts again from zero.
+You don't have to wait: use **Open admin**, or click **Forgot password?** and choose a new password. A new password
+ends the wait, and once you're signed in, the count starts again from zero.
+
+**One of your members is locked out?** They can use **Forgot password?** too, or you can set a new password for them:
+go to **Users**, open the member, type the new password and save. They can then sign in straight away. See
+[Manage users](/manage-users/).
 
 ## I changed my own role by mistake
 
@@ -62,11 +66,14 @@ permissions](/roles-work-classified-ads-script/) before you change a role.
 
 If you set up [two-step login](/2-step-authentication/) and no longer have the phone or authenticator app:
 
-1. Use **Open admin** on yclas.com to get into your admin panel.
-2. Switch two-step login off on your profile, then set it up again with your new phone.
-{: .steps}
+- **If there is another administrator**, ask them to open **Users**, edit your account, empty **Google Authenticator** under
+  **Advanced** and save. You can then sign in with your password alone, and set up two-step login again with your new
+  phone.
+- **If you're the only administrator**, [open a support ticket](/use-yclas-support-system/) from your yclas.com account and
+  we'll switch it off for you.
 
-If that doesn't work, [open a support ticket](/use-yclas-support-system/) from your yclas.com account.
+**Open admin** on yclas.com doesn't skip the code, and switching two-step login off yourself asks for one too.
+{: .note}
 
 ## "Please verify your email before log in"
 

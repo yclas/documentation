@@ -5,7 +5,7 @@ section: growth
 order: 80
 permalink: /how-to-earn-money/
 keywords: make money, earn money, boost, boosts, urgent, highlight, spotlight, paid renewal, monetise, monetize, revenue, pay to post, featured, bump, bring to top, membership, subscription, commission, stripe connect, escrow, adsense, banners, ads.txt
-updated: 2026-10-20
+updated: 2026-12-26
 ---
 
 Yclas gives you several ways to earn from your marketplace, and you can combine them. The right mix depends on your
@@ -32,7 +32,7 @@ set-up](/make-money/).
 | Pay to post | Every seller, per listing | Jobs, property, vehicles, B2B: listings worth a lot to the seller | **Settings › General** and categories |
 | Memberships | Sellers, per month or year | Dealers, agents and professional sellers who post often | **Add-ons › Subscriptions** |
 | Commission on sales | Sellers, a share of each sale | Marketplaces where buyers pay through your site | **Add-ons › Stripe**, Escrow |
-| Advertising | Advertisers | Sites with a lot of traffic | **Design › Theme Options**, **Design › Widgets** |
+| Advertising | Advertisers | Sites with a lot of traffic | Ad slots, banner fields or **Make money**: see [Banners](/how-to-add-banner/) |
 
 ## Boosts
 
@@ -52,7 +52,7 @@ promotions](/how-to-create-featured-plan/).
 ## Bring to top
 
 Sellers pay a small fee to move their listing back to first place, as if it had just been posted. On the same page,
-switch on **Bring to top** and set the **To Top Price**.
+switch on **Bring to top** and set the **Price**.
 
 ## Pay to post
 
@@ -60,7 +60,7 @@ Sellers pay before their listing goes live.
 
 1. Set a price on the categories that should be paid, under **Listings › Categories**. Categories without a price stay
    free. See [Categories](/how-to-add-categories/).
-2. In **Settings › General › How new listings go live**, choose **Payment on**, or **Payment with Moderation** if you
+2. In **Settings › General › How new listings go live**, choose **Payment**, or **Payment and moderation** if you
    also want to approve each listing after it's paid.
 {: .steps}
 
@@ -70,7 +70,7 @@ start.
 ## Memberships
 
 Sellers pay a recurring fee for a plan that lets them post a number of listings. It suits professional sellers and
-gives you predictable income. Memberships are part of the Professional and Marketplace plans. Switch on
+gives you predictable income. Memberships are included in the All-in plan. Switch on
 **Subscriptions** under **Add-ons**, then create your plans. See [Membership plans](/membership-plans/).
 
 ## Commission on sales
@@ -79,8 +79,8 @@ If buyers pay for items through your site with the **Buy Now** button, you can t
 
 - **Stripe Connect** pays the seller directly into their own Stripe account and sends your commission to you. See
   [Stripe](/stripe/).
-- **Escrow** holds the buyer's payment until they confirm they received the item, on the Marketplace plan. See
-  [Escrow payments](/escrow-pay/).
+- **Escrow** holds the buyer's payment until they confirm they received the item. It's included in the All-in
+  plan. See [Escrow payments](/escrow-pay/).
 
 See [Let members sell with Buy Now](/pay-directly-from-ad/) for how buying works.
 
@@ -97,7 +97,8 @@ See [Let members sell with Buy Now](/pay-directly-from-ad/) for how buying works
 
 Show banners from advertisers, or from networks like Google AdSense, in your theme's banner fields and widget areas.
 Nova also has three ad slots: the top of every page, between listings and on the listing page. See
-[Banners and ad slots](/how-to-add-banner/).
+[Banners and ad slots](/how-to-add-banner/). You can also let advertisers
+[buy a banner themselves](/how-to-add-banner/#sell-banners-to-advertisers).
 
 If you use AdSense or another ad network, they ask you to publish an `ads.txt` file. Paste the line they give you into
 **Ads.txt** under **Settings › General › Advanced** and click **Save changes**. See

@@ -6,7 +6,7 @@ section: payments
 order: 53
 permalink: /xendit-vnpay/
 keywords: xendit, vnpay, vnpay-qr, vnpayment, indonesia, philippines, malaysia, thailand, vietnam, rupiah, idr, peso, php, ringgit, myr, baht, thb, dong, vnd, usd, e-wallet, ewallet, qr, qris, bank transfer, virtual account, retail outlet, atm card, international cards, secret key, webhook verification token, callback token, invoices paid, terminal id, vnp_tmncode, hash secret, vnp_hashsecret, ipn, ipn url, sandbox, test key, southeast asia, asian payments
-updated: 2026-11-03
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -74,7 +74,7 @@ transfer, e-wallet, QR or retail outlet. Then they come back to your site.
 | **Secret Key** | The key that lets your site create payments in your Xendit account and check them. A test key (`xnd_development_…`) takes test payments; a live key takes real ones. Once saved it isn't shown again: leave the field blank to keep it. |
 | **Webhook verification token** | Required. Proves that a webhook really comes from your Xendit account. Until it is filled in, the Xendit button doesn't appear. |
 | **Webhook URL** | Read only. The address Xendit tells when a payment completes. Paste it into your Xendit dashboard as the **Invoices paid** URL. |
-| **Remove the saved keys (switches Xendit off)** | Shown once a key is saved. Tick it and save to delete both the key and the token and stop taking Xendit payments. |
+| **Remove the saved key** | Shown once a key is saved. Tick it and save to delete both the key and the token and stop taking Xendit payments. |
 
 **Why the webhook matters.** Some payments, such as bank transfers and retail outlets, finish after the buyer has
 left Xendit's page. Without the webhook those orders stay unpaid on your site even though the money arrived. With it,
@@ -138,10 +138,10 @@ orders of 5,000 VND or more.
 | **Hash Secret (vnp_HashSecret)** | The secret that signs every payment and every result. Once saved it isn't shown again: leave the field empty to keep it. |
 | **Sandbox** | Uses VNPAY's sandbox (sandbox.vnpayment.vn) with a sandbox Terminal ID and Hash Secret, so no real money is charged. Turn it off to accept real payments. |
 | **IPN URL** | Read only. The address VNPAY calls with the result of every payment. Give it to VNPAY for your terminal. |
-| **Remove the saved keys (switches VNPAY off)** | Shown once a Hash Secret is saved. Tick it and save to delete both the Terminal ID and the Hash Secret and stop taking VNPAY payments. |
+| **Remove the saved key** | Shown once a Hash Secret is saved. Tick it and save to delete both the Terminal ID and the Hash Secret and stop taking VNPAY payments. |
 
 Both the Terminal ID and the Hash Secret are needed: until they are filled in, the VNPAY button doesn't appear. To
-switch VNPAY off, tick **Remove the saved keys (switches VNPAY off)** and save.
+switch VNPAY off, tick **Remove the saved key** and save.
 
 **Why the IPN URL matters.** VNPAY calls it with the result of every payment, so orders are confirmed even when the
 buyer closes the page before coming back to your site.
@@ -181,7 +181,7 @@ Neither gateway refunds from your admin panel. To give money back:
 See [Refunds and cancellations](/how-to-manage-orders/#refunds-and-cancellations).
 
 If a buyer pays the same order twice, the second payment doesn't apply the order again. Your site emails the address
-in **Sender email** (**Settings › Email**) with the subject *Xendit: an extra payment for order #…* (or
+in **Sender email** (**Email**) with the subject *Xendit: an extra payment for order #…* (or
 *VNPAY: an extra payment for order #…*), so you can check it in your dashboard and refund it.
 
 ## Before you go live

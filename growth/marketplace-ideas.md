@@ -8,7 +8,7 @@ redirect_from:
   - /starting-a-job-search-website-with-yclas/
   - /using-yclas-as-a-company-directory/
 keywords: ideas, niche, job board, jobs website, business directory, company directory, directory mode, real estate, property, rentals, vehicles, car marketplace, events, services, community marketplace, packs, equipment, machinery
-updated: 2026-10-22
+updated: 2026-12-26
 ---
 
 At heart, Yclas lets people publish listings that others can browse, search and respond to. With the right
@@ -50,7 +50,7 @@ Agents and owners list homes to buy or rent.
 - Categories for **Sale** and **Rent**, with subcategories by property type.
 - The **Property pack**: fields for type, bedrooms, bathrooms, size, energy rating and features, plus floor plans,
   viewings and open houses, agency pages, a map search and landing pages. See
-  [Run a property marketplace with the property pack](/property-pack/).
+  [Run a property portal](/run-a-property-portal/) and the [property pack](/property-pack/).
 - A map on each listing, and an [interactive map](/how-to-add-interactive-map/) of all properties.
 - [Memberships](/membership-plans/) for estate agents who list many properties.
 
@@ -58,11 +58,11 @@ Agents and owners list homes to buy or rent.
 
 Cars, motorbikes and boats.
 
-- **Add vehicle catalogue** in Custom Fields adds mileage, fuel, transmission and more, and the built-in catalogue
-  fills in makes and models for you.
+- **Add vehicle catalogue** in **Listings › Custom fields** adds mileage, fuel, transmission and more, and the
+  built-in catalogue fills in makes and models for you.
 - The vehicles pack adds key specs, similar vehicles, compare, test drives, trade-ins, price labels, VIN checks,
-  dealer stock pages and make and model landing pages. See [Run a car marketplace with the vehicles pack](/vehicles-pack/)
-  and [Vehicle data](/vehicle-data/).
+  dealer stock pages and make and model landing pages. See [Run a car marketplace with the vehicles
+  pack](/vehicles-pack/) and [Vehicle data](/vehicle-data/).
 - Plenty of photos per listing. See [Photos](/how-to-configure-image-settings/).
 
 ## Equipment and machinery

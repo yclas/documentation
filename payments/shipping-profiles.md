@@ -6,8 +6,8 @@ section: payments
 order: 530
 permalink: /shipping-profiles/
 keywords: shipping profile, shipping profiles, combined shipping, shipping discount, additional item, each additional item, free shipping, free shipping over, shipping by country, international shipping, ship to, countries, postage, delivery cost, cart shipping
-updated: 2026-10-27
-plans: Marketplace plan
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan), and the free trial
 ---
 
 When a buyer orders three things from the same seller, they expect to pay shipping once, not three times. A
@@ -17,7 +17,7 @@ item, a smaller one for each extra item, free shipping over an amount, and diffe
 Without a profile, each listing keeps its own shipping price (the `shipping` field: see
 [Shipping costs and pickup](/use-shipping-custom-field/)), charged on each item.
 
-Shipping profiles are part of the **Marketplace plan**, work with the **Nova** theme and apply to the
+Shipping profiles are included in the All-in plan and the free trial, work with the **Nova** theme and apply to the
 [shopping cart](/shopping-cart/) when it is paid in one payment. They are off until you switch them on.
 {: .note}
 

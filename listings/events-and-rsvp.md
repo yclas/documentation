@@ -5,7 +5,7 @@ section: listings
 order: 240
 permalink: /event-rsvp/
 keywords: rsvp, events, event, i'm going, attendees, attendee list, guest list, places, capacity, waiting list, waitlist, reminder, event reminder, csv, export attendees, meet-up, club, community events, repeating event, recurring event, monthly event, 31st
-updated: 2026-11-16
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -17,7 +17,7 @@ RSVPs are off until you switch them on. They work on every plan and with any sit
 
 ## Before you start
 
-RSVPs need the event date field. If your site doesn't have one yet, go to **Listings › Custom Fields** and create a
+RSVPs need the event date field. If your site doesn't have one yet, go to **Listings › Custom fields** and create a
 field with the **Name** `eventdate` and the **Type** **Date** (see
 [Sell event tickets](/sell-event-tickets-online/#set-it-up)), or use the **Directory** or **Community board** template
 under **Start from a template**.
@@ -73,8 +73,9 @@ card. They are *event-rsvp-reminder* and *event-rsvp-place*, added the first tim
 The organiser opens the list from the **Attendee list** link in the box on their event's page. On the Nova theme,
 members who organise events also have **Event replies** in their account menu.
 
-As an administrator, go to **Settings › General** and click **Event replies →** under the switch. It lists every event
-members replied to, with its date and the number going and on the waiting list. Click an event to open its list.
+As an administrator, go to **Solutions** and open **Event replies** under **Community** (there is a link under the
+switch in **Settings › General** too). It lists every event members replied to, with its date and the number going and
+on the waiting list. Click an event to open its list.
 
 The **Attendee list** shows, for one date:
 

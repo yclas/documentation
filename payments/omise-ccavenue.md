@@ -6,7 +6,7 @@ section: payments
 order: 54
 permalink: /omise-ccavenue/
 keywords: omise, opn, opn payments, ccavenue, cc avenue, thailand, japan, singapore, malaysia, india, baht, thb, yen, jpy, sgd, ringgit, myr, rupee, inr, net banking, netbanking, upi, wallets, 3-d secure, 3d secure, public key, secret key, merchant id, access code, working key, webhook, sandbox, test keys, asian payments
-updated: 2026-11-02
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -71,7 +71,7 @@ Omise's own secure form, which opens on your checkout page, so card details neve
 | Setting | What it does |
 | --- | --- |
 | **Public Key** | Shows Omise's card form on your checkout. |
-| **Secret Key** | Lets your site charge the card and check the payment. |
+| **Secret Key** | Lets your site charge the card and check the payment. Once saved it isn't shown again: leave the field blank to keep it, or tick **Remove the saved key** to delete it. |
 | **Webhook URL** | Read only. Paste it into your Omise dashboard so a 3-D Secure payment still confirms the order when the buyer closes the window before coming back. |
 
 An Omise account has only one webhook URL. If you run more than one site, use a separate Omise account for each.
@@ -129,7 +129,7 @@ whichever your CCAvenue account offers. Then they come back to your site.
 | --- | --- |
 | **Merchant ID** | Your CCAvenue merchant number. |
 | **Access Code** | Identifies your site to CCAvenue. |
-| **Working Key** | Encrypts the payment details between your site and CCAvenue. Keep it secret. |
+| **Working Key** | Encrypts the payment details between your site and CCAvenue. Keep it secret. Once saved it isn't shown again: leave the field blank to keep it, or tick **Remove the saved key** to delete it. |
 | **Sandbox** | Uses the test environment, so no real money is charged. Turn it off to accept real payments. |
 
 There is no webhook address to paste: each payment tells CCAvenue where to send the buyer back.
@@ -167,7 +167,7 @@ Neither gateway refunds from your admin panel. To give money back:
 See [Refunds and cancellations](/how-to-manage-orders/#refunds-and-cancellations).
 
 If a buyer pays the same order twice, the second payment doesn't apply the order again. Your site emails the address
-in **Sender email** (**Settings › Email**) with the subject *Omise: an extra payment for order #…* (or *CCAvenue: …*),
+in **Sender email** (**Email**) with the subject *Omise: an extra payment for order #…* (or *CCAvenue: …*),
 so you can check it in your dashboard and refund it.
 
 ## Before you go live

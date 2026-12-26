@@ -5,7 +5,7 @@ section: content
 order: 120
 permalink: /how-to-add-text-contact-page/
 keywords: contact, contact page, contact form, contact us, contact email, message, support, get in touch
-updated: 2026-10-07
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -20,10 +20,10 @@ and choose which address receives the messages.
 
 The text comes from one of your [pages](/how_to_add_pages/):
 
-1. Go to **Pages** and create a page with the text you want, for example *Contact us*. Switch on **Published** and
-   click **Create page**.
+1. Create a [page](/how_to_add_pages/) with the text you want, for example *Contact us*, and publish it. On a new
+   site you do this in **AI Studio › Pages**; on an older site in **Content › Pages**.
 2. Go to **Settings › General**.
-3. Under **Your site**, choose that page in **Contact Page Content**.
+3. Under **Your site**, choose that page in **Contact page text**.
 4. Click **Save changes** in the bar that appears at the bottom of the screen.
 {: .steps}
 
@@ -34,7 +34,7 @@ Because the text is a page, it is also listed with your other pages in the foote
 both places, such as *Contact us*.
 {: .note}
 
-To remove your text, set **Contact Page Content** back to **Deactivated**.
+To remove your text, set **Contact page text** back to **Deactivated**.
 
 ## What visitors see
 

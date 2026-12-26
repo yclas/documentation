@@ -5,7 +5,7 @@ section: users
 order: 37
 permalink: /member-safety-privacy/
 keywords: block member, block user, unblock, report member, report user, reported members, harassment, abuse, scam, impersonation, profile privacy, profile visibility, hide profile, members only profile, member directory, members list, close members list, noindex profiles, search engines, inactive users, inactive accounts, anonymise, anonymize, gdpr, data cleanup
-updated: 2026-11-16
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -75,7 +75,7 @@ member, and the same hourly and daily limits as listing reports apply.
 You get a push notification (if you keep the reports alert on) and an email, at most one an hour, at your **Sender
 email**, or to up to five administrators if none is set. The dashboard shows **Reported members to check**.
 
-1. In the admin panel, go to **Reports** and click **Reported members**.
+1. In the admin panel, go to **Trust & safety › Reports** and click **Reported members**.
 2. Open a report. It shows the member, who reported them, the reason and details, and other reports about the same
    member.
 3. Choose what to do:
@@ -122,7 +122,7 @@ On a large site, the list can take a few seconds to load with this filter.
 
 With **Anonymise inactive accounts in bulk** on, administrators can erase the personal data of inactive accounts:
 
-1. Go to **Users** and choose **Inactive for** a number of months.
+1. Go to **Users** and choose **Inactive for** a number of months in the **Any activity** list.
 2. Tick the accounts and click **Anonymise selected…**.
 3. Check the list: who will be anonymised, how many listings are removed and orders kept, and who is left out.
 4. Type `ANONYMISE` and click the button to confirm.

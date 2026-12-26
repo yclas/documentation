@@ -1,11 +1,11 @@
 ---
 title: Manage listings
-description: Find any listing on your marketplace, edit it, publish or hide it, mark it as sold or spam, and clean up in bulk.
+description: Find any listing on your marketplace, add or edit listings yourself, publish or hide them, mark them as sold or spam, and clean up in bulk.
 section: listings
 order: 10
 permalink: /how-to-manage-advertisements/
-keywords: listings, ads, all listings, search, filter, sort, edit, activate, deactivate, sold, spam, delete, bulk, featured, go to top, bring to top, bump, stats, status, unconfirmed, unavailable, my listings, seller bulk actions, bulk edit, change price of many listings, move listings to another category, mark many as sold
-updated: 2026-10-22
+keywords: listings, ads, all listings, search, filter, sort, edit, activate, deactivate, sold, spam, delete, bulk, featured, go to top, bring to top, bump, stats, status, unconfirmed, unavailable, my listings, seller bulk actions, bulk edit, change price of many listings, new listing, add a listing, create listing, post a listing as admin, listing from a photo, export listings, csv, reserved, move listings to another category, mark many as sold
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -20,7 +20,7 @@ search and filter the list, open any listing to edit it, change its status, and 
 {: .steps}
 
 The list shows 50 listings per page, with the photo, title, category, location, ID, seller, price, status and date.
-If **Count Visits Listings** is on in [listing settings](/how-to-manage-advertisement-fields/), a **Views** column
+If **Count listing views** is on in [listing settings](/how-to-manage-advertisement-fields/), a **Views** column
 shows how often each listing has been opened.
 
 | Tool | What it does |
@@ -36,6 +36,9 @@ A pill next to the status shows when a listing has an order attached, for exampl
 **Not paid**, with the amount. Click it to see the order.
 {: .tip}
 
+**Export CSV** at the top downloads the listings you are looking at, with the same tab, search and filters. After any
+action you come back to the same list, so you can carry on where you were.
+
 ## What each status means
 
 | Status | Meaning | Visible on the site? |
@@ -49,12 +52,22 @@ A pill next to the status shows when a listing has an order attached, for exampl
 
 ## Edit a listing
 
-Click the listing's title or **Edit**. The listing opens in the same edit page the seller uses, where you can change
-the text, category, location, price, custom fields and photos (including which photo is the main one).
+1. Click the listing's title or **Edit**. The **Edit listing** page opens in your admin panel.
+2. Change what you need: **The basics** (title, category, location), **Photos**, **Description**, **Details** (your
+   custom fields) and **Price and contact**.
+3. Click **Save changes**. You go back to the list you came from.
+{: .steps}
 
-If you use a moderation mode, saving any change sends the listing back to the moderation queue, even when you make
-the change yourself. Approve it again afterwards.
-{: .warning}
+Under each photo, **★** makes it the cover photo, **↻** rotates it a quarter turn and **×** deletes it. To add photos,
+choose them and click **Upload photos**.
+
+For the map pin, files and videos, opening hours, auction and SEO settings, click **Open the full editor**. If you
+click **Edit** on a page of your site instead of in the admin panel, the site's own edit form opens, and saving takes
+you back to that page.
+
+Changes made by you or a moderator are live straight away. Only a **seller's** edit sends a listing back to the
+[moderation](/how-ads-moderation-works/#edits-go-back-to-the-queue) queue.
+{: .note}
 
 ## Actions on one listing
 
@@ -64,12 +77,13 @@ Open the **⋯** menu at the end of a row:
 | --- | --- |
 | **View on site ↗** | Opens the public page of the listing. |
 | **Activate** | Publishes the listing and emails the seller that it is live. If it had expired, it gets a new publication date, so it runs for a full period again. |
-| **Mark as Sold** | Sets the status to Sold and the stock to zero. |
+| **Mark as sold** | Sets the status to Sold and the stock to zero. |
+| **Not reserved any more** | Ends a reservation, on listings with a **Reserved** pill. See [Reserved listings](/embed-and-community-board/#reserved-listings). |
 | **Deactivate** | Hides the listing without deleting it (status Unavailable). |
-| **Spam** | Hides the listing and flags the seller's account as a spammer (see below). |
-| **Featured** / **Remove Featured** | Makes a published listing featured through the checkout, or ends its featured period. Only when featured listings are on. |
+| **Mark as spam** | Hides the listing and flags the seller's account as a spammer (see below). With the [Black list](/activate-blacklist-works/) add-on on, it is called **Mark as spam and block seller**. |
+| **Make featured** / **Remove featured** | Makes a published listing featured through the checkout, or ends its featured period. Only when featured listings are on. |
 | **Go to top** | Moves a published listing back to the top through the checkout. Only when you sell [bring to top](/how-to-create-featured-plan/#bring-to-top). |
-| **Stats** | Visits and contacts for this listing, by day. |
+| **Stats** | Visits and contacts for a published listing, by day. |
 | **Delete** | Deletes the listing permanently, with its photos, favourites, reviews and stats. Orders are kept, without the link to the listing. |
 
 If you sell [membership plans](/membership-plans/) and the seller's plan has no listings left, **Activate** stops with
@@ -79,14 +93,14 @@ a message instead of publishing.
 ## Bulk actions
 
 Tick the boxes next to the listings (or the box in the header to select the whole page). A bar appears at the bottom
-with **Activate**, **Mark as Sold**, **Deactivate**, **Spam** and **Delete**. They work exactly like the single
-actions above.
+with **Activate**, **Mark as sold**, **Deactivate**, **Mark as spam** and **Delete**. They work exactly like the
+single actions above.
 
 ### Bulk actions for sellers
 
-Sellers with many listings, such as dealers and shops, can act on several of their own listings at once too. Switch
-on **Bulk actions for sellers** in **Listings › Settings › Posting** and click **Save changes**. It's off until you
-do.
+Sellers with many listings, such as dealers and shops, can act on several of their own listings at once too. Switch on
+**Bulk actions for sellers** in **Listings › Listing settings › Posting** and click **Save changes**. It's off until
+you do.
 
 Sellers then see a bar at the top of **My listings**: they tick listings (or **Select all**), pick an action under
 **With the selected…** and click **Apply**. They can act on up to 200 listings at a time.
@@ -94,7 +108,7 @@ Sellers then see a bar at the top of **My listings**: they tick listings (or **S
 | Action | What it does |
 | --- | --- |
 | **Deactivate** | Takes the listings off the site. |
-| **Activate** | Publishes them again, where a single **Activate** would do so straight away. |
+| **Activate** | Puts sold, deactivated or expired listings back online. On a site with [moderation](/how-ads-moderation-works/) they go to your queue first. |
 | **Mark as sold** | Marks them as sold. |
 | **Change price** | Changes the price **by %** (from -90% to +500%) or **to the amount** the seller enters. |
 | **Move to category** | Moves them to another category. |
@@ -116,8 +130,18 @@ spammers, see [Fight spam](/how-to-avoid-spam-in-my-site/).
 
 ## Add listings yourself
 
-- **New listing** opens the normal posting form, so you can post as yourself.
-- **Import** lets you [import listings from a CSV file](/how-to-import-ads/).
+1. Go to **Listings › All listings** and click **New listing**.
+2. To let AI write it, click **Choose a photo** in **Start from a photo**. It fills in the title, description, category
+   and price for you to check. The box shows while [listings from a photo](/listing-from-a-photo/) is on.
+3. Fill in the form. Drag photos to reorder them; the first one is the cover. The **Preview** on the right shows how the
+   listing will look.
+4. Click **Publish listing**.
+{: .steps}
+
+The listing is posted under your account and is live straight away: listings by your team skip review and payment. To
+see the form your sellers use, click **Public posting form ↗**.
+
+To add many listings at once, click **Import** and [import them from a file](/how-to-import-ads/).
 
 Your plan sets the maximum number of listings your site can hold, counting listings of every status, including spam
 and expired ones. If you get close to the limit, deleting old spam and expired listings frees up room.

@@ -5,7 +5,7 @@ section: listings
 order: 35
 permalink: /listing-from-a-photo/
 keywords: listing from a photo, photo to listing, ai listing, ai post, ai, artificial intelligence, write my listing, auto fill, fill in, camera, take a photo, sell faster, monthly photos, allowance, limit, vehicles, number plates, property photos, machinery, pasted text
-updated: 2026-10-22
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -66,10 +66,11 @@ With one of the listing-type packs on, the AI does more:
 
 ## Who can use it
 
-Anyone who may post on your site sees the box on the post page. If you only let signed-in members post (for example
-with **Require login to post**, [membership plans](/membership-plans/) or escrow payments), visitors sign in first, as they
-would to post at all. The box doesn't show when only administrators may post, or when your site has reached the
-number of listings your plan allows.
+Anyone who may post on your site sees the box on the post page. You and your team also have it in the admin panel: go
+to **Listings › All listings**, click **New listing** and use **Start from a photo**. If you only let signed-in
+members post (for example with **Require login to post**, [membership plans](/membership-plans/) or escrow payments),
+visitors sign in first, as they would to post at all. The box doesn't show when only administrators may post, or when
+your site has reached the number of listings your plan allows.
 
 The box is on the page for a new listing only, not on the edit page.
 
@@ -93,11 +94,12 @@ If the switch is greyed out with *Set by Yclas support for your site.*, our team
 
 | Limit | Amount |
 | --- | --- |
-| Per marketplace | Depends on your plan: **50** a month on Starter, **100** on Professional, **500** on Marketplace, and **200** on older plans and the free trial. Counted per calendar month. |
+| Per marketplace, on the All-in plan | **50** a month during your first three months, then **100** a month. |
+| Per marketplace, on the free trial | **200** a month. |
 | Per seller | **10 a day**, so one seller can't use up your site's allowance. |
 
-The card on the [AI page](/ai-features/) shows how many your site has used this month. See
-[Compare plans](/compare-plans/#ai-included-every-month) for every plan's AI allowances.
+The card on the [AI page](/ai-features/) shows how many your site has used this month. For older plans, see
+[Compare plans](/compare-plans/#ai-included-every-month).
 
 When a limit is reached, sellers see a short message (*Listings from a photo are used up on this site for this month.
 Please post this one yourself.*) and simply fill in the form by hand. Posting keeps working as normal. The monthly

@@ -4,28 +4,28 @@ description: "Take payment when buyers book: the card is held at request and cha
 section: listings
 order: 800
 permalink: /paid-bookings/
-keywords: paid bookings, booking payment, pay to book, pay online, card hold, hold card, authorize, charge on accept, deposit, deposits, security deposit, damage deposit, refundable deposit, damage claim, deposit claim, service fee, booking fee, cancellation policy, flexible, moderate, strict, partial refund, 50% refund, seller cancellation policy, refund, booking refund, payout, seller payout, commission on bookings, stripe connect, rental payment, request expiry, answer before, dispute, chargeback, payout on hold, payment needs your attention, booking-owner-alert
-updated: 2026-11-17
-plans: Marketplace plan
+keywords: paid bookings, booking payment, pay to book, pay online, card hold, hold card, authorize, charge on accept, deposit, deposits, security deposit, damage deposit, refundable deposit, damage claim, deposit claim, service fee, booking fee, cancellation policy, flexible, moderate, strict, partial refund, 50% refund, seller cancellation policy, refund, booking refund, payout, seller payout, commission on bookings, stripe connect, without stripe connect, paypal booking, rental payment, request expiry, answer before, dispute, chargeback, payout on hold, payment needs your attention, booking-owner-alert
+updated: 2026-12-26
+plans: All-in plan (and the older Marketplace plan)
 ---
 
 <div class="summary" markdown="1">
 - Paid bookings let buyers pay online when they request a booking: the card is held, then charged when the seller accepts.
-- Switch on **Take payments online for bookings** in **Add-ons › Bookings**; it needs the Marketplace plan, bookings and Stripe Connect.
-- Sellers are paid through Stripe two days after the booking ends, minus your commission.
+- Switch on **Take payments online for bookings** in **Add-ons › Bookings**; it needs bookings, and Stripe Connect or collecting the payments yourself.
+- Sellers get their share two days after the booking ends, minus your commission.
 - You choose the cancellation policy, and can let sellers ask for a deposit or a security deposit.
 </div>
 
 With paid bookings, buyers pay online when they request a booking, and your marketplace takes its commission. The
 buyer's card is **held, not charged**, when they send the request. It is charged only when the seller accepts, and the
-hold is released if they decline. Two days after the booking ends, the seller is paid through Stripe, minus your
+hold is released if they decline. Two days after the booking ends, the seller gets their share, minus your
 commission.
 
 It's the same flow buyers know from holiday rental sites, and it means no more chasing payments or no-shows.
 
-Paid bookings come with the **Marketplace** plan and use
-[Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connect). They build on [bookings](/bookings/), which
-must be set up first.
+Paid bookings are included in the **All-in** plan. They build on [bookings](/bookings/), which must be set up first.
+During the free trial you can set up bookings without payment; the **Paid bookings** settings appear once you're on
+the plan.
 {: .note}
 
 ## Before you start
@@ -33,28 +33,32 @@ must be set up first.
 You need:
 
 - [Bookings](/bookings/) switched on, with the categories for rentals ticked.
-- [Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connect) set up with your own Stripe keys in
-  **Add-ons › Stripe**. Your commission on bookings is worked out as on sales, including any rates by category
-  or seller: see [Commission and service fees](/commission-and-service-fees/).
-- Sellers who have set up payouts with Stripe (**Get paid for your sales** in their profile).
+- A way to be paid, set up on the **Commission on sales** page (**Solutions › Marketplace selling**). One of:
+  - [Stripe Connect](/stripe/#sell-for-your-members-with-stripe-connect) with your own Stripe keys: Stripe pays each
+    seller, and sellers set up payouts first (**Get paid for your sales** in their profile);
+  - [collecting the payments yourself](#without-stripe-connect-you-collect), with your own Stripe keys or your PayPal
+    account.
 
-A listing takes payment online only when it has a price, its currency is one Stripe accepts, and its seller has set
-up payouts. Every other bookable listing keeps working as a request without payment, as before.
+Your commission on bookings is worked out as on sales, including any rates by category or seller: see
+[Commission and service fees](/commission-and-service-fees/).
+
+A listing takes payment online only when it has a price and a currency Stripe accepts and, with Stripe Connect, its
+seller has set up payouts. Every other bookable listing keeps working as a request without payment, as before.
 
 ## Switch paid bookings on
 
 1. In the admin panel, go to **Add-ons** and open **Bookings**.
-2. Under **Paid bookings**, tick **Take payments online for bookings**.
+2. Under **Paid bookings**, switch on **Take payments online for bookings**.
 3. Choose the settings below.
 4. Click **Save changes** in the bar at the bottom.
 {: .steps}
 
-Paid bookings are off until you switch them on. If Stripe Connect isn't ready yet, the page says so, and bookings
-stay requests without payment until it is.
+Paid bookings are off until you switch them on. If neither way to be paid is ready yet, the page says so, and
+bookings stay requests without payment until one is.
 
 | Setting | What it does |
 | --- | --- |
-| **Take payments online for bookings** | Buyers pay by card when they request a booking. |
+| **Take payments online for bookings** | Buyers pay online when they request a booking. |
 | **Sellers can ask for a deposit** | Off by default. Each seller can then choose a percentage of the price that is paid online; the buyer pays the rest to the seller directly. |
 | **Sellers can ask for a refundable security deposit** | Off by default. Each seller can add a security deposit that buyers pay with the booking and get back afterwards (see [Security deposits](#security-deposits)). |
 | **Days a paid request waits for the seller** | 1 to 6 days, 6 by default. An unanswered request expires after this many days, and the hold on the buyer's card is released. |
@@ -64,6 +68,25 @@ stay requests without payment until it is.
 | **Buyer service fee** | A percentage and/or a fixed amount added on top of what the buyer pays online, kept by you. 0 for none. The percentage can be up to 50%. It is separate from the service fee on sales. |
 
 A new request waits for the number of days you set. Requests already sent keep the time they were given.
+
+### Without Stripe Connect: you collect
+
+Stripe Connect isn't available in every country. With **Collect payments for your sellers** switched on in
+**Commission on sales** ([how to set it up](/transactions-and-withdrawals/#when-you-use-it)), paid bookings work too:
+
+- Buyers pay you, by card on your own Stripe account or with your PayPal. Sellers don't need a Stripe account.
+- Two days after the booking ends, the seller's share, minus your commission, becomes available on their balance.
+  They ask for a withdrawal, and you pay it from the [Withdrawals page](/transactions-and-withdrawals/#pay-a-withdrawal).
+- **A PayPal payment is taken straight away**, not held. If the seller declines, doesn't answer or a cancellation
+  gives money back, we email you the amount and the transaction, and you send the refund from your PayPal account.
+- PayPal isn't offered on a booking with a [security deposit](#security-deposits), which needs a card. If you take
+  PayPal only, listings with a security deposit stay requests without payment.
+
+If Stripe Connect is on as well, it is used instead.
+
+Collecting for your sellers is switched on by us, site by site. If you don't see the switch in
+**Commission on sales**, [ask us](/use-yclas-support-system/).
+{: .note}
 
 ### Cancellation policies
 
@@ -158,10 +181,10 @@ Only then does the seller see the request and get the email. A buyer who leaves 
 | Nobody answers | The request expires after 6 days (or the number of days you set), or when the booking would start if that's sooner, and the hold is released. Sellers see the deadline as **Answer before** in their requests. |
 | The buyer cancels an accepted booking | Refunded according to the cancellation policy. The confirmation tells the buyer how much they get back. |
 | The seller or you cancel an accepted booking | Refunded in full. |
-| The booking ends | Two days later, the seller's payout is sent through Stripe: the amount paid online minus your commission. Any security deposit goes back to the buyer once the time to claim is over. |
+| The booking ends | Two days later, the seller's payout is sent through Stripe (or becomes available on their balance, when you collect): the amount paid online minus your commission. Any security deposit goes back to the buyer once the time to claim is over. |
 
-With [instant booking](/bookings/#advanced-settings-for-sellers) on a listing, the booking is accepted and the card
-charged as soon as the card is held.
+With [instant booking](/bookings/#advanced-settings-for-sellers) on a listing, the card is charged and the booking
+confirmed right away; the listing tells buyers so.
 
 Each booking in **Bookings** shows a **Payment** line, for example *held on the card until the seller answers*, *paid
 online*, *refunded*, or for the seller *your payout of … is sent on …*. You see every booking and its payment in the
@@ -205,7 +228,7 @@ language of your site.
 
 ## Good to know
 
-- Buyers pay by card. Stripe holds a card for about 7 days, which is why requests expire after 6 days at most.
+- Buyers pay by card, or with PayPal when [you collect the payments](#without-stripe-connect-you-collect). Stripe holds a card for about 7 days, which is why requests expire after 6 days at most.
 - Listings you post yourself as the site owner are paid into your own Stripe account, with no payout.
 - Bookings made before you switched paid bookings on, and listings that don't qualify, stay requests without
   payment.
@@ -218,6 +241,6 @@ language of your site.
 - [Bookings and rentals](/bookings/) — make listings bookable, opening hours, time slots, places and price rules.
 - [Stripe and Stripe Connect](/stripe/) — connect Stripe and set your commission.
 - [Commission and service fees](/commission-and-service-fees/) — your rates, by category or seller.
-- [Plans and billing](/plans-and-billing/) — move to the Marketplace plan.
+- [Transactions and withdrawals](/transactions-and-withdrawals/) — pay sellers yourself, without Stripe Connect.
 - [Email templates](/automatic-emails-sent-to-users/) — reword the payment emails.
 {: .cards}

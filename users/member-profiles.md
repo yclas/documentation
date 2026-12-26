@@ -8,7 +8,7 @@ permalink: /member-profiles/
 redirect_from:
   - /location-for-user/
 keywords: public profile, user profile, seller page, member page, members directory, users list, user search, location, address, map, about, member since, store, storefront, stores directory
-updated: 2026-10-20
+updated: 2026-12-26
 plans: Available on all plans
 ---
 
@@ -41,7 +41,7 @@ in a profile only to place links on your site; this takes away their reward.
 
 ## Profiles that become stores
 
-On the Marketplace plan with the Nova theme, you can switch on [seller storefronts](/storefronts/). A seller who sets
+With the All-in plan and the Nova theme, you can switch on [seller storefronts](/storefronts/). A seller who sets
 up a store gets a store page at the same address instead of the profile: their store name, logo and banner, their
 listings with a search of their own, and their shipping and returns policies. Sellers without a store keep the profile
 described here. The [stores directory](/storefronts/#the-stores-directory) at `/stores` then lists every store, much
@@ -84,7 +84,7 @@ On marketplaces where people matter more than items, such as directories of trad
 can open your site on the members list:
 
 1. Go to **Settings › General**.
-2. In **Your site**, set **Landing Page** to **Users**.
+2. In **Your site**, set **Start page** to **Users**.
 3. Click **Save changes**.
 {: .steps}
 
