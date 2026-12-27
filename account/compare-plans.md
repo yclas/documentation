@@ -68,7 +68,7 @@ carry over.
 | **Listings checked by AI pre-screening** | 250 | 500 |
 | **Suggested replies for sellers** | 200 | 300 |
 | **AI blog drafts** | 5 | 10 |
-| **Listing translations** | Included | 750 |
+| **Listing translations** | Included | 1,000 |
 | **[AI assistant](/ai-settings-assistant/) steps** | 150 | 400 |
 | **Missing page and photo descriptions**, in the [SEO check](/seo-classifieds-website/#check-your-seo) | 100 | 300 |
 | **Photos improved** | 300 | 300 |
@@ -149,7 +149,7 @@ Its monthly AI allowances stay the same too:
 | **Listings checked by AI pre-screening** | 250 | 500 | 1,000 |
 | **Suggested replies** | 200 | 300 | 1,000 |
 | **AI blog drafts** | 5 | 10 | 20 |
-| **Listing translations** | Not included | 750 | 1,500 |
+| **Listing translations** | Not included | 1,000 | 1,500 |
 | **AI assistant steps** | 150 | 400 | 1,000 |
 
 - **Starter or All-in?** Both have cost $19 and then $69 a month. The name on the site's card
